@@ -1,0 +1,12 @@
+{
+  "release_id": {
+    "Description": "participant folder in data.zip"
+  },
+  "age": {
+    "Description": "not given in the release",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "not given in the release"
+  }
+}

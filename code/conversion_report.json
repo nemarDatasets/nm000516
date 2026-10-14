@@ -1,0 +1,1281 @@
+{
+  "cid": "src-literature-126",
+  "converter": "harness/c14s2_conv_lit126.py (ieeg-nemar-20261005, convert wave c14 slice 2)",
+  "osf_license_name": "CC-By Attribution 4.0 International",
+  "licence_written": "CC-BY-4.0",
+  "runs": [
+    {
+      "stem": "sub-01_task-execute",
+      "n_ch": 133,
+      "n": 771136,
+      "sf": 2048.0,
+      "eff_sf": 2048.0622301323433,
+      "dur_s": 376.53125,
+      "n_markers": 122,
+      "n_misc": 6,
+      "absmax": 3200.0,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-01_task-imagine",
+      "n_ch": 133,
+      "n": 777550,
+      "sf": 2048.0,
+      "eff_sf": 2048.08491991377,
+      "dur_s": 379.6630859375,
+      "n_markers": 122,
+      "n_misc": 6,
+      "absmax": 3200.0,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-02_task-execute",
+      "n_ch": 130,
+      "n": 390080,
+      "sf": 1024.0,
+      "eff_sf": 1024.0697293478768,
+      "dur_s": 380.9375,
+      "n_markers": 122,
+      "n_misc": 3,
+      "absmax": 3185.15625,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-02_task-imagine",
+      "n_ch": 130,
+      "n": 408192,
+      "sf": 1024.0,
+      "eff_sf": 1024.0532598997518,
+      "dur_s": 398.625,
+      "n_markers": 122,
+      "n_misc": 3,
+      "absmax": 3183.7890625,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-03_task-execute",
+      "n_ch": 128,
+      "n": 396576,
+      "sf": 1024.0,
+      "eff_sf": 1024.0532952920325,
+      "dur_s": 387.28125,
+      "n_markers": 122,
+      "n_misc": 62,
+      "absmax": 2026.85546875,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-03_task-imagine",
+      "n_ch": 128,
+      "n": 420736,
+      "sf": 1024.0,
+      "eff_sf": 1024.0605647083748,
+      "dur_s": 410.875,
+      "n_markers": 122,
+      "n_misc": 62,
+      "absmax": 2415.625,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-04_task-execute",
+      "n_ch": 127,
+      "n": 404512,
+      "sf": 1024.0,
+      "eff_sf": 1024.0556525077116,
+      "dur_s": 395.03125,
+      "n_markers": 122,
+      "n_misc": 73,
+      "absmax": 1139.0625,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-04_task-imagine",
+      "n_ch": 127,
+      "n": 448640,
+      "sf": 1024.0,
+      "eff_sf": 1024.052555389894,
+      "dur_s": 438.125,
+      "n_markers": 122,
+      "n_misc": 73,
+      "absmax": 3185.15625,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-05_task-execute",
+      "n_ch": 125,
+      "n": 410176,
+      "sf": 1024.0,
+      "eff_sf": 1024.0636327738082,
+      "dur_s": 400.5625,
+      "n_markers": 122,
+      "n_misc": 8,
+      "absmax": 1758.69140625,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-05_task-imagine",
+      "n_ch": 125,
+      "n": 392608,
+      "sf": 1024.0,
+      "eff_sf": 1024.0570185084935,
+      "dur_s": 383.40625,
+      "n_markers": 122,
+      "n_misc": 8,
+      "absmax": 1753.515625,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-06_task-execute",
+      "n_ch": 130,
+      "n": 388928,
+      "sf": 1024.0,
+      "eff_sf": 1024.397441113466,
+      "dur_s": 379.8125,
+      "n_markers": 122,
+      "n_misc": 4,
+      "absmax": 2347.0703125,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-06_task-imagine",
+      "n_ch": 130,
+      "n": 387296,
+      "sf": 1024.0,
+      "eff_sf": 1024.3975335410726,
+      "dur_s": 378.21875,
+      "n_markers": 122,
+      "n_misc": 4,
+      "absmax": 2138.28125,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-07_task-execute",
+      "n_ch": 130,
+      "n": 389760,
+      "sf": 1024.0,
+      "eff_sf": 1024.0177453580725,
+      "dur_s": 380.625,
+      "n_markers": 122,
+      "n_misc": 3,
+      "absmax": 2133.59375,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-07_task-imagine",
+      "n_ch": 130,
+      "n": 390752,
+      "sf": 1024.0,
+      "eff_sf": 1024.0172282849144,
+      "dur_s": 381.59375,
+      "n_markers": 122,
+      "n_misc": 3,
+      "absmax": 1733.3984375,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-08_task-execute",
+      "n_ch": 127,
+      "n": 384544,
+      "sf": 1024.0,
+      "eff_sf": 1024.0057954691556,
+      "dur_s": 375.53125,
+      "n_markers": 122,
+      "n_misc": 12,
+      "absmax": 2041.30859375,
+      "n_streams": 2
+    },
+    {
+      "stem": "sub-08_task-imagine",
+      "n_ch": 127,
+      "n": 388640,
+      "sf": 1024.0,
+      "eff_sf": 1024.0057203983388,
+      "dur_s": 379.53125,
+      "n_markers": 122,
+      "n_misc": 12,
+      "absmax": 2316.2109375,
+      "n_streams": 2
+    }
+  ],
+  "xdf_info_fields": {
+    "p1/execute": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "133"
+      ],
+      "nominal_srate": [
+        "2048"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "23577738.765572876"
+      ],
+      "uid": [
+        "703cf447-dab4-4d61-be99-b604ca7d5fe5"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 2048.0622301323433,
+      "segments": [
+        [
+          0,
+          771135
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          771135
+        ]
+      ]
+    },
+    "p1/imagine": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "133"
+      ],
+      "nominal_srate": [
+        "2048"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "23577738.765572876"
+      ],
+      "uid": [
+        "703cf447-dab4-4d61-be99-b604ca7d5fe5"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 2048.08491991377,
+      "segments": [
+        [
+          0,
+          777549
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          777549
+        ]
+      ]
+    },
+    "p2/execute": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "130"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "164136.82166112101"
+      ],
+      "uid": [
+        "0c6d518b-9dec-4e84-92d4-fd9a0ab7e71f"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16574"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16574"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.0697293478768,
+      "segments": [
+        [
+          0,
+          390079
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          390079
+        ]
+      ]
+    },
+    "p2/imagine": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "130"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "164136.82166112101"
+      ],
+      "uid": [
+        "0c6d518b-9dec-4e84-92d4-fd9a0ab7e71f"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16574"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16574"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.0532598997518,
+      "segments": [
+        [
+          0,
+          408191
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          408191
+        ]
+      ]
+    },
+    "p3/execute": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "128"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "10432399.354801811"
+      ],
+      "uid": [
+        "8949c079-8379-49bd-80e8-fae1b30dd6d3"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.0532952920325,
+      "segments": [
+        [
+          0,
+          396575
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          396575
+        ]
+      ]
+    },
+    "p3/imagine": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "128"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "10432399.354801811"
+      ],
+      "uid": [
+        "8949c079-8379-49bd-80e8-fae1b30dd6d3"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 1,
+      "effective_srate": 1024.0605647083748,
+      "segments": [
+        [
+          0,
+          420735
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          420735
+        ]
+      ]
+    },
+    "p4/execute": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "127"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "10426734.192347664"
+      ],
+      "uid": [
+        "d7adbdac-6e67-463f-a434-958865c7d69c"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.0556525077116,
+      "segments": [
+        [
+          0,
+          404511
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          404511
+        ]
+      ]
+    },
+    "p4/imagine": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "127"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "10426734.192347664"
+      ],
+      "uid": [
+        "d7adbdac-6e67-463f-a434-958865c7d69c"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.052555389894,
+      "segments": [
+        [
+          0,
+          448639
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          448639
+        ]
+      ]
+    },
+    "p5/execute": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "125"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "12677917.749030456"
+      ],
+      "uid": [
+        "00143e92-8357-46de-aefa-e6f56368cb62"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.0636327738082,
+      "segments": [
+        [
+          0,
+          410175
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          410175
+        ]
+      ]
+    },
+    "p5/imagine": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "125"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "12677917.749030456"
+      ],
+      "uid": [
+        "00143e92-8357-46de-aefa-e6f56368cb62"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.0570185084935,
+      "segments": [
+        [
+          0,
+          392607
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          392607
+        ]
+      ]
+    },
+    "p6/execute": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "130"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "1641309.570024058"
+      ],
+      "uid": [
+        "45983a7f-5690-4230-8706-b49ef503d36d"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.397441113466,
+      "segments": [
+        [
+          0,
+          388927
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          388927
+        ]
+      ]
+    },
+    "p6/imagine": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "130"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "1641309.570024058"
+      ],
+      "uid": [
+        "45983a7f-5690-4230-8706-b49ef503d36d"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.3975335410726,
+      "segments": [
+        [
+          0,
+          387295
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          387295
+        ]
+      ]
+    },
+    "p7/execute": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "130"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "712.34738701799995"
+      ],
+      "uid": [
+        "319326c8-56c1-4940-8c84-218dcd11f01d"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.0177453580725,
+      "segments": [
+        [
+          0,
+          389759
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          389759
+        ]
+      ]
+    },
+    "p7/imagine": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "130"
+      ],
+      "nominal_srate": [
+        "1024"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "version": [
+        "1.1000000000000001"
+      ],
+      "created_at": [
+        "712.34738701799995"
+      ],
+      "uid": [
+        "319326c8-56c1-4940-8c84-218dcd11f01d"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2154"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.0172282849144,
+      "segments": [
+        [
+          0,
+          390751
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          390751
+        ]
+      ]
+    },
+    "p8/execute": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "127"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "nominal_srate": [
+        "1024.000000000000"
+      ],
+      "version": [
+        "1.100000000000000"
+      ],
+      "created_at": [
+        "1460559.681971400"
+      ],
+      "uid": [
+        "e01ef7af-9fbb-4ce8-a645-03b86fb496fb"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2262"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.0057954691556,
+      "segments": [
+        [
+          0,
+          384543
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          384543
+        ]
+      ]
+    },
+    "p8/imagine": {
+      "name": [
+        "Micromed"
+      ],
+      "type": [
+        "EEG"
+      ],
+      "channel_count": [
+        "127"
+      ],
+      "channel_format": [
+        "float32"
+      ],
+      "source_id": [
+        "myuid34234"
+      ],
+      "nominal_srate": [
+        "1024.000000000000"
+      ],
+      "version": [
+        "1.100000000000000"
+      ],
+      "created_at": [
+        "1460559.681971400"
+      ],
+      "uid": [
+        "e01ef7af-9fbb-4ce8-a645-03b86fb496fb"
+      ],
+      "session_id": [
+        "default"
+      ],
+      "hostname": [
+        "PC2262"
+      ],
+      "v4address": [
+        null
+      ],
+      "v4data_port": [
+        "16572"
+      ],
+      "v4service_port": [
+        "16572"
+      ],
+      "v6address": [
+        null
+      ],
+      "v6data_port": [
+        "16572"
+      ],
+      "v6service_port": [
+        "16572"
+      ],
+      "stream_id": 2,
+      "effective_srate": 1024.0057203983388,
+      "segments": [
+        [
+          0,
+          388639
+        ]
+      ],
+      "clock_segments": [
+        [
+          0,
+          388639
+        ]
+      ]
+    }
+  },
+  "sourcedata": {
+    "mode": "hardlink",
+    "mat_headers_day01": 0,
+    "junk_removed": 0
+  },
+  "n_files": 169,
+  "bytes": 7418311372
+}

@@ -1,0 +1,24 @@
+{
+  "Name": "sEEG - Continuous grasping dataset (OSF xw386)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Maarten C. Ottenhoff"
+  ],
+  "HowToAcknowledge": "Cite the OSF project https://osf.io/xw386/ (sEEG - Continuous grasping dataset) and its associated publication.",
+  "ReferencesAndLinks": [
+    "https://osf.io/xw386/"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/xw386/"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "ieeg-nemar-20261005 convert wave c14",
+      "Description": "harness/c14s2_conv_lit126.py (ieeg-nemar-20261005, convert wave c14 slice 2)"
+    }
+  ]
+}

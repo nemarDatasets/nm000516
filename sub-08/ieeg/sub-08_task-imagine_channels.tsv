@@ -1,0 +1,128 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+LA1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_and_S_cingul-Ant
+LA2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_suborbital
+LA3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_and_S_cingul-Ant
+LA4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_and_S_cingul-Ant
+LA5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
+LA6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_and_S_cingul-Ant
+LA7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_and_S_cingul-Ant
+LA8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LA9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LA10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LA11	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LA12	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_front_middle
+LC1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_and_S_cingul-Ant
+LC2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_and_S_cingul-Ant
+LC3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_and_S_cingul-Ant
+LC4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LC5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LC6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LC7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_front_middle
+LC8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
+LC9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_front_middle
+LC10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_front_middle
+LD1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LD2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_and_S_cingul-Mid-Ant
+LD3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LD4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LD5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_front_sup
+LD6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LD7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LD8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LD9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LD10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_front_sup
+LF1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LF2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_circular_insula_sup
+LF3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LF4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LF5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_front_inf
+LF6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_front_inf
+LF7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LF8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_front_middle
+RA1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_cingul-Ant
+RA2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_cingul-Ant
+RA3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
+RA4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_cingul-Ant
+RA5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
+RA6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_cingul-Ant
+RA7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RA8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_cingul-Ant
+RA9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RA10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RA11	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RA12	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_front_middle
+RA13	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_front_middle
+RA14	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_transv_frontopol
+RA15	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_transv_frontopol
+E56	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+E57	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+E58	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+E59	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+E60	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+E61	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+E62	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+E63	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+E64	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+MKR1+	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+RC1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_cingul-Ant
+RC2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_cingul-Ant
+RC3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RC4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RC5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RC6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_front_middle
+RC7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_front_middle
+RC8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RC9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RC10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_front_middle
+RC11	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_front_middle
+RC12	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
+RD1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RD2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_cingul-Mid-Ant
+RD3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RD4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RD5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RD6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RD7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_front_sup
+RD8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_front_sup
+RD9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_front_sup
+RD10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_front_sup
+RF1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RF2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_circular_insula_sup
+RF3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_circular_insula_sup
+RF4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RF5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RF6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_front_inf
+RF7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_front_inf
+EKG+	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+RF8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RF9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_front_middle
+RF10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_front_middle
+RI1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
+RI2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_circular_insula_sup
+RI3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RI4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RI6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_postcentral
+RI7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_postcentral
+RI8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_postcentral
+RK1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RK2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_front_sup
+RK3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_front_sup
+RK4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
+RK5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_front_sup
+RK7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_front_sup
+RK8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_front_sup
+RO1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_orbital
+RO2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_orbital
+RO3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_orbital-H_Shaped
+RO4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_orbital-H_Shaped
+RO5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_orbital-H_Shaped
+RO6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_orbital-H_Shaped
+RO7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_orbital-H_Shaped
+RO8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_orbital-H_Shaped
+RO9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RO10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
+RO11	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RO12	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RO13	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_front_inf-Orbital
+RO14	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_front_inf-Orbital
+MKR2+	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv

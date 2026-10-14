@@ -1,0 +1,8 @@
+{
+  "value": {
+    "Description": "string marker from the LSL 'GraspMarkerStream' (verbatim)"
+  },
+  "sample": {
+    "Description": "0-based sample = round(onset x nominal sampling rate); onset = marker LSL time stamp minus the first Micromed sample time stamp (pyxdf clock-synchronised)"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "location": {
+    "Description": "anatomical label as given in electrode_locations.csv (FreeSurfer Destrieux / aseg name)"
+  }
+}

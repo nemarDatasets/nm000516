@@ -1,0 +1,21 @@
+{
+  "TaskName": "imagine",
+  "SamplingFrequency": 1024.0,
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a (not stated in the release)",
+  "RecordingDuration": 381.59375,
+  "RecordingType": "continuous",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 127,
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 3,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Continuous grasping task, imagined movements (OSF xw386 release, file imagine.xdf).",
+  "Manufacturer": "Micromed",
+  "RecordingSetup": "Recorded with Lab Streaming Layer (XDF); signals are the samples of the LSL stream as recorded.",
+  "EffectiveSamplingFrequencyLSL": 1024.0172
+}
