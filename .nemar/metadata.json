@@ -1,0 +1,63 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Maarten C. Ottenhoff": {}
+  },
+  "title": "sEEG - Continuous grasping dataset (OSF xw386)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000516",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000516",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "sizes": [
+    "6.91 GB (49 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".xdf"
+  ],
+  "description": "Stereo-electroencephalography (sEEG) recordings from 8 participants performing continuous grasping, converted from the OSF project xw386 into BIDS-iEEG. Each participant completed an executed-grasp and an imagined-grasp recording. Data comprise continuous Micromed amplifier signals sampled at a nominal 2048 Hz, grasp marker events, and electrode coordinates with anatomical labels.",
+  "methods_description": "sEEG was recorded with a Micromed system via LSL (nominal 2048 Hz, microvolts) and stored as XDF files. Streams were converted to BrainVision float32 format. Event markers came from the GraspMarkerStream, with onsets relative to the first Micromed sample on the LSL clock. Channels were typed as SEEG when listed in the electrode locations file and otherwise as MISC.",
+  "keywords": [
+    {
+      "term": "sEEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "grasping"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "motor execution"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
+  "source_hash": "aa10cca865634ec63bfeb0abb132c2caf43e2faf42888ecaaf9cec0bef06c082"
+}
