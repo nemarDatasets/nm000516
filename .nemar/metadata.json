@@ -1,44 +1,14 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Ottenhoff-2021-continuously-10.1109/embc46164.2021.9629639",
+  "description": "Stereo-electroencephalography (sEEG) recordings from eight participants performing continuous grasping, with separate executed and imagined grasp sessions. Data were converted from the original OSF release (XDF files) to BIDS-iEEG, with electrode coordinates, anatomical labels and grasp marker events. The dataset supports research on decoding continuous grasp movements from intracranial signals.",
+  "methods_description": "Signals were recorded from a Micromed amplifier streamed via LSL at a nominal 2048 Hz, along with a grasp marker stream. Each participant completed an execute and an imagine task. Streams were written as BrainVision float32 files; contacts listed in the electrode locations file were typed SEEG and the rest MISC.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Maarten C. Ottenhoff": {}
   },
-  "title": "sEEG - Continuous grasping dataset (OSF xw386)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000516",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000516",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "sizes": [
-    "6.91 GB (49 files)"
-  ],
-  "formats": [
-    ".csv",
-    ".eeg",
-    ".json",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".xdf"
-  ],
-  "description": "Stereo-electroencephalography (sEEG) recordings from 8 participants performing continuous grasping, converted from the OSF project xw386 into BIDS-iEEG. Each participant completed an executed-grasp and an imagined-grasp recording. Data comprise continuous Micromed amplifier signals sampled at a nominal 2048 Hz, grasp marker events, and electrode coordinates with anatomical labels.",
-  "methods_description": "sEEG was recorded with a Micromed system via LSL (nominal 2048 Hz, microvolts) and stored as XDF files. Streams were converted to BrainVision float32 format. Event markers came from the GraspMarkerStream, with onsets relative to the first Micromed sample on the LSL clock. Channels were typed as SEEG when listed in the electrode locations file and otherwise as MISC.",
   "keywords": [
     {
       "term": "sEEG"
@@ -53,11 +23,44 @@
       "term": "motor imagery"
     },
     {
-      "term": "motor execution"
+      "term": "brain-computer interface"
     },
     {
-      "term": "BIDS"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
-  "source_hash": "aa10cca865634ec63bfeb0abb132c2caf43e2faf42888ecaaf9cec0bef06c082"
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000516",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000516",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "6.91 GB (49 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".xdf",
+    ".yml"
+  ],
+  "source_hash": "8416533cdef8e0ca137ff2b03ecfd1ef99d990bef3680c533a48070f45e7f7e4"
 }
