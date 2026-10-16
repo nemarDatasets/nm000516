@@ -5,10 +5,15 @@ Source: https://osf.io/xw386/ (licence on the OSF node: CC-By Attribution 4.0 In
 
 What was converted
 - 8 participants (p1..p8 -> sub-01..sub-08), two recordings each: task-execute (execute.xdf) and
-  task-imagine (imagine.xdf). The 'Micromed' LSL stream (float32, microvolts per the stream metadata, nominal 2048 Hz) is written
-  sample by sample as BrainVision float32. Channel types: SEEG for contacts listed in electrode_locations.csv (type 'depth'),
+  task-imagine (imagine.xdf). The 'Micromed' LSL stream (float32, microvolts per the stream metadata; nominal 2048 Hz in sub-01 and
+  1024 Hz in sub-02 to sub-08) is written sample by sample as BrainVision float32. Channel types: SEEG for contacts listed in electrode_locations.csv (type 'depth'),
   MISC for any other stream channel.
-- events.tsv: every string marker of the 'GraspMarkerStream' (verbatim), onset relative to the first Micromed sample (LSL clock).
+- events.tsv: every string marker of the 'GraspMarkerStream' (verbatim), placed on the recording's own sample axis: `sample` is
+  the Micromed sample nearest to the marker's LSL time stamp and `onset` = sample / SamplingFrequency. The LSL-clock onset of
+  version 1.0.0 is kept in `onset_lsl`. The two differ because the amplifier's effective rate on the LSL clock is not exactly
+  the nominal rate (`EffectiveSamplingFrequencyLSL` in `_ieeg.json`); by the end of a run the LSL onsets were 2-25 ms early
+  in most runs and about 144 ms early in sub-06 (effective rate 1024.40 Hz for a nominal 1024 Hz). No sample gaps were found in any
+  Micromed stream.
 - electrodes.tsv (space-Other): coordinates and anatomical labels exactly as in electrode_locations.csv; the space/units are not
   stated in the release.
 - Age/sex are not given in the release. Original XDF files and CSVs are kept in sourcedata/osf-xw386/ (hardlinked).

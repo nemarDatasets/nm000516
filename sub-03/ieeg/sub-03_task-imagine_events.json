@@ -1,8 +1,16 @@
 {
+  "onset": {
+    "Description": "Onset on the recording's own time axis: sample / SamplingFrequency (nominal rate), i.e. the time of the Micromed sample nearest to the marker's LSL time stamp.",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "0-based index of the Micromed sample whose LSL time stamp (pyxdf 1.17.5, clock-synchronised and dejittered) is nearest to the marker's LSL time stamp."
+  },
   "value": {
     "Description": "string marker from the LSL 'GraspMarkerStream' (verbatim)"
   },
-  "sample": {
-    "Description": "0-based sample = round(onset x nominal sampling rate); onset = marker LSL time stamp minus the first Micromed sample time stamp (pyxdf clock-synchronised)"
+  "onset_lsl": {
+    "Description": "Marker LSL time stamp minus the LSL time stamp of the first Micromed sample (the onset given in version 1.0.0). It runs on the LSL clock, whose sample rate differs from the nominal rate (EffectiveSamplingFrequencyLSL in _ieeg.json); for this run it differs from onset by up to 21.9 ms.",
+    "Units": "s"
   }
 }

@@ -1,2 +1,9 @@
+1.0.1 2026-10-16
+  - events.tsv: onsets and samples moved from the LSL clock to the recording's sample axis (sample = Micromed sample nearest
+    the marker time stamp, onset = sample / SamplingFrequency); the old LSL onsets are kept in a new onset_lsl column.
+    By the end of a run the old onsets were up to 25 ms early relative to the data (144 ms in sub-06). events.json and README updated.
+  - README: nominal rate is 2048 Hz in sub-01 only, 1024 Hz in sub-02 to sub-08 (was "nominal 2048 Hz" for all).
+  - dataset_description: Version 1.0.1. No data file changed.
+
 1.0.0 2026-10-14
   - BIDS conversion of OSF xw386 (convert wave c14, October 2026).
