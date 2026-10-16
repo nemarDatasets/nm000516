@@ -1,5 +1,5 @@
 {
-  "Name": "Ottenhoff-2021-continuously-10.1109/embc46164.2021.9629639",
+  "Name": "sEEG - Continuous grasping dataset (Ottenhoff-2021-continuously-10.1109/embc46164.2021.9629639)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
