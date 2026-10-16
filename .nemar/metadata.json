@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Ottenhoff-2021-continuously-10.1109/embc46164.2021.9629639",
-  "description": "Stereo-electroencephalography (sEEG) recordings from eight participants performing continuous grasping, with separate executed and imagined grasp sessions. Data were converted from the original OSF release (XDF files) to BIDS-iEEG, with electrode coordinates, anatomical labels and grasp marker events. The dataset supports research on decoding continuous grasp movements from intracranial signals.",
-  "methods_description": "Signals were recorded from a Micromed amplifier streamed via LSL at a nominal 2048 Hz, along with a grasp marker stream. Each participant completed an execute and an imagine task. Streams were written as BrainVision float32 files; contacts listed in the electrode locations file were typed SEEG and the rest MISC.",
+  "title": "sEEG - Continuous grasping dataset (Ottenhoff-2021-continuously-10.1109/embc46164.2021.9629639)",
+  "description": "A stereo-EEG (sEEG) dataset recorded from eight participants during continuous grasping, with separate executed and imagined grasping tasks. Recordings were acquired with a Micromed system and streamed via Lab Streaming Layer, with grasp markers stored as events. Electrode locations and anatomical labels are provided. This is a BIDS-iEEG conversion of the OSF project xw386.",
+  "methods_description": "Data were recorded from a Micromed amplifier via Lab Streaming Layer (nominal 2048 Hz) and stored as XDF files. Each participant completed an execute and an imagine task, with grasp markers from a GraspMarkerStream. The data were converted to BrainVision float32 format with SEEG channels defined by the electrode location file.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -11,7 +11,7 @@
   },
   "keywords": [
     {
-      "term": "sEEG"
+      "term": "stereo-EEG"
     },
     {
       "term": "intracranial EEG"
@@ -62,5 +62,5 @@
     ".xdf",
     ".yml"
   ],
-  "source_hash": "8416533cdef8e0ca137ff2b03ecfd1ef99d990bef3680c533a48070f45e7f7e4"
+  "source_hash": "843e8d8603d02f9cdb1daad6ff282836d4ab461632fbd9a6716d72781f8ec55f"
 }
