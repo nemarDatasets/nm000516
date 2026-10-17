@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset (Ottenhoff-2021-continuously-10.1109/embc46164.2021.9629639)",
-  "description": "A stereo-EEG (sEEG) dataset recorded from eight participants during continuous grasping, with separate executed and imagined grasping tasks. Recordings were acquired with a Micromed system and streamed via Lab Streaming Layer, with grasp markers stored as events. Electrode locations and anatomical labels are provided. This is a BIDS-iEEG conversion of the OSF project xw386.",
-  "methods_description": "Data were recorded from a Micromed amplifier via Lab Streaming Layer (nominal 2048 Hz) and stored as XDF files. Each participant completed an execute and an imagine task, with grasp markers from a GraspMarkerStream. The data were converted to BrainVision float32 format with SEEG channels defined by the electrode location file.",
+  "description": "A stereo-electroencephalography (sEEG) dataset recorded from 8 participants performing continuous grasping, with separate executed and imagined grasping recordings. Signals were acquired with a Micromed amplifier and streamed via Lab Streaming Layer, with grasp markers aligned to the recording sample axis. The data are converted to BIDS-iEEG with electrode coordinates and anatomical labels.",
+  "methods_description": "Micromed sEEG signals (nominal 2048 Hz in sub-01, 1024 Hz in sub-02 to sub-08) were recorded through LSL alongside a GraspMarkerStream of event markers, for execute and imagine tasks. Original XDF files were converted to BrainVision float32 format, and events were placed on the recording's sample axis with the LSL-clock onsets retained.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -11,7 +11,7 @@
   },
   "keywords": [
     {
-      "term": "stereo-EEG"
+      "term": "sEEG"
     },
     {
       "term": "intracranial EEG"
@@ -26,9 +26,9 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Hand Strength",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
     }
   ],
   "related_identifiers": [
@@ -62,5 +62,5 @@
     ".xdf",
     ".yml"
   ],
-  "source_hash": "843e8d8603d02f9cdb1daad6ff282836d4ab461632fbd9a6716d72781f8ec55f"
+  "source_hash": "9fc8d5af0eaa9a8bcddecf86b726573066810cac4de4436a66442e81f0581e56"
 }
