@@ -1,0 +1,128 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+LF1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF9	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF10	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF11	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF12	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF13	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF14	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
+LF15	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	ctx_lh_G_pariet_inf-Angular
+LH1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	ctx_lh_S_temporal_inf
+LH3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH9	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH10	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH11	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH12	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH13	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH15	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH16	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LH17	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
+LK1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LK	good	n/a	Unknown
+LK2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LK	good	n/a	Left-Cerebral-White-Matter
+LK3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LK	good	n/a	Left-Cerebral-White-Matter
+LK4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LK	good	n/a	Left-Cerebral-White-Matter
+LK5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LK	good	n/a	Left-Cerebral-White-Matter
+LK6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LK	good	n/a	Left-Cerebral-White-Matter
+LK7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LK	good	n/a	Unknown
+LK8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LK	good	n/a	ctx_lh_G_occipital_middle
+LN1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	ctx_lh_S_calcarine
+LN2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	Left-Cerebral-White-Matter
+LN3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	Left-Cerebral-White-Matter
+LN4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	Left-Cerebral-White-Matter
+LN5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	ctx_lh_S_oc_sup_and_transversal
+LN6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	ctx_lh_S_oc_sup_and_transversal
+LN7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	ctx_lh_G_occipital_middle
+LN8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	Unknown
+LO1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LO	good	n/a	Left-Cerebral-White-Matter
+LO2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LO	good	n/a	Left-Cerebral-White-Matter
+LO3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LO	good	n/a	Left-Cerebral-White-Matter
+LO4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LO	good	n/a	ctx_lh_S_oc_sup_and_transversal
+LO5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LO	good	n/a	ctx_lh_S_oc_sup_and_transversal
+LO6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LO	good	n/a	ctx_lh_S_oc_sup_and_transversal
+LO7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LO	good	n/a	Left-Cerebral-White-Matter
+LO8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LO	good	n/a	Unknown
+E58	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E59	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E60	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E61	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E62	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E63	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E64	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+MKR1+	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E65	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E66	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E67	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E68	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E69	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E70	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E71	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E72	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E73	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E74	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E75	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E76	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E77	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E78	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E79	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E80	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E81	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E82	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E83	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E84	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E85	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E86	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E87	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E88	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E89	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E90	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E91	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E92	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E93	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+EKG+	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E95	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E96	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E97	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E98	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E99	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E100	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E101	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E102	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E103	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E104	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E105	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E106	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E107	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E108	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E109	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E110	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E111	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E112	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E113	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E114	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E115	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E116	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E117	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E118	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E119	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E120	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E121	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E122	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E123	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E124	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E125	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E126	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E127	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+E128	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+MKR2+	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream

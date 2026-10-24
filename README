@@ -19,3 +19,25 @@ What was converted
 - Age/sex are not given in the release. Original XDF files and CSVs are kept in sourcedata/osf-xw386/ (hardlinked).
 
 Converter: harness/c14s2_conv_lit126.py (ieeg-nemar-20261005, convert wave c14 slice 2); report in code/conversion_report.json.
+
+## Grasping runs added from OSF 867ag (October 2026)
+OSF project 867ag (https://osf.io/867ag/, licence CC-By Attribution 4.0 International) holds raw XDF stereo-EEG of 15 patients of
+the same group: single-word reading (sub-01..10, already held as NEMAR nm000371) and the same grasping task
+(grasp_execute_1.xdf, sub-06..15). Five of its grasping recordings are the same recordings as sub-01, sub-02, sub-06, sub-07 and
+sub-08 here (same sample counts) and were not added. The other five are new recordings and were added:
+- `sub-04_task-execute_run-2`: 867ag sub-08 grasp_execute_1 (existing sub-04), 127 channels, 1024 Hz, 6.4 min
+- `sub-05_task-execute_run-2`: 867ag sub-09 grasp_execute_1 (existing sub-05), 125 channels, 2048 Hz, 6.3 min
+- `sub-09_task-execute`: 867ag sub-10 grasp_execute_1 (new sub-09), 125 channels, 1024 Hz, 6.7 min
+- `sub-03_task-execute_run-2`: 867ag sub-11 grasp_execute_1 (existing sub-03), 128 channels, 1024 Hz, 6.4 min
+- `sub-10_task-execute`: 867ag sub-14 grasp_execute_1 (new sub-10), 130 channels, 1024 Hz, 6.5 min
+A 867ag participant whose channel label list is identical to that of a subject here is the same person (same implant); the
+recording is then added to that subject as `run-2` (the existing run keeps its name). Each such run was checked against the
+existing run of that subject with cross-correlation; none is the same recording:
+- 867ag sub-08 vs nm000516 sub-04: max |r| = 0.158 over 8 channels (10-s templates, any lag)
+- 867ag sub-09 vs nm000516 sub-05: max |r| = 0.059 over 8 channels (10-s templates, any lag)
+- 867ag sub-11 vs nm000516 sub-03: max |r| = 0.117 over 8 channels (10-s templates, any lag)
+Conversion: the 'Micromed' LSL stream written sample by sample as BrainVision float32 (values unchanged), events from the
+'GraspMarkerStream' (`value`, `sample` as for the other runs), electrodes of the new subjects from that release's
+electrode_locations.csv (`anatomical_label`, `PTD`; space and units not stated in the release). The source XDF files are not
+included: three of them carry real recording dates in their headers. Added 0.538 h.
+

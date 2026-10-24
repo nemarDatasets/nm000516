@@ -1,0 +1,8 @@
+{
+  "anatomical_label": {
+    "Description": "Anatomical label of the contact as given in the 'location' column of the source electrode_locations.csv (atlas not stated in the release)."
+  },
+  "PTD": {
+    "Description": "Proximal tissue density of the contact as given in the source electrode_locations.csv: (grey - white matter voxels)/(grey + white matter voxels) around the contact, range -1 (white) to 1 (grey) (Mercier et al. 2017)."
+  }
+}

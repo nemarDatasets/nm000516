@@ -9,11 +9,15 @@
   ],
   "HowToAcknowledge": "Cite the OSF project https://osf.io/xw386/ (sEEG - Continuous grasping dataset) and its associated publication.",
   "ReferencesAndLinks": [
-    "https://osf.io/xw386/"
+    "https://osf.io/xw386/",
+    "https://osf.io/867ag/"
   ],
   "SourceDatasets": [
     {
       "URL": "https://osf.io/xw386/"
+    },
+    {
+      "URL": "https://osf.io/867ag/"
     }
   ],
   "GeneratedBy": [
