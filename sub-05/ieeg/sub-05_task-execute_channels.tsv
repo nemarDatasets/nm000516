@@ -60,7 +60,7 @@ LG15	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
 LG16	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_front_middle
 LG17	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_front_middle
 LG18	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
-MKR1+	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+MKR1+	TRIG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR1+); content not documented by the release
 LI1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_insular_short
 LI2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_insular_short
 LI3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
@@ -90,7 +90,7 @@ LK8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebra
 LK9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_front_middle
 LK10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
 LM1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-EKG+	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+EKG+	ECG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	ECG input of the Micromed amplifier (stream label EKG+)
 LM2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
 LM3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_central
 LM4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_central
@@ -123,4 +123,4 @@ E125	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_loc
 E126	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
 E127	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
 E128	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
-MKR2+	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+MKR2+	TRIG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR2+); content not documented by the release

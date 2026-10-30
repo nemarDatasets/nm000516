@@ -63,7 +63,7 @@ LP3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebra
 LP4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
 LP5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_sup
 RA2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
-MKR1+	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+MKR1+	TRIG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR1+); content not documented by the release
 RA3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_insular_short
 RA4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_insular_short
 RA5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_insular_short
@@ -93,7 +93,7 @@ RC4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_cir
 RC5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_circular_insula_sup
 RC6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_circular_insula_sup
 RC7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
-EKG+	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+EKG+	ECG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	ECG input of the Micromed amplifier (stream label EKG+)
 RC8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
 RC9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_Lat_Fis-post
 RC10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
@@ -128,4 +128,4 @@ RP4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_tem
 RP5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_pariet_inf-Angular
 RP6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
 RP7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_pariet_inf-Angular
-MKR2+	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	channel not listed in electrode_locations.csv
+MKR2+	TRIG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR2+); content not documented by the release

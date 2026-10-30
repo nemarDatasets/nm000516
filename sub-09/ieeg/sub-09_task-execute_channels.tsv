@@ -61,7 +61,7 @@ RO7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RO	good	n/a	Right-Cer
 RO8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RO	good	n/a	Right-Cerebral-White-Matter
 RO9	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RO	good	n/a	Right-Cerebral-White-Matter
 RO10	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RO	good	n/a	Right-Cerebral-White-Matter
-MKR1+	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+MKR1+	TRIG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR1+); content not documented by the release
 RP1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RP	good	n/a	ctx_rh_S_subparietal
 RP2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RP	good	n/a	ctx_rh_S_subparietal
 RP3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RP	good	n/a	Right-Cerebral-White-Matter
@@ -91,7 +91,7 @@ RS6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RS	good	n/a	ctx_rh_G_
 RS7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RS	good	n/a	ctx_rh_G_parietal_sup
 RS8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RS	good	n/a	ctx_rh_G_parietal_sup
 RT1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RT	good	n/a	Right-Lateral-Ventricle
-EKG+	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+EKG+	ECG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	ECG input of the Micromed amplifier (stream label EKG+)
 RT2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RT	good	n/a	Right-Lateral-Ventricle
 RT3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RT	good	n/a	Right-Lateral-Ventricle
 RT4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RT	good	n/a	Right-Cerebral-White-Matter
@@ -123,4 +123,4 @@ RZ7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RZ	good	n/a	ctx_rh_S_
 RZ8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RZ	good	n/a	Right-Cerebral-White-Matter
 RZ9	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RZ	good	n/a	ctx_rh_G_and_S_paracentral
 RZ10	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RZ	good	n/a	Unknown
-MKR2+	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+MKR2+	TRIG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR2+); content not documented by the release

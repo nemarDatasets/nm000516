@@ -4,6 +4,8 @@
     By the end of a run the old onsets were up to 25 ms early relative to the data (144 ms in sub-06). events.json and README updated.
   - README: nominal rate is 2048 Hz in sub-01 only, 1024 Hz in sub-02 to sub-08 (was "nominal 2048 Hz" for all).
   - dataset_description: Version 1.0.1. No data file changed.
+  - (Oct 2026, external review by J. Gadonneix) channels.tsv: EKG+ typed ECG, MKR1+/MKR2+ typed TRIG (were MISC); ieeg.json counts.
+  - (Oct 2026, external review by J. Gadonneix) the 5 runs added from OSF 867ag: events moved from the LSL clock to the recording's sample axis (onset_lsl kept), EffectiveSamplingFrequencyLSL added; sub-09/sub-10 coordsystem text. Converter code/c14s2_conv_lit126.py aligned with 1.0.1 and these changes; 867ag event recompute in code/jfb1030_events_867ag.py, add-build script code/dep1024d_addbuild.py.
 
 1.0.0 2026-10-14
   - BIDS conversion of OSF xw386 (convert wave c14, October 2026).

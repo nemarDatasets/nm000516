@@ -7,7 +7,8 @@ What was converted
 - 8 participants (p1..p8 -> sub-01..sub-08), two recordings each: task-execute (execute.xdf) and
   task-imagine (imagine.xdf). The 'Micromed' LSL stream (float32, microvolts per the stream metadata; nominal 2048 Hz in sub-01 and
   1024 Hz in sub-02 to sub-08) is written sample by sample as BrainVision float32. Channel types: SEEG for contacts listed in electrode_locations.csv (type 'depth'),
-  MISC for any other stream channel.
+  ECG for the amplifier's `EKG+` input, TRIG for its marker inputs `MKR1+`/`MKR2+` (Oct 2026; they were MISC), MISC for any other
+  stream channel.
 - events.tsv: every string marker of the 'GraspMarkerStream' (verbatim), placed on the recording's own sample axis: `sample` is
   the Micromed sample nearest to the marker's LSL time stamp and `onset` = sample / SamplingFrequency. The LSL-clock onset of
   version 1.0.0 is kept in `onset_lsl`. The two differ because the amplifier's effective rate on the LSL clock is not exactly
@@ -37,7 +38,9 @@ existing run of that subject with cross-correlation; none is the same recording:
 - 867ag sub-09 vs nm000516 sub-05: max |r| = 0.059 over 8 channels (10-s templates, any lag)
 - 867ag sub-11 vs nm000516 sub-03: max |r| = 0.117 over 8 channels (10-s templates, any lag)
 Conversion: the 'Micromed' LSL stream written sample by sample as BrainVision float32 (values unchanged), events from the
-'GraspMarkerStream' (`value`, `sample` as for the other runs), electrodes of the new subjects from that release's
+'GraspMarkerStream' (`value`; since Oct 2026 on the recording's sample axis with `onset_lsl` kept, as for the other runs;
+`EffectiveSamplingFrequencyLSL` in `_ieeg.json`: 1024.0014-1024.0969 Hz, 2048.1164 Hz for sub-05 run-2; the LSL onsets were up
+to 37 ms early by the end of a run), electrodes of the new subjects from that release's
 electrode_locations.csv (`anatomical_label`, `PTD`; space and units not stated in the release). The source XDF files are not
 included: three of them carry real recording dates in their headers. Added 0.538 h.
 

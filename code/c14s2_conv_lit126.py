@@ -56,7 +56,13 @@ for pdir in parts:
                 types.append("SEEG" if r["type"].strip().lower() == "depth" else ("ECOG" if r["type"].strip().lower() in ("grid", "strip", "ecog") else "SEEG"))
                 desc.append(f"{r['type']} contact; location {r['location']}")
             else:
-                types.append("MISC"); desc.append("channel not listed in electrode_locations.csv")
+                # jfb1030 (Oct 2026, external review by J. Gadonneix): Micromed ECG and marker inputs
+                if nm == "EKG+":
+                    types.append("ECG"); desc.append("ECG input of the Micromed amplifier (stream label EKG+)")
+                elif nm in ("MKR1+", "MKR2+"):
+                    types.append("TRIG"); desc.append(f"marker input of the Micromed amplifier (stream label {nm}); content not documented by the release")
+                else:
+                    types.append("MISC"); desc.append("channel not listed in electrode_locations.csv")
             units.append("uV" if u.lower() in ("microvolts", "uv", "µv") else "n/a")
         stem = f"sub-{sub}_task-{task}"
         n = write_bv(os.path.join(D, stem + "_ieeg"), X, sf, names, units, f"{CONV}; Micromed LSL stream of {pdir}/{os.path.basename(fn)}")
@@ -72,12 +78,17 @@ for pdir in parts:
         for m in mk:
             for t, v in zip(m["time_stamps"], m["time_series"]):
                 val = v[0] if isinstance(v, (list, np.ndarray)) else v
-                onset = float(t - ts[0])
-                rows.append([f"{onset:.4f}", "0", int(round(onset * sf)), str(val).replace("\t", " ")])
-        rows.sort(key=lambda r: float(r[0]))
-        wtsv(os.path.join(D, stem + "_events.tsv"), ["onset", "duration", "sample", "value"], rows)
+                onset_lsl = float(t - ts[0])
+                # julien-fixes-1016: place the marker on the file's sample axis (Micromed sample nearest on the LSL clock);
+                # the LSL onset drifts from sample / sf because the effective rate differs from the nominal one.
+                k = int(np.searchsorted(ts, t))
+                k = 0 if k <= 0 else (len(ts) - 1 if k >= len(ts) else (k if (ts[k] - t) < (t - ts[k - 1]) else k - 1))
+                rows.append([f"{k / sf:.6f}", "0", k, str(val).replace("\t", " "), f"{onset_lsl:.6f}"])
+        rows.sort(key=lambda r: float(r[4]))
+        wtsv(os.path.join(D, stem + "_events.tsv"), ["onset", "duration", "sample", "value", "onset_lsl"], rows)
         wjson(os.path.join(D, stem + "_events.json"), {"value": {"Description": "string marker from the LSL 'GraspMarkerStream' (verbatim)"},
-                                                       "sample": {"Description": "0-based sample = round(onset x nominal sampling rate); onset = marker LSL time stamp minus the first Micromed sample time stamp (pyxdf clock-synchronised)"}})
+                                                       "sample": {"Description": "0-based index of the Micromed sample whose LSL time stamp (pyxdf, clock-synchronised and dejittered) is nearest to the marker's LSL time stamp; onset = sample / nominal sampling rate"},
+                                                       "onset_lsl": {"Description": "marker LSL time stamp minus the LSL time stamp of the first Micromed sample (LSL clock)", "Units": "s"}})
         rep["runs"].append({"stem": stem, "n_ch": len(names), "n": n, "sf": sf, "eff_sf": eff, "dur_s": n / sf, "n_markers": len(rows),
                             "n_misc": types.count("MISC"), "absmax": float(np.abs(X).max()), "n_streams": len(streams)})
     # electrodes
@@ -110,7 +121,7 @@ Source: https://osf.io/xw386/ (licence on the OSF node: {lic_name or 'CC-BY 4.0'
 
 What was converted
 - {len(parts)} participants (p1..p{len(parts)} -> sub-01..sub-{len(parts):02d}), two recordings each: task-execute (execute.xdf) and
-  task-imagine (imagine.xdf). The 'Micromed' LSL stream (float32, microvolts per the stream metadata, nominal 2048 Hz) is written
+  task-imagine (imagine.xdf). The 'Micromed' LSL stream (float32, microvolts per the stream metadata, nominal 2048 or 1024 Hz) is written
   sample by sample as BrainVision float32. Channel types: SEEG for contacts listed in electrode_locations.csv (type 'depth'),
   MISC for any other stream channel.
 - events.tsv: every string marker of the 'GraspMarkerStream' (verbatim), onset relative to the first Micromed sample (LSL clock).

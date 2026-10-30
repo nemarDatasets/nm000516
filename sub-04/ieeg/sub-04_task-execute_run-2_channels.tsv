@@ -60,7 +60,7 @@ E61	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG
 E62	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
 E63	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
 E64	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
-MKR1+	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+MKR1+	TRIG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR1+); content not documented by the release
 E65	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
 E66	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
 E67	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
@@ -90,7 +90,7 @@ E90	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG
 E91	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
 E92	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
 E93	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
-EKG+	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+EKG+	ECG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	ECG input of the Micromed amplifier (stream label EKG+)
 E95	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
 E96	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
 E97	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
@@ -125,4 +125,4 @@ E125	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEE
 E126	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
 E127	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
 E128	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
-MKR2+	MISC	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	non-SEEG input of the Micromed stream
+MKR2+	TRIG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR2+); content not documented by the release
