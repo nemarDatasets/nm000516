@@ -1,3 +1,7 @@
+1.0.2 2026-11-25
+  - Added verified EthicsApprovals (Institutional Review Board of Maastricht University and Epilepsy Center Kempenhaeghe, METC 2018-0451) from Ottenhoff et al. (2023), Front. Neurosci. (doi:10.3389/fnins.2023.1283491) to dataset_description.json and README Ethics section.
+  - Removed trailing citation slug from dataset_description.json Name (now 'sEEG - Continuous grasping dataset') and bumped Version to 1.0.2.
+
 1.0.1 2026-10-16
   - events.tsv: onsets and samples moved from the LSL clock to the recording's sample axis (sample = Micromed sample nearest
     the marker time stamp, onset = sample / SamplingFrequency); the old LSL onsets are kept in a new onset_lsl column.

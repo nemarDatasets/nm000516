@@ -1,16 +1,18 @@
 {
-  "Name": "sEEG - Continuous grasping dataset (Ottenhoff-2021-continuously-10.1109/embc46164.2021.9629639)",
+  "Name": "sEEG - Continuous grasping dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "Authors": [
     "Maarten C. Ottenhoff"
   ],
   "HowToAcknowledge": "Cite the OSF project https://osf.io/xw386/ (sEEG - Continuous grasping dataset) and its associated publication.",
   "ReferencesAndLinks": [
     "https://osf.io/xw386/",
-    "https://osf.io/867ag/"
+    "https://osf.io/867ag/",
+    "https://doi.org/10.3389/fnins.2023.1283491",
+    "https://doi.org/10.1109/EMBC46164.2021.9629639"
   ],
   "SourceDatasets": [
     {
@@ -25,5 +27,8 @@
       "Name": "ieeg-nemar-20261005 convert wave c14",
       "Description": "harness/c14s2_conv_lit126.py (ieeg-nemar-20261005, convert wave c14 slice 2)"
     }
+  ],
+  "EthicsApprovals": [
+    "Institutional Review Board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451); written informed consent. Quoted from Ottenhoff et al. (2023), Frontiers in Neuroscience 17:1283491, doi:10.3389/fnins.2023.1283491 (PMC10701391, explicitly linking https://osf.io/xw386): \"The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent.\""
   ]
 }

@@ -44,3 +44,6 @@ to 37 ms early by the end of a run), electrodes of the new subjects from that re
 electrode_locations.csv (`anatomical_label`, `PTD`; space and units not stated in the release). The source XDF files are not
 included: three of them carry real recording dates in their headers. Added 0.538 h.
 
+## Ethics
+
+Approved by the Institutional Review Board of Maastricht University and Epilepsy Center Kempenhaeghe (`METC 2018-0451`); all participants joined voluntarily and gave written informed consent. Quoted verbatim from Ottenhoff et al. (2023), *Frontiers in Neuroscience* 17:1283491 (https://doi.org/10.3389/fnins.2023.1283491, PMC10701391, which explicitly cites `https://osf.io/xw386` in its Data Availability Statement): "The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent." Additional runs from `https://osf.io/867ag/` belong to the same Maastricht University / Kempenhaeghe sEEG cohort (corroborated by Verwoert, Ottenhoff, Herff et al. 2022, *Scientific Data* 9:434, https://doi.org/10.1038/s41597-022-01542-9).
