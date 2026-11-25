@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "Stereo-EEG (sEEG) recordings from patients with implanted depth electrodes performing a continuous grasping task, with separate execute and imagine conditions. The dataset has been converted to BIDS-iEEG from OSF projects xw386 and 867ag. It includes recordings from 10 participants with LSL-synchronized grasp event markers and electrode locations with anatomical labels.",
-  "methods_description": "Data were recorded with a Micromed amplifier and streamed through Lab Streaming Layer (LSL) at a nominal 1024 or 2048 Hz, and saved as XDF. Grasp event markers came from a GraspMarkerStream. Participants performed executed and imagined grasping tasks. For the BIDS conversion, the streams were written sample by sample as BrainVision float32, and event onsets were aligned to the recording's own sample axis.",
+  "description": "Stereo-EEG (sEEG) recordings from patients with implanted depth electrodes performing continuous executed and imagined grasping movements. The BIDS-iEEG conversion covers 8 participants with execute and imagine tasks, plus additional executed-grasping runs from a second OSF project of the same Maastricht University / Kempenhaeghe cohort. Data include electrode locations with anatomical labels and event markers from the grasp marker stream.",
+  "methods_description": "Data were recorded with a Micromed amplifier and streamed via Lab Streaming Layer (nominal 1024 or 2048 Hz), then saved as XDF. Stream samples were written as BrainVision float32. Events come from the GraspMarkerStream and are aligned to the recording's sample axis, with the original LSL onsets retained.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,9 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Hand Strength",
+      "term": "Epilepsy",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -41,6 +41,21 @@
       "identifier": "https://nemar.org/dataset/nm000516",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3389/fnins.2023.1283491",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1109/EMBC46164.2021.9629639",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-022-01542-9",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -55,6 +70,7 @@
     ".csv",
     ".eeg",
     ".json",
+    ".md",
     ".py",
     ".tsv",
     ".vhdr",
@@ -62,5 +78,5 @@
     ".xdf",
     ".yml"
   ],
-  "source_hash": "d3fb57873834d79498832c2a67546c35e2b413c1b47702488012e5d4e51f2820"
+  "source_hash": "3bf99eee686fa2750838f7d391e891fdafcbb4670bd1ec9e8ff745dbb026e6d5"
 }
