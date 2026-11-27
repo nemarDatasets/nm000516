@@ -16,9 +16,11 @@
   ],
   "SourceDatasets": [
     {
+      "DOI": "doi:10.17605/OSF.IO/XW386",
       "URL": "https://osf.io/xw386/"
     },
     {
+      "DOI": "doi:10.17605/OSF.IO/867AG",
       "URL": "https://osf.io/867ag/"
     }
   ],
