@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "Stereotactic EEG (sEEG) recordings from epilepsy patients performing continuous executed and imagined grasping tasks, converted to BIDS-iEEG. The dataset includes recordings from 10 participants, with execute and imagine runs and event markers aligned to the amplifier sample axis, plus electrode coordinates with anatomical labels. Additional execution runs from a related OSF project of the same Maastricht University / Kempenhaeghe cohort were added.",
-  "methods_description": "Data were recorded with a Micromed amplifier and streamed via Lab Streaming Layer (nominal 1024 or 2048 Hz), stored as BrainVision float32. Task markers came from a GraspMarkerStream and were placed on the recording's own sample axis. Channels were typed as SEEG, ECG, TRIG or MISC, and electrode locations were derived from electrode_locations.csv.",
+  "description": "Stereo-EEG (sEEG) recordings from epilepsy patients at Maastricht University and Epilepsy Center Kempenhaeghe performing continuous grasping, in both executed and imagined conditions. The BIDS-iEEG conversion covers 10 participants with depth electrode contacts, ECG and trigger channels, and marker events from the grasping task. Additional execution runs from a related OSF project of the same cohort are included.",
+  "methods_description": "Data were recorded with a Micromed amplifier streamed via Lab Streaming Layer (nominal 1024 or 2048 Hz) and stored as XDF. They were converted to BrainVision float32 with events taken from the GraspMarkerStream. Participants performed executed and imagined grasping tasks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,12 +25,12 @@
       "term": "motor imagery"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -90,5 +90,5 @@
     ".xdf",
     ".yml"
   ],
-  "source_hash": "4be2b45c05df2223f2676ccd801fb83824e11d02124aec75006f112596c21b0f"
+  "source_hash": "42694c39fb9ab222f4e5738a5d5913c5914a4ce617b3af8b0117811c4ee8dbdb"
 }
