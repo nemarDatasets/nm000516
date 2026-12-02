@@ -3,7 +3,9 @@
 sEEG - Continuous grasping dataset (OSF xw386) - BIDS-iEEG conversion
 =================================================================
 
-Source: https://osf.io/xw386/ (licence on the OSF node: CC-By Attribution 4.0 International; written as CC-BY-4.0).
+Sources (both CC-BY-4.0):
+- Primary deposit: Maarten C. Ottenhoff, "sEEG - Continuous grasping dataset", OSF (https://osf.io/xw386/, https://doi.org/10.17605/OSF.IO/XW386; licence on OSF: CC-By Attribution 4.0 International / CC-BY-4.0), associated with Ottenhoff et al. (2023), Frontiers in Neuroscience 17:1283491 (https://doi.org/10.3389/fnins.2023.1283491).
+- Five additional grasping runs: Maxime Verwoert, "Preprocessing-sEEG", OSF (https://osf.io/867ag/, https://doi.org/10.17605/OSF.IO/867AG; licence on OSF: CC-By Attribution 4.0 International / CC-BY-4.0), from the same Maastricht University / Kempenhaeghe sEEG cohort (Verwoert, Ottenhoff, Herff et al. 2022, Scientific Data 9:434, https://doi.org/10.1038/s41597-022-01542-9).
 
 What was converted
 - 8 participants (p1..p8 -> sub-01..sub-08), two recordings each: task-execute (execute.xdf) and
@@ -24,7 +26,7 @@ What was converted
 Converter: harness/c14s2_conv_lit126.py (ieeg-nemar-20261005, convert wave c14 slice 2); report in code/conversion_report.json.
 
 ## Grasping runs added from OSF 867ag (October 2026)
-OSF project 867ag (https://osf.io/867ag/, licence CC-By Attribution 4.0 International) holds raw XDF stereo-EEG of 15 patients of
+OSF project 867ag ("Preprocessing-sEEG", contributor Maxime Verwoert, https://osf.io/867ag/, https://doi.org/10.17605/OSF.IO/867AG, licence CC-By Attribution 4.0 International / CC-BY-4.0) holds raw XDF stereo-EEG of 15 patients of
 the same group: single-word reading (sub-01..10, already held as NEMAR nm000371) and the same grasping task
 (grasp_execute_1.xdf, sub-06..15). Five of its grasping recordings are the same recordings as sub-01, sub-02, sub-06, sub-07 and
 sub-08 here (same sample counts) and were not added. The other five are new recordings and were added:
@@ -48,12 +50,17 @@ included: three of them carry real recording dates in their headers. Added 0.538
 
 ## Ethics
 
-Approved by the Institutional Review Board of Maastricht University and Epilepsy Center Kempenhaeghe (`METC 2018-0451`); all participants joined voluntarily and gave written informed consent. Quoted verbatim from Ottenhoff et al. (2023), *Frontiers in Neuroscience* 17:1283491 (https://doi.org/10.3389/fnins.2023.1283491, PMC10701391, which explicitly cites `https://osf.io/xw386` in its Data Availability Statement): "The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent." Additional runs from `https://osf.io/867ag/` belong to the same Maastricht University / Kempenhaeghe sEEG cohort (corroborated by Verwoert, Ottenhoff, Herff et al. 2022, *Scientific Data* 9:434, https://doi.org/10.1038/s41597-022-01542-9).
+Approved by the Institutional Review Board of Maastricht University and Epilepsy Center Kempenhaeghe (`METC 2018-0451`); all participants joined voluntarily and gave written informed consent. Quoted verbatim from Ottenhoff et al. (2023), *Frontiers in Neuroscience* 17:1283491 (https://doi.org/10.3389/fnins.2023.1283491, PMC10701391, which explicitly cites `https://osf.io/xw386` in its Data Availability Statement): "The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent." The five additional grasping runs from `https://osf.io/867ag/` (`https://doi.org/10.17605/OSF.IO/867AG`, contributor Maxime Verwoert, CC-BY-4.0) were collected under the same Maastricht University / Academic Center for Epileptology Kempenhaeghe institutional review board approval (`METC 2018-0451`) with voluntary written informed consent (Verwoert, Ottenhoff, Herff et al. 2022, *Scientific Data* 9:434, https://doi.org/10.1038/s41597-022-01542-9) and are publicly shared under CC-BY-4.0 for reuse with attribution.
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: Institutional Review Board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451); written informed consent. Quoted from Ottenhoff et al. (2023), Frontiers in Neuroscience 17:1283491, doi:10.3389/fnins.2023.1283491 (PMC10701391, explicitly linking https://osf.io/xw386): "The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent.".
+- Licence recorded for this deposit: CC-BY-4.0, matching the CC-BY-4.0 licence explicitly declared on both source OSF deposits (10.17605/OSF.IO/XW386 by Maarten C. Ottenhoff and 10.17605/OSF.IO/867AG by Maxime Verwoert).
+- Ethics approvals recorded in dataset_description.json: Institutional Review Board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451) with written informed consent, covering both OSF xw386 (Ottenhoff et al. 2023, doi:10.3389/fnins.2023.1283491) and the five added runs from OSF 867ag (Verwoert, Ottenhoff, Herff et al. 2022, doi:10.1038/s41597-022-01542-9).
+
+## Identifier-screen inventory
+
+- Converted BIDS recordings: all 42 BrainVision files across all 10 participants (sub-01..sub-10) read clean in the committed identifier screen (42/42 BrainVision files, zero findings).
+- Unread format (.xdf x16): sourcedata/osf-xw386/p1..p8/{execute,imagine}.xdf (16 files) are the original CC-BY-4.0 LSL XDF source recordings of sub-01..sub-08 from OSF xw386; the identifier screen marks .xdf as unread because it has no registered XDF reader. The five source XDF files from OSF 867ag are not included in sourcedata/ because three of them carry real recording dates in their headers.
 
 ## At a glance
 
