@@ -1,3 +1,6 @@
+1.0.5  2026-12-11
+  - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
+
 1.0.4 2026-12-02
   - Added attribution and citation for both CC-BY-4.0 source deposits: Maarten C. Ottenhoff (OSF xw386, 10.17605/OSF.IO/XW386; Ottenhoff et al. 2023, doi:10.3389/fnins.2023.1283491) and Maxime Verwoert (OSF 867ag, 10.17605/OSF.IO/867AG; Verwoert, Ottenhoff, Herff et al. 2022, doi:10.1038/s41597-022-01542-9) in Authors, HowToAcknowledge, ReferencesAndLinks, and README.
   - Explicitly recorded the five-run, two-participant addition from OSF 867ag (sub-03_task-execute_run-2, sub-04_task-execute_run-2, sub-05_task-execute_run-2, sub-09_task-execute, sub-10_task-execute) and documented that these runs fall under the same Maastricht University / Epilepsy Center Kempenhaeghe ethics approval (METC 2018-0451, written informed consent) and CC-BY-4.0 open sharing terms.
