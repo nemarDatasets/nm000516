@@ -21,11 +21,13 @@
   "SourceDatasets": [
     {
       "DOI": "10.17605/OSF.IO/XW386",
-      "URL": "https://osf.io/xw386/"
+      "URL": "https://osf.io/xw386/",
+      "Version": "1"
     },
     {
       "DOI": "10.17605/OSF.IO/867AG",
-      "URL": "https://osf.io/867ag/"
+      "URL": "https://osf.io/867ag/",
+      "Version": "1"
     }
   ],
   "GeneratedBy": [
