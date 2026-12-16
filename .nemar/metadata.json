@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "Stereo-EEG (sEEG) recordings from epilepsy patients with implanted depth electrodes performing continuous executed and imagined grasping movements. The BIDS-iEEG conversion covers 10 participants recorded at Maastricht University and Epilepsy Center Kempenhaeghe, combining the original OSF grasping deposit with five additional grasping runs from a related sEEG cohort. Events are derived from the grasp marker stream and aligned to the recording sample axis.",
-  "methods_description": "Data were acquired with a Micromed amplifier and streamed via Lab Streaming Layer (2048 Hz in sub-01, 1024 Hz in the other participants). Recordings were stored as XDF and converted sample by sample to BrainVision float32. Task markers from the GraspMarkerStream were placed on the recording's sample axis, with the original LSL-clock onsets retained. Electrode coordinates and anatomical labels were taken from the source release.",
+  "description": "Stereo-EEG (sEEG) recordings from epilepsy patients with implanted depth electrodes performing continuous executed and imagined grasping movements. The dataset comprises 10 participants from the Maastricht University / Epilepsy Center Kempenhaeghe cohort, converted to BIDS-iEEG from LSL XDF source recordings, with event markers aligned to the amplifier sample axis. It combines the original OSF grasping deposit with five additional grasping runs from a related sEEG deposit.",
+  "methods_description": "Data were recorded with a Micromed amplifier streamed via Lab Streaming Layer (nominal 1024 or 2048 Hz) during executed and imagined grasping tasks. Grasp markers were recorded on a separate LSL marker stream and mapped to the nearest Micromed sample. Channels were typed as SEEG, ECG, TRIG or MISC, and electrode coordinates and anatomical labels were taken from the source release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,7 +16,7 @@
   },
   "keywords": [
     {
-      "term": "stereo-EEG"
+      "term": "stereotactic EEG"
     },
     {
       "term": "intracranial EEG"
@@ -26,9 +26,6 @@
     },
     {
       "term": "motor imagery"
-    },
-    {
-      "term": "motor execution"
     },
     {
       "term": "Epilepsy",
@@ -97,5 +94,5 @@
     ".xdf",
     ".yml"
   ],
-  "source_hash": "9b79ee1992c3ecc74edeea8441002b4cc5ceeb746543b4bc4efca80483e1e179"
+  "source_hash": "c4caa4a989a3c8542cbe278927a91214fb81f3bbab29ad5a02e31385a9baff4c"
 }
