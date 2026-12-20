@@ -8,45 +8,63 @@ Sources (both CC-BY-4.0):
 - Five additional grasping runs: Maxime Verwoert, "Preprocessing-sEEG", OSF (https://osf.io/867ag/, https://doi.org/10.17605/OSF.IO/867AG; licence on OSF: CC-By Attribution 4.0 International / CC-BY-4.0), from the same Maastricht University / Kempenhaeghe sEEG cohort (Verwoert, Ottenhoff, Herff et al. 2022, Scientific Data 9:434, https://doi.org/10.1038/s41597-022-01542-9).
 
 What was converted
-- 8 participants (p1..p8 -> sub-01..sub-08), two recordings each: task-execute (execute.xdf) and
-  task-imagine (imagine.xdf). The 'Micromed' LSL stream (float32, microvolts per the stream metadata; nominal 2048 Hz in sub-01 and
-  1024 Hz in sub-02 to sub-08) is written sample by sample as BrainVision float32. Channel types: SEEG for contacts listed in electrode_locations.csv (type 'depth'),
-  ECG for the amplifier's `EKG+` input, TRIG for its marker inputs `MKR1+`/`MKR2+` (Oct 2026; they were MISC), MISC for any other
-  stream channel.
-- events.tsv: every string marker of the 'GraspMarkerStream' (verbatim), placed on the recording's own sample axis: `sample` is
-  the Micromed sample nearest to the marker's LSL time stamp and `onset` = sample / SamplingFrequency. The LSL-clock onset of
-  version 1.0.0 is kept in `onset_lsl`. The two differ because the amplifier's effective rate on the LSL clock is not exactly
-  the nominal rate (`EffectiveSamplingFrequencyLSL` in `_ieeg.json`); by the end of a run the LSL onsets were 2-25 ms early
-  in most runs and about 144 ms early in sub-06 (effective rate 1024.40 Hz for a nominal 1024 Hz). No sample gaps were found in any
-  Micromed stream.
-- electrodes.tsv (space-Other): coordinates and anatomical labels exactly as in electrode_locations.csv; the space/units are not
-  stated in the release.
-- Age/sex are not given in the release. Original XDF files and CSVs are kept in sourcedata/osf-xw386/ (hardlinked).
+- 10 participants (sub-01..sub-10), 21 BrainVision recordings, no session subdirectories.
+  - sub-01..sub-08: the 16 recordings of OSF xw386 (sources `p1` through `p8` -> `sub-01`..`sub-08`), each with task-execute (execute.xdf) and task-imagine (imagine.xdf).
+  - sub-03, sub-04, sub-05: one extra execute recording each (run-2), and sub-09, sub-10: one execute recording each. These five are the grasping runs of OSF 867ag (see below).
+- Each recording: the 'Micromed' LSL EEG stream, written sample by sample as BrainVision float32 (values unchanged; microvolts per the stream metadata). Nominal sampling rate 2048 Hz for sub-01 (both tasks) and sub-05 run-2, 1024 Hz for all others.
+- Channel types: SEEG for contacts listed in electrode_locations.csv (type 'depth'), ECG for the amplifier's `EKG+` input, TRIG for its marker inputs `MKR1+`/`MKR2+`, MISC for any other stream channel.
+- events.tsv: every string marker of the 'GraspMarkerStream' (verbatim), placed on the recording's own sample axis: `sample` is the Micromed sample nearest to the marker's LSL time stamp and `onset` = sample / SamplingFrequency. The LSL-clock onset is kept in `onset_lsl`. The two differ because the amplifier's effective rate on the LSL clock is not exactly the nominal rate (`EffectiveSamplingFrequencyLSL` in `_ieeg.json`); by the end of a run the LSL onsets were 2-25 ms early in most runs and about 144 ms early in sub-06 (effective rate 1024.40 Hz for a nominal 1024 Hz).
+- electrodes.tsv (space-Other): coordinates and anatomical labels exactly as in electrode_locations.csv; the space/units are not stated in the release.
+- Age/sex are not given in the release. Original XDF files and electrode CSVs of OSF xw386 are kept in sourcedata/osf-xw386/.
 
-Converter: harness/c14s2_conv_lit126.py (ieeg-nemar-20261005, convert wave c14 slice 2); report in code/conversion_report.json.
+Converter: code/convert_to_bids.py (OSF xw386 recordings) and code/add_867ag_runs.py (OSF 867ag runs); helper functions in code/bids_common.py; report in code/conversion_report.json.
 
-## Grasping runs added from OSF 867ag (October 2026)
-OSF project 867ag ("Preprocessing-sEEG", contributor Maxime Verwoert, https://osf.io/867ag/, https://doi.org/10.17605/OSF.IO/867AG, licence CC-By Attribution 4.0 International / CC-BY-4.0) holds raw XDF stereo-EEG of 15 patients of
-the same group: single-word reading (sub-01..10, already held as NEMAR nm000371) and the same grasping task
-(grasp_execute_1.xdf, sub-06..15). Five of its grasping recordings are the same recordings as sub-01, sub-02, sub-06, sub-07 and
-sub-08 here (same sample counts) and were not added. The other five are new recordings and were added:
+## Recordings
+
+Counts (taken from the files on disk):
+- Participants: 10 (`sub-01`..`sub-10`); session subdirectories: 0.
+- BrainVision recordings: 21 (21 `.vhdr` headers, 21 `.eeg` data files, 21 `.vmrk` marker files).
+- Sampling rates: 1024 Hz for 18 recordings, 2048 Hz for 3 recordings (sub-01 execute, sub-01 imagine, sub-05 run-2).
+- Channel counts per recording: 125 channels in 4 recordings, 127 in 5, 128 in 3, 130 in 7, 133 in 2.
+
+| recording | origin | channels | sampling rate (Hz) | duration (s) |
+|---|---|---|---|---|
+| `sub-01_task-execute` | OSF xw386 | 133 | 2048 | 376.5 |
+| `sub-01_task-imagine` | OSF xw386 | 133 | 2048 | 379.7 |
+| `sub-02_task-execute` | OSF xw386 | 130 | 1024 | 380.9 |
+| `sub-02_task-imagine` | OSF xw386 | 130 | 1024 | 398.6 |
+| `sub-03_task-execute` | OSF xw386 | 128 | 1024 | 387.3 |
+| `sub-03_task-execute_run-2` | OSF 867ag | 128 | 1024 | 382.1 |
+| `sub-03_task-imagine` | OSF xw386 | 128 | 1024 | 410.9 |
+| `sub-04_task-execute` | OSF xw386 | 127 | 1024 | 395.0 |
+| `sub-04_task-execute_run-2` | OSF 867ag | 127 | 1024 | 384.0 |
+| `sub-04_task-imagine` | OSF xw386 | 127 | 1024 | 438.1 |
+| `sub-05_task-execute` | OSF xw386 | 125 | 1024 | 400.6 |
+| `sub-05_task-execute_run-2` | OSF 867ag | 125 | 2048 | 376.7 |
+| `sub-05_task-imagine` | OSF xw386 | 125 | 1024 | 383.4 |
+| `sub-06_task-execute` | OSF xw386 | 130 | 1024 | 379.8 |
+| `sub-06_task-imagine` | OSF xw386 | 130 | 1024 | 378.2 |
+| `sub-07_task-execute` | OSF xw386 | 130 | 1024 | 380.6 |
+| `sub-07_task-imagine` | OSF xw386 | 130 | 1024 | 381.6 |
+| `sub-08_task-execute` | OSF xw386 | 127 | 1024 | 375.5 |
+| `sub-08_task-imagine` | OSF xw386 | 127 | 1024 | 379.5 |
+| `sub-09_task-execute` | OSF 867ag | 125 | 1024 | 404.3 |
+| `sub-10_task-execute` | OSF 867ag | 130 | 1024 | 388.5 |
+
+Grasping runs added from OSF 867ag (October 2026)
+OSF project 867ag ("Preprocessing-sEEG", contributor Maxime Verwoert, https://osf.io/867ag/, https://doi.org/10.17605/OSF.IO/867AG, licence CC-By Attribution 4.0 International / CC-BY-4.0) holds raw XDF stereo-EEG of 15 patients of the same group: single-word reading (a separate dataset) and the same grasping task (grasp_execute_1.xdf, sub-06..15). Five of its grasping recordings are the same recordings as sub-01, sub-02, sub-06, sub-07 and sub-08 here (same sample counts) and were not added. The other five are new recordings and were added:
 - `sub-04_task-execute_run-2`: 867ag sub-08 grasp_execute_1 (existing sub-04), 127 channels, 1024 Hz, 6.4 min
 - `sub-05_task-execute_run-2`: 867ag sub-09 grasp_execute_1 (existing sub-05), 125 channels, 2048 Hz, 6.3 min
 - `sub-09_task-execute`: 867ag sub-10 grasp_execute_1 (new sub-09), 125 channels, 1024 Hz, 6.7 min
 - `sub-03_task-execute_run-2`: 867ag sub-11 grasp_execute_1 (existing sub-03), 128 channels, 1024 Hz, 6.4 min
 - `sub-10_task-execute`: 867ag sub-14 grasp_execute_1 (new sub-10), 130 channels, 1024 Hz, 6.5 min
-A 867ag participant whose channel label list is identical to that of a subject here is the same person (same implant); the
-recording is then added to that subject as `run-2` (the existing run keeps its name). Each such run was checked against the
-existing run of that subject with cross-correlation; none is the same recording:
-- 867ag sub-08 vs nm000516 sub-04: max |r| = 0.158 over 8 channels (10-s templates, any lag)
-- 867ag sub-09 vs nm000516 sub-05: max |r| = 0.059 over 8 channels (10-s templates, any lag)
-- 867ag sub-11 vs nm000516 sub-03: max |r| = 0.117 over 8 channels (10-s templates, any lag)
-Conversion: the 'Micromed' LSL stream written sample by sample as BrainVision float32 (values unchanged), events from the
-'GraspMarkerStream' (`value`; since Oct 2026 on the recording's sample axis with `onset_lsl` kept, as for the other runs;
-`EffectiveSamplingFrequencyLSL` in `_ieeg.json`: 1024.0014-1024.0969 Hz, 2048.1164 Hz for sub-05 run-2; the LSL onsets were up
-to 37 ms early by the end of a run), electrodes of the new subjects from that release's
-electrode_locations.csv (`anatomical_label`, `PTD`; space and units not stated in the release). The source XDF files are not
-included: three of them carry real recording dates in their headers. Added 0.538 h.
+
+When an OSF 867ag participant shares the identical implanted channel label list as an existing participant here, the recording is assigned to that participant label as `run-2` (the existing run keeps its name). Each such run was checked against the existing run of that subject with cross-correlation; none is the same recording:
+- 867ag sub-08 vs sub-04: max |r| = 0.158 over 8 channels (10-s templates, any lag)
+- 867ag sub-09 vs sub-05: max |r| = 0.059 over 8 channels (10-s templates, any lag)
+- 867ag sub-11 vs sub-03: max |r| = 0.117 over 8 channels (10-s templates, any lag)
+
+Conversion of these runs: the 'Micromed' LSL stream written sample by sample as BrainVision float32 (values unchanged), events from the 'GraspMarkerStream' (`value`; on the recording's sample axis with `onset_lsl` kept, as for the other runs; `EffectiveSamplingFrequencyLSL` in `_ieeg.json`: 1024.0014-1024.0969 Hz, 2048.1164 Hz for sub-05 run-2; the LSL onsets were up to 37 ms early by the end of a run), electrodes of the new subjects from that release's electrode_locations.csv (`anatomical_label`, `PTD`; space and units not stated in the release). The source XDF files of OSF 867ag are not included. Added 0.538 h.
 
 ## Ethics
 
@@ -54,14 +72,91 @@ Approved by the Institutional Review Board of Maastricht University and Epilepsy
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0, matching the CC-BY-4.0 licence explicitly declared on both source OSF deposits (10.17605/OSF.IO/XW386 by Maarten C. Ottenhoff and 10.17605/OSF.IO/867AG by Maxime Verwoert).
+- Licence recorded for this deposit: CC-BY-4.0, matching the CC-BY-4.0 licence explicitly declared on both source OSF deposits (10.17605/OSF.IO/XW386 by Maarten C. Ottenhoff and 10.17605/OSF.IO/867AG by Maxime Verwoert). The `LICENSE` file is the CC-BY-4.0 licence text.
 - Ethics approvals recorded in dataset_description.json: Institutional Review Board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451) with written informed consent, covering both OSF xw386 (Ottenhoff et al. 2023, doi:10.3389/fnins.2023.1283491) and the five added runs from OSF 867ag (Verwoert, Ottenhoff, Herff et al. 2022, doi:10.1038/s41597-022-01542-9).
 
 ## Identifier-screen inventory
 
-- Converted BIDS recordings: all 42 BrainVision files across all 10 participants (sub-01..sub-10) read clean in the committed identifier screen (42/42 BrainVision files, zero findings).
-- Unread format (.xdf x16): sourcedata/osf-xw386/p1..p8/{execute,imagine}.xdf (16 files) are the original CC-BY-4.0 LSL XDF source recordings of sub-01..sub-08 from OSF xw386; the identifier screen marks .xdf as unread because it has no registered XDF reader. The five source XDF files from OSF 867ag are not included in sourcedata/ because three of them carry real recording dates in their headers.
+- BrainVision files (21 `.vhdr`, 21 `.eeg`, 21 `.vmrk`, all under `sub-01`..`sub-10/ieeg/`): converted directly from the Micromed EEG streams with zero subject identifiers or calendar dates in sidecars or BrainVision headers/markers (`Date` and `New Segment` dates redacted).
+- Unread format (`.xdf`, 16 files): `p1` through `p8` `{execute,imagine}.xdf` inside `sourcedata/osf-xw386/`. The identifier screen has no XDF reader, so it marks these files as unread. They are kept here as the native source of the converted recordings and are documented below so that their coverage is stated explicitly. They are the CC-BY-4.0 LSL recordings of OSF xw386 (Ottenhoff et al.), not a new data source.
+- In this repository's git-annex working copy the `.xdf` and BrainVision data files are annex pointers until their content is fetched (`git annex get`). The stream metadata below comes from the conversion report, which was written while the XDF files were read.
+
+Stream structure and mapping of the 16 XDF files (values from `code/conversion_report.json`, `xdf_info_fields`):
+
+Each file holds two streams: one EEG stream named `Micromed` (float32) and one marker stream carrying the `GraspMarkerStream` string markers. Each file was converted to exactly one BrainVision recording with the same number of samples as the EEG stream's single clock segment.
+
+| XDF file | EEG stream | channels | nominal rate (Hz) | effective LSL rate (Hz) | converted recording |
+|---|---|---|---|---|---|
+| `p1/execute.xdf` | Micromed | 133 | 2048 | 2048.0622 | `sub-01_task-execute` |
+| `p1/imagine.xdf` | Micromed | 133 | 2048 | 2048.0849 | `sub-01_task-imagine` |
+| `p2/execute.xdf` | Micromed | 130 | 1024 | 1024.0697 | `sub-02_task-execute` |
+| `p2/imagine.xdf` | Micromed | 130 | 1024 | 1024.0533 | `sub-02_task-imagine` |
+| `p3/execute.xdf` | Micromed | 128 | 1024 | 1024.0533 | `sub-03_task-execute` |
+| `p3/imagine.xdf` | Micromed | 128 | 1024 | 1024.0606 | `sub-03_task-imagine` |
+| `p4/execute.xdf` | Micromed | 127 | 1024 | 1024.0557 | `sub-04_task-execute` |
+| `p4/imagine.xdf` | Micromed | 127 | 1024 | 1024.0526 | `sub-04_task-imagine` |
+| `p5/execute.xdf` | Micromed | 125 | 1024 | 1024.0636 | `sub-05_task-execute` |
+| `p5/imagine.xdf` | Micromed | 125 | 1024 | 1024.0570 | `sub-05_task-imagine` |
+| `p6/execute.xdf` | Micromed | 130 | 1024 | 1024.3974 | `sub-06_task-execute` |
+| `p6/imagine.xdf` | Micromed | 130 | 1024 | 1024.3975 | `sub-06_task-imagine` |
+| `p7/execute.xdf` | Micromed | 130 | 1024 | 1024.0177 | `sub-07_task-execute` |
+| `p7/imagine.xdf` | Micromed | 130 | 1024 | 1024.0172 | `sub-07_task-imagine` |
+| `p8/execute.xdf` | Micromed | 127 | 1024 | 1024.0058 | `sub-08_task-execute` |
+| `p8/imagine.xdf` | Micromed | 127 | 1024 | 1024.0057 | `sub-08_task-imagine` |
+
+The 16 XDF files map one-to-one onto the 16 xw386 recordings (sub-01..sub-08). The five OSF 867ag runs (sub-03 run-2, sub-04 run-2, sub-05 run-2, sub-09, sub-10) have no XDF file in this dataset; they are BrainVision only (see above).
 
 ## At a glance
 
-- 10 participant(s); task(s): execute, imagine (conversion is converted from upstream recordings; details in Conversion below).
+- 10 participant(s), 21 BrainVision recording(s); tasks: execute, imagine (a BIDS-iEEG conversion; see "What was converted").
+
+## Directory layout
+
+```
+dataset_description.json
+README
+CHANGES
+LICENSE
+participants.tsv
+participants.json
+.bidsignore
+.gitattributes
+.gitignore
+.github/workflows/bids-validation.yml
+.github/workflows/pr-merge.yml
+.github/workflows/version-check.yml
+.nemar/metadata.json
+code/
+  README.md
+  PATHS.md
+  convert_to_bids.py
+  bids_common.py
+  add_867ag_runs.py
+  recompute_867ag_events.py
+  update_867ag_events.py
+  conversion_report.json
+derivatives/neuralreport/
+  README.md
+  dataset_description.json
+  report.html
+  summary.json
+sourcedata/
+  osf-xw386_node.json
+  osf-xw386/p1/ ... osf-xw386/p8/
+    electrode_locations.csv
+    execute.xdf
+    imagine.xdf
+sub-01..sub-10/ieeg/
+  sub-XX_space-Other_coordsystem.json
+  sub-XX_space-Other_electrodes.json
+  sub-XX_space-Other_electrodes.tsv
+  sub-XX_task-<execute|imagine>[_run-2]_channels.tsv
+  sub-XX_task-<execute|imagine>[_run-2]_events.json
+  sub-XX_task-<execute|imagine>[_run-2]_events.tsv
+  sub-XX_task-<execute|imagine>[_run-2]_ieeg.json
+  sub-XX_task-<execute|imagine>[_run-2]_ieeg.eeg
+  sub-XX_task-<execute|imagine>[_run-2]_ieeg.vhdr
+  sub-XX_task-<execute|imagine>[_run-2]_ieeg.vmrk
+```
+
+Task-level `events.json` files are per recording and sit in each `sub-XX/ieeg/` folder; there are no top-level task files.

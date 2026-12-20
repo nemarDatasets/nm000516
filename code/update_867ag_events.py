@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""nm000516 fixes, external review by J. Gadonneix (Oct 2026). Deterministic, idempotent; run from the dataset root:
-    python3 code/jfb1030_fix_nm000516.py <dir with the recomputed 867ag events + summary.json>
-The input dir is written by code/jfb1030_events_867ag.py (Voyager Job; reads the 5 OSF 867ag grasp_execute_1.xdf with the
+"""Fixes for this dataset (external review, Oct 2026). Deterministic, idempotent; run from the dataset root:
+    python3 code/update_867ag_events.py <dir with the recomputed 867ag events + summary.json>
+The input dir is written by code/recompute_867ag_events.py (reads the 5 OSF 867ag grasp_execute_1.xdf with the
 converter's pyxdf 1.17.5, clock sync + dejitter defaults, as the 1.0.1 xw386 event fix did).
 Item 1: `EKG+` typed ECG and `MKR1+`/`MKR2+` typed TRIG (were MISC) in every channels.tsv: these are the Micromed amplifier's
-  ECG and marker inputs (channel labels of the Micromed LSL stream; the same lab's sibling release OSF e23v9 = NEMAR nm000479
+  ECG and marker inputs (channel labels of the Micromed LSL stream; the same lab's sibling release OSF e23v9
   is typed this way). Values and units unchanged; ieeg.json channel counts recomputed from channels.tsv.
 Item 2: the 5 runs added from OSF 867ag (Oct 2026) had events on the LSL clock (onset = marker LSL time - first Micromed LSL
   time; sample = round(onset x nominal rate)) while their events.json describes the recording's sample axis (as the xw386 runs
@@ -114,11 +114,11 @@ if s != s0:
 assert "EKG+` input" in s and "since Oct 2026 on the recording's sample axis" in s
 
 cp = f"{ROOT}/CHANGES"; c = open(cp, encoding="utf-8").read()
-if "external review by J. Gadonneix" not in c:
+if "external review" not in c:
     L = c.split("\n"); i = 1
     while i < len(L) and L[i].startswith("  "):
         i += 1
-    L[i:i] = ["  - (Oct 2026, external review by J. Gadonneix) channels.tsv: EKG+ typed ECG, MKR1+/MKR2+ typed TRIG (were MISC); ieeg.json counts.",
-              "  - (Oct 2026, external review by J. Gadonneix) the 5 runs added from OSF 867ag: events moved from the LSL clock to the recording's sample axis (onset_lsl kept), EffectiveSamplingFrequencyLSL added; sub-09/sub-10 coordsystem text. Converter code/c14s2_conv_lit126.py aligned with 1.0.1 and these changes; 867ag event recompute in code/jfb1030_events_867ag.py, add-build script code/dep1024d_addbuild.py."]
+    L[i:i] = ["  - (Oct 2026, external review) channels.tsv: EKG+ typed ECG, MKR1+/MKR2+ typed TRIG (were MISC); ieeg.json counts.",
+              "  - (Oct 2026, external review) the 5 runs added from OSF 867ag: events moved from the LSL clock to the recording's sample axis (onset_lsl kept), EffectiveSamplingFrequencyLSL added; sub-09/sub-10 coordsystem text. Converter code/convert_to_bids.py aligned with 1.0.1 and these changes; 867ag event recompute in code/recompute_867ag_events.py, add-build script code/add_867ag_runs.py."]
     open(cp, "w", encoding="utf-8").write("\n".join(L)); changed.append("CHANGES")
 print("CHANGED", len(changed))

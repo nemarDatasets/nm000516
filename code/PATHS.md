@@ -1,9 +1,12 @@
-# Absolute paths in `code/` (close-out, 3 Nov 2026)
+# Paths used by `code/`
 
-The conversion scripts were run on Voyager (SDSC) inside Kubernetes Jobs and keep the paths of that environment. They are listed here instead of being edited, so the scripts stay exactly as run. To re-run a script, replace each path with the location named in the last column.
+No machine-specific absolute paths remain in these files. Each script needs the following placeholder replaced with a location on
+your system before it is run:
 
-| file | line | path as written | what it is / what to use |
-|---|---|---|---|
-| `code/c14s2_common.py` | 50 | `/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
-| `code/c14s2_common.py` | 65 | `/voyager/ceph/groups/sdp190` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
-| `code/c14s2_conv_lit126.py` | 17 | `harness/c14s2_conv_lit126.py` | shipped here as `code/c14s2_conv_lit126.py` |
+| placeholder | used in | what to use |
+|---|---|---|
+| `<PATH_TO_WORK>` | `bids_common.py` (default of the environment variable `R`) | set `R` to your working directory, or edit the default |
+| `<PATH_TO_QUOTA_ROOT>` | `bids_common.py` (free-space check) | any directory on the same file system as `R`, or remove the check |
+
+Scripts take the source directory and the NEMAR tree as command-line arguments (see the docstring at the top of each file), so
+no other paths are hard-coded.

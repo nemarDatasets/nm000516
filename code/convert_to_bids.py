@@ -1,20 +1,20 @@
-"""Convert wave c14 slice 2: src-literature-126 (OSF xw386 'sEEG - Continuous grasping dataset', licence CC-BY-4.0 per
+"""BIDS-iEEG conversion of OSF xw386 'sEEG - Continuous grasping dataset' (licence CC-BY-4.0 per
 OSF API) -> BIDS-iEEG. data.zip holds p1..p8/{execute,imagine}.xdf (LSL: 'Micromed' EEG stream, float32 microvolts, nominal
 2048 Hz + 'GraspMarkerStream' string markers) and electrode_locations.csv (name, type, location, coord_x/y/z).
 Each XDF -> BrainVision float32 (samples as recorded; LSL time stamps only used to place markers), markers -> events.tsv.
-Usage: python c14s2_conv_lit126.py src-literature-126"""
+Usage: python convert_to_bids.py osf-xw386"""
 import os, sys, json, glob, datetime, csv
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, H); sys.path.insert(0, os.path.join(H, "c14s2_pylib"))
-from c14s2_common import *  # noqa
+sys.path.insert(0, H)
+from bids_common import *  # noqa
 import pyxdf
 
-CID = sys.argv[1] if len(sys.argv) > 1 else "src-literature-126"
+CID = sys.argv[1] if len(sys.argv) > 1 else "osf-xw386"
 SRC = os.path.join(O5, CID)
 B = os.path.join(SRC, "_x", "data.zip.d")
 OUT = fresh_out(CID, need_tb=0.01); REP = rep_dir(CID)
-CONV = "harness/c14s2_conv_lit126.py (ieeg-nemar-20261005, convert wave c14 slice 2)"
+CONV = "code/convert_to_bids.py (BIDS-iEEG conversion of OSF xw386 and 867ag LSL XDF recordings to BrainVision float32)"
 node = fetch_json("https://api.osf.io/v2/nodes/xw386/")
 lic = fetch_json("https://api.osf.io/v2/licenses/563c1cf88c5e4a3877f9e96a/")
 contrib = fetch_json("https://api.osf.io/v2/nodes/xw386/contributors/?embed=users")
@@ -56,7 +56,7 @@ for pdir in parts:
                 types.append("SEEG" if r["type"].strip().lower() == "depth" else ("ECOG" if r["type"].strip().lower() in ("grid", "strip", "ecog") else "SEEG"))
                 desc.append(f"{r['type']} contact; location {r['location']}")
             else:
-                # jfb1030 (Oct 2026, external review by J. Gadonneix): Micromed ECG and marker inputs
+                # Micromed ECG and marker inputs (typed ECG/TRIG since version 1.0.1)
                 if nm == "EKG+":
                     types.append("ECG"); desc.append("ECG input of the Micromed amplifier (stream label EKG+)")
                 elif nm in ("MKR1+", "MKR2+"):
@@ -79,7 +79,7 @@ for pdir in parts:
             for t, v in zip(m["time_stamps"], m["time_series"]):
                 val = v[0] if isinstance(v, (list, np.ndarray)) else v
                 onset_lsl = float(t - ts[0])
-                # julien-fixes-1016: place the marker on the file's sample axis (Micromed sample nearest on the LSL clock);
+                # Place the marker on the file's sample axis (Micromed sample nearest on the LSL clock);
                 # the LSL onset drifts from sample / sf because the effective rate differs from the nominal one.
                 k = int(np.searchsorted(ts, t))
                 k = 0 if k <= 0 else (len(ts) - 1 if k >= len(ts) else (k if (ts[k] - t) < (t - ts[k - 1]) else k - 1))
@@ -109,11 +109,11 @@ wtsv(os.path.join(OUT, "participants.tsv"), ["participant_id", "release_id", "ag
 wjson(os.path.join(OUT, "participants.json"), {"release_id": {"Description": "participant folder in data.zip"}, "age": {"Description": "not given in the release", "Units": "year"},
       "sex": {"Description": "not given in the release"}})
 wjson(os.path.join(OUT, "dataset_description.json"), {
-    "Name": "sEEG - Continuous grasping dataset (OSF xw386)", "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": LIC,
+    "Name": "sEEG - Continuous grasping dataset", "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": LIC,
     "Authors": authors or ["n/a (see https://osf.io/xw386/)"],
     "HowToAcknowledge": "Cite the OSF project https://osf.io/xw386/ (sEEG - Continuous grasping dataset) and its associated publication.",
     "ReferencesAndLinks": ["https://osf.io/xw386/"], "SourceDatasets": [{"URL": "https://osf.io/xw386/"}],
-    "GeneratedBy": [{"Name": "ieeg-nemar-20261005 convert wave c14", "Description": CONV}]})
+    "GeneratedBy": [{"Name": "convert_to_bids.py", "Description": "BIDS-iEEG conversion of OSF xw386 and 867ag LSL XDF recordings to BrainVision float32 (code/convert_to_bids.py and code/add_867ag_runs.py)."}]})
 open(os.path.join(OUT, "README"), "w").write(f"""sEEG - Continuous grasping dataset (OSF xw386) - BIDS-iEEG conversion
 =================================================================
 
@@ -131,12 +131,12 @@ What was converted
 
 Converter: {CONV}; report in code/conversion_report.json.
 """)
-open(os.path.join(OUT, "CHANGES"), "w").write(f"1.0.0 {datetime.date.today().isoformat()}\n  - BIDS conversion of OSF xw386 (convert wave c14, October 2026).\n")
+open(os.path.join(OUT, "CHANGES"), "w").write(f"1.0.0\t{datetime.date.today().isoformat()}\n  - BIDS-iEEG conversion of OSF xw386 (October 2026).\n")
 rep["sourcedata"] = sourcedata_tree(B, os.path.join(OUT, "sourcedata", "osf-xw386"))
 wjson(os.path.join(OUT, "sourcedata", "osf-xw386_node.json"), node)
 open(os.path.join(OUT, ".bidsignore"), "w").write("sourcedata/\ncode/\n")
 os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
-for f in ("c14s2_conv_lit126.py", "c14s2_common.py"):
+for f in ("convert_to_bids.py", "bids_common.py"):
     shutil.copyfile(os.path.join(H, f), os.path.join(OUT, "code", f))
 rep["n_files"], rep["bytes"] = tree_stats(OUT)
 wjson(os.path.join(OUT, "code", "conversion_report.json"), rep); wjson(os.path.join(REP, "conversion_report.json"), rep)

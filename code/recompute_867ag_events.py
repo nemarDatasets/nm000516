@@ -1,7 +1,6 @@
-"""nm000516: recompute the events of the 5 runs added from OSF 867ag on the recording's sample axis (Voyager Job; jfb1030,
-Oct 2026, external review by J. Gadonneix). Reads the release's grasp_execute_1.xdf (pyxdf 1.17.5 as in the converter, clock
+"""Recompute the events of the 5 runs added from OSF 867ag on the recording's sample axis (Oct 2026, external review). Reads the release's grasp_execute_1.xdf (pyxdf 1.17.5 as in the converter, clock
 sync + dejitter defaults); sample = Micromed sample nearest to each marker time stamp, onset = sample / nominal rate,
-onset_lsl = marker time - first Micromed time. Usage: python jfb1030_events_867ag.py <867ag data.zip extract dir> <NEMAR tree> <out dir>"""
+onset_lsl = marker time - first Micromed time. Usage: python recompute_867ag_events.py <867ag data.zip extract dir> <NEMAR tree> <out dir>"""
 import csv, json, os, sys
 import numpy as np
 import pyxdf

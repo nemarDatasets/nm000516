@@ -1,6 +1,6 @@
 {
-  "cid": "src-literature-126",
-  "converter": "harness/c14s2_conv_lit126.py (ieeg-nemar-20261005, convert wave c14 slice 2)",
+  "cid": "osf-xw386",
+  "converter": "code/convert_to_bids.py (BIDS-iEEG conversion of OSF xw386 and 867ag LSL XDF recordings to BrainVision float32)",
   "osf_license_name": "CC-By Attribution 4.0 International",
   "licence_written": "CC-BY-4.0",
   "runs": [
@@ -215,7 +215,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -224,31 +224,31 @@
         "23577738.765572876"
       ],
       "uid": [
-        "703cf447-dab4-4d61-be99-b604ca7d5fe5"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 2048.0622301323433,
@@ -282,7 +282,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -291,31 +291,31 @@
         "23577738.765572876"
       ],
       "uid": [
-        "703cf447-dab4-4d61-be99-b604ca7d5fe5"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 2048.08491991377,
@@ -349,7 +349,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -358,31 +358,31 @@
         "164136.82166112101"
       ],
       "uid": [
-        "0c6d518b-9dec-4e84-92d4-fd9a0ab7e71f"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16574"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16574"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.0697293478768,
@@ -416,7 +416,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -425,31 +425,31 @@
         "164136.82166112101"
       ],
       "uid": [
-        "0c6d518b-9dec-4e84-92d4-fd9a0ab7e71f"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16574"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16574"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.0532598997518,
@@ -483,7 +483,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -492,31 +492,31 @@
         "10432399.354801811"
       ],
       "uid": [
-        "8949c079-8379-49bd-80e8-fae1b30dd6d3"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.0532952920325,
@@ -550,7 +550,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -559,31 +559,31 @@
         "10432399.354801811"
       ],
       "uid": [
-        "8949c079-8379-49bd-80e8-fae1b30dd6d3"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 1,
       "effective_srate": 1024.0605647083748,
@@ -617,7 +617,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -626,31 +626,31 @@
         "10426734.192347664"
       ],
       "uid": [
-        "d7adbdac-6e67-463f-a434-958865c7d69c"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.0556525077116,
@@ -684,7 +684,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -693,31 +693,31 @@
         "10426734.192347664"
       ],
       "uid": [
-        "d7adbdac-6e67-463f-a434-958865c7d69c"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.052555389894,
@@ -751,7 +751,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -760,31 +760,31 @@
         "12677917.749030456"
       ],
       "uid": [
-        "00143e92-8357-46de-aefa-e6f56368cb62"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.0636327738082,
@@ -818,7 +818,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -827,31 +827,31 @@
         "12677917.749030456"
       ],
       "uid": [
-        "00143e92-8357-46de-aefa-e6f56368cb62"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.0570185084935,
@@ -885,7 +885,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -894,31 +894,31 @@
         "1641309.570024058"
       ],
       "uid": [
-        "45983a7f-5690-4230-8706-b49ef503d36d"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.397441113466,
@@ -952,7 +952,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -961,31 +961,31 @@
         "1641309.570024058"
       ],
       "uid": [
-        "45983a7f-5690-4230-8706-b49ef503d36d"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.3975335410726,
@@ -1019,7 +1019,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -1028,31 +1028,31 @@
         "712.34738701799995"
       ],
       "uid": [
-        "319326c8-56c1-4940-8c84-218dcd11f01d"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.0177453580725,
@@ -1086,7 +1086,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "version": [
         "1.1000000000000001"
@@ -1095,31 +1095,31 @@
         "712.34738701799995"
       ],
       "uid": [
-        "319326c8-56c1-4940-8c84-218dcd11f01d"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2154"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.0172282849144,
@@ -1150,7 +1150,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "nominal_srate": [
         "1024.000000000000"
@@ -1162,31 +1162,31 @@
         "1460559.681971400"
       ],
       "uid": [
-        "e01ef7af-9fbb-4ce8-a645-03b86fb496fb"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2262"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.0057954691556,
@@ -1217,7 +1217,7 @@
         "float32"
       ],
       "source_id": [
-        "myuid34234"
+        "<redacted>"
       ],
       "nominal_srate": [
         "1024.000000000000"
@@ -1229,31 +1229,31 @@
         "1460559.681971400"
       ],
       "uid": [
-        "e01ef7af-9fbb-4ce8-a645-03b86fb496fb"
+        "<redacted>"
       ],
       "session_id": [
         "default"
       ],
       "hostname": [
-        "PC2262"
+        "<redacted>"
       ],
       "v4address": [
-        null
+        "<redacted>"
       ],
       "v4data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v4service_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6address": [
-        null
+        "<redacted>"
       ],
       "v6data_port": [
-        "16572"
+        "<redacted>"
       ],
       "v6service_port": [
-        "16572"
+        "<redacted>"
       ],
       "stream_id": 2,
       "effective_srate": 1024.0057203983388,

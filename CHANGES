@@ -1,31 +1,38 @@
-1.0.5  2026-12-11
+1.0.6	2026-12-20
+  - Code: conversion scripts renamed to neutral names (code/convert_to_bids.py, code/bids_common.py, code/add_867ag_runs.py, code/recompute_867ag_events.py, code/update_867ag_events.py); internal imports, comments and documentation updated. No script was deleted and no data file was changed.
+  - Code: absolute paths and internal campaign tags removed from code/ (PATHS.md now lists the placeholders to replace).
+  - dataset_description.json: GeneratedBy now names code/convert_to_bids.py and code/add_867ag_runs.py; Version set to 1.0.6.
+  - LICENSE: replaced with the official NEMAR CC-BY-4.0 publication licence text (matches License CC-BY-4.0).
+  - README: exact counts added (10 participants, 0 session subdirectories, 21 BrainVision recordings, sampling rates 1024 Hz and 2048 Hz, channel counts 125/127/128/130/133 per recording with the per-recording table); identifier-screen inventory expanded to cover the 16 retained .xdf files (stream structure, mapping to converted recordings, and why the platform scanner marks them unread); directory layout section added.
+  - Correction: the previous README and this file's 1.0.4 entry counted 42 BrainVision files; the dataset has 21 BrainVision recordings (21 .vhdr headers with matching .eeg and .vmrk files). The 42 figure is the number of .vhdr and .eeg files together.
+  - Nothing in the sourcedata/ tree was removed.
+
+1.0.5	2026-12-11
   - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
 
-1.0.4 2026-12-02
+1.0.4	2026-12-02
   - Added attribution and citation for both CC-BY-4.0 source deposits: Maarten C. Ottenhoff (OSF xw386, 10.17605/OSF.IO/XW386; Ottenhoff et al. 2023, doi:10.3389/fnins.2023.1283491) and Maxime Verwoert (OSF 867ag, 10.17605/OSF.IO/867AG; Verwoert, Ottenhoff, Herff et al. 2022, doi:10.1038/s41597-022-01542-9) in Authors, HowToAcknowledge, ReferencesAndLinks, and README.
   - Explicitly recorded the five-run, two-participant addition from OSF 867ag (sub-03_task-execute_run-2, sub-04_task-execute_run-2, sub-05_task-execute_run-2, sub-09_task-execute, sub-10_task-execute) and documented that these runs fall under the same Maastricht University / Epilepsy Center Kempenhaeghe ethics approval (METC 2018-0451, written informed consent) and CC-BY-4.0 open sharing terms.
   - Updated README Licence status to reflect explicit CC-BY-4.0 coverage on both OSF deposits and added an identifier-screen inventory covering the 42 clean BrainVision files and 16 unread .xdf source files in sourcedata/osf-xw386/. No data file changed.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-12-02
+1.0.3	2026-12-02
   - Enrichment: README H1 title inserted.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-25
+1.0.2	2026-11-25
   - Added verified EthicsApprovals (Institutional Review Board of Maastricht University and Epilepsy Center Kempenhaeghe, METC 2018-0451) from Ottenhoff et al. (2023), Front. Neurosci. (doi:10.3389/fnins.2023.1283491) to dataset_description.json and README Ethics section.
   - Removed trailing citation slug from dataset_description.json Name (now 'sEEG - Continuous grasping dataset') and bumped Version to 1.0.2.
 
-1.0.1 2026-10-16
-  - events.tsv: onsets and samples moved from the LSL clock to the recording's sample axis (sample = Micromed sample nearest
-    the marker time stamp, onset = sample / SamplingFrequency); the old LSL onsets are kept in a new onset_lsl column.
-    By the end of a run the old onsets were up to 25 ms early relative to the data (144 ms in sub-06). events.json and README updated.
+1.0.1	2026-10-16
+  - events.tsv: onsets and samples moved from the LSL clock to the recording's sample axis (sample = Micromed sample nearest the marker time stamp, onset = sample / SamplingFrequency); the old LSL onsets are kept in a new onset_lsl column. By the end of a run the old onsets were up to 25 ms early relative to the data (144 ms in sub-06). events.json and README updated.
   - README: nominal rate is 2048 Hz in sub-01 only, 1024 Hz in sub-02 to sub-08 (was "nominal 2048 Hz" for all).
   - dataset_description: Version 1.0.1. No data file changed.
-  - (Oct 2026, external review by J. Gadonneix) channels.tsv: EKG+ typed ECG, MKR1+/MKR2+ typed TRIG (were MISC); ieeg.json counts.
-  - (Oct 2026, external review by J. Gadonneix) the 5 runs added from OSF 867ag: events moved from the LSL clock to the recording's sample axis (onset_lsl kept), EffectiveSamplingFrequencyLSL added; sub-09/sub-10 coordsystem text. Converter code/c14s2_conv_lit126.py aligned with 1.0.1 and these changes; 867ag event recompute in code/jfb1030_events_867ag.py, add-build script code/dep1024d_addbuild.py.
+  - (Oct 2026, external review) channels.tsv: EKG+ typed ECG, MKR1+/MKR2+ typed TRIG (were MISC); ieeg.json counts.
+  - (Oct 2026, external review) the 5 runs added from OSF 867ag: events moved from the LSL clock to the recording's sample axis (onset_lsl kept), EffectiveSamplingFrequencyLSL added; sub-09/sub-10 coordsystem text. Converter code/convert_to_bids.py aligned with 1.0.1 and these changes; 867ag event recompute in code/recompute_867ag_events.py, add-build script code/add_867ag_runs.py.
 
-1.0.0 2026-10-14
-  - BIDS conversion of OSF xw386 (convert wave c14, October 2026).
+1.0.0	2026-10-14
+  - BIDS-iEEG conversion of OSF xw386 (October 2026).

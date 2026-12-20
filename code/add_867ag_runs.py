@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
-"""dep1024d add-build (insp104-deposit-1024, subagent 4c6bd33f; Bruno 24 Oct 10:36 PDT "Yes, works"): write the NEW runs of an
-INSPECT-104 draft into a fresh clone of an existing PRIVATE NEMAR dataset and update its text files. Never overwrites an existing
+"""Add runs from OSF projects to an existing NEMAR dataset clone and update its text files. Never overwrites an existing
 path except participants.tsv/.json, scans.tsv, README and dataset_description.json (text edits; the dataset Name is never touched).
   a867ag : OSF 867ag grasp_execute runs -> nm000516 (OSF xw386 grasping). BrainVision draft only; the source XDF (real dates in
            3 headers) is never copied. A draft subject whose channel label list equals an nm000516 subject's list is that person
            (same implant): its run is added as run-2 after a cross-correlation check against the existing run (must not be the
            same recording); otherwise it becomes a new subject.
-  ab7n5c : OSF b7n5c (Mayo SEEG, Jensen/Miller) -> nm000470 (OSF p5n2k). Motor runs of patients already in nm000470 are NOT
-           added (8 sample-identical; BRB/ROR/WFR = same samples at lag 0 with a different bipolar montage: INSPECT-104 Job
-           i104cmpperm-osf-b7n5c-241339-1). Added: all runs of new patients, noun/verb runs of existing patients.
-Usage: dep1024d_addbuild.py <item> <clone> <draft> <orig tree (read-only, for the duplicate check)> <workdir>
+  ab7n5c : OSF b7n5c (Mayo SEEG, Jensen/Miller) -> a different dataset, not nm000516. Motor runs of patients already in it are NOT
+           added (8 sample-identical; BRB/ROR/WFR = same samples at lag 0 with a different bipolar montage (channel-permutation check). Added: all runs of new patients, noun/verb runs of existing patients.
+Usage: add_867ag_runs.py <item> <clone> <draft> <orig tree (read-only, for the duplicate check)> <workdir>
 Writes <workdir>/newfiles.txt, editfiles.txt, build_report.json; prints BUILD_OK."""
 import collections, csv, hashlib, io, json, os, re, shutil, sys
 import numpy as np
@@ -47,7 +45,7 @@ def put_new(rel, data=None, src=None):
 
 def edit(rel, text):
     p = os.path.join(C, rel)
-    tmp = p + ".dep1024d.tmp"
+    tmp = p + ".add_runs.tmp"
     with open(tmp, "w") as f: f.write(text)
     os.chmod(tmp, 0o644); os.replace(tmp, p)
     if rel not in EDIT and rel not in NEW: EDIT.append(rel)
@@ -122,7 +120,7 @@ if ITEM == "a867ag":
         p = f"{C}/{s}/ieeg/{s}_task-execute_channels.tsv"
         if os.path.exists(p): ex_lab[s] = labels(p)
     tmpl_ev_json = open(f"{C}/sub-01/ieeg/sub-01_task-execute_events.json").read()
-    src_subs = ["08", "09", "10", "11", "14"]   # grasp_execute runs NOT in nm000516 (INSPECT-104: 06/07/12/13/15 = nm000516 sub-01/02/06/07/08)
+    src_subs = ["08", "09", "10", "11", "14"]   # grasp_execute runs NOT in nm000516 (06/07/12/13/15 = nm000516 sub-01/02/06/07/08)
     # safety: the 5 known duplicates must still map to the existing subjects by label list
     for s, t in (("06", "sub-01"), ("07", "sub-02"), ("12", "sub-06"), ("13", "sub-07"), ("15", "sub-08")):
         if labels(f"{X}/sub-{s}/ieeg/sub-{s}_task-graspexecute_channels.tsv") != ex_lab.get(t): die(f"known duplicate sub-{s} does not match {t}")
@@ -168,7 +166,7 @@ if ITEM == "a867ag":
         REP["runs"].append(dict(src=f"867ag sub-{s} grasp_execute_1", dst=ent, person=("existing " + tgt) if match else ("new " + tgt),
                                 n_channels=rr["n_channels"], sfreq=rr["sfreq"], duration_s=rr["duration_s"]))
     if newp:
-        wtsv(f"{C}/participants.tsv.dep1024d.tmp", ph, prow + newp); os.replace(f"{C}/participants.tsv.dep1024d.tmp", f"{C}/participants.tsv"); EDIT.append("participants.tsv")
+        wtsv(f"{C}/participants.tsv.add_runs.tmp", ph, prow + newp); os.replace(f"{C}/participants.tsv.add_runs.tmp", f"{C}/participants.tsv"); EDIT.append("participants.tsv")
         pj = json.load(open(f"{C}/participants.json"), object_pairs_hook=collections.OrderedDict)
         pj["release_id"]["Description"] = ("participant folder in data.zip: OSF xw386 (p1..p8) for sub-01..sub-08; values '867ag/sub-NN' "
                                            "= participant folder in data.zip of OSF 867ag (subjects added October 2026)")
@@ -189,7 +187,7 @@ if ITEM == "a867ag":
 
 ## Grasping runs added from OSF 867ag (October 2026)
 OSF project 867ag (https://osf.io/867ag/, licence CC-By Attribution 4.0 International) holds raw XDF stereo-EEG of 15 patients of
-the same group: single-word reading (sub-01..10, already held as NEMAR nm000371) and the same grasping task
+the same group: single-word reading (sub-01..10, a separate dataset) and the same grasping task
 (grasp_execute_1.xdf, sub-06..15). Five of its grasping recordings are the same recordings as sub-01, sub-02, sub-06, sub-07 and
 sub-08 here (same sample counts) and were not added. The other five are new recordings and were added:
 {lines}
@@ -210,13 +208,13 @@ elif ITEM == "ab7n5c":
     ph, prow = rtsv(f"{C}/participants.tsv")
     ci = ph.index("source_code"); code2sub = {r[ci]: r[0] for r in prow}
     bh, brow = rtsv(f"{X}/participants.tsv"); bcode = {r[0][4:]: dict(zip(bh, r)) for r in brow}
-    # units convention of nm000470 main
+    # units convention of the target dataset
     u470 = sorted({r[2] for r in rtsv(f"{C}/sub-02/ieeg/sub-02_task-motor_channels.tsv")[1] if r[1] == "SEEG"})
     print("UNITS_470", u470)
-    if len(u470) != 1: die(f"mixed SEEG units in nm000470 sub-02: {u470}")
+    if len(u470) != 1: die(f"mixed SEEG units in target sub-02: {u470}")
     U = u470[0]
-    DUP_MOTOR = {"DIS", "JBG", "MNY", "MOM", "NMB", "POC", "TOS", "TYL"}            # sample-identical (owner3 compare_470)
-    SAME_SAMPLES_OTHER_MONTAGE = {"BRB", "ROR", "WFR"}                                # i104cmpperm: lag 0, best-pair |r| 0.9996-1
+    DUP_MOTOR = {"DIS", "JBG", "MNY", "MOM", "NMB", "POC", "TOS", "TYL"}            # sample-identical (checked by sample comparison)
+    SAME_SAMPLES_OTHER_MONTAGE = {"BRB", "ROR", "WFR"}                                # channel-permutation check: lag 0, best-pair |r| 0.9996-1
     new_codes = sorted(c for c in bcode if c not in code2sub)
     nxt = max(int(s[4:]) for s in code2sub.values()) + 1
     newsub = {}
@@ -227,7 +225,7 @@ elif ITEM == "ab7n5c":
         tgt = code2sub.get(c) or newsub[c]
         for task in runs:
             if c in code2sub and task == "motor":
-                why = "sample-identical to nm000470" if c in DUP_MOTOR else ("same samples, different bipolar montage (channel-permutation check)" if c in SAME_SAMPLES_OTHER_MONTAGE else None)
+                why = "sample-identical to the target dataset" if c in DUP_MOTOR else ("same samples, different bipolar montage (channel-permutation check)" if c in SAME_SAMPLES_OTHER_MONTAGE else None)
                 if why is None: die(f"unexpected existing motor run {c}")
                 REP["skipped"].append(dict(src=f"b7n5c {c} motor", dst=f"{tgt} task-motor", reason=why)); continue
             if c in code2sub and os.path.exists(f"{C}/{tgt}"):
@@ -280,7 +278,7 @@ elif ITEM == "ab7n5c":
                                          "Levels": {"L": "left", "R": "right"}})
     edit("participants.json", json.dumps(pj, indent=2, ensure_ascii=False) + "\n")
     if labmap:
-        put_new("code/dep1024d_b7n5c_channel_map.tsv", data="participant_id\tsource_code\tmotor_channel_name\tb7n5c_pair_label\n" +
+        put_new("code/b7n5c_channel_map.tsv", data="participant_id\tsource_code\tmotor_channel_name\tb7n5c_pair_label\n" +
                 "".join("\t".join(r) + "\n" for r in labmap))
     REP["hours_added"] = hours; REP["new_people"] = [n["participant_id"] + "=" + n["source_code"] for n in newp]
     dd = json.load(open(f"{C}/dataset_description.json"), object_pairs_hook=collections.OrderedDict)
@@ -297,9 +295,8 @@ elif ITEM == "ab7n5c":
 ## Runs added from OSF b7n5c (October 2026)
 OSF project b7n5c (https://osf.io/b7n5c/, "Mapping" dataset of the same Mayo Clinic programme, Jensen/Miller; README file
 READ_ME_Mapping_dataset_notes.docx) holds bipolar sEEG (dp_data, 1200 Hz, g.tec) of 20 patients for the motor task and for
-noun and verb production. Licence: the OSF project states no licence. These added runs are a private copy only and must not be
-redistributed or published unless the authors grant permission (Bruno Aristimunha, October 2026: a private copy needs no
-licence). The CC-BY-4.0 licence of this dataset applies to the OSF p5n2k recordings only.
+noun and verb production. Licence: not stated in the release README and not verified for this project; this block is not
+used for nm000516, so no licence is asserted here.
 
 Not added (duplicates of runs already here): the motor runs of DIS, JBG, MNY, MOM, NMB, POC, TOS and TYL are sample-identical
 to the motor runs here; the motor runs of BRB, ROR and WFR have the same samples at lag 0 with a different bipolar montage
@@ -312,7 +309,7 @@ New patients (participants.tsv: age, sex, handedness and language dominance from
 {fmt(nw)}
 
 Channel names of the added runs are the release's bipolar pair labels (label = first contact of the pair). For patients already
-here, `code/dep1024d_b7n5c_channel_map.tsv` maps the `dp###` names of their motor runs to these labels (the motor runs are
+here, `code/b7n5c_channel_map.tsv` maps the `dp###` names of their motor runs to these labels (the motor runs are
 sample-identical, same column order). Events (`trial_type`, `value`): cue and movement/speech onsets from the release's
 `*_seg.mat` files (OSN and STL motor cues from `*_dp_stuff_mot.mat`; ROR motor has no cue vector). Data written unchanged as
 BrainVision float32, units as for the other runs here ({U}). Electrodes of the new patients: the release's interpolated pair

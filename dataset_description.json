@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "Authors": [
     "Maarten C. Ottenhoff",
     "Maxime Verwoert"
@@ -32,8 +32,8 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "ieeg-nemar-20261005 convert wave c14",
-      "Description": "harness/c14s2_conv_lit126.py (ieeg-nemar-20261005, convert wave c14 slice 2)"
+      "Name": "convert_to_bids.py",
+      "Description": "BIDS-iEEG conversion of OSF xw386 and 867ag LSL XDF recordings to BrainVision float32 (code/convert_to_bids.py and code/add_867ag_runs.py)."
     }
   ],
   "EthicsApprovals": [

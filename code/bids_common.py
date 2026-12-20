@@ -1,4 +1,4 @@
-"""Convert wave c14 slice 2 shared helpers (run inside Voyager Jobs)."""
+"""Shared helpers for the BIDS-iEEG conversion (convert_to_bids.py)."""
 import glob, json, os, re, sys, shutil, hashlib, datetime
 import numpy as np
 import scipy.io as sio, h5py
@@ -46,8 +46,8 @@ def mat(p):
 
 
 
-# ---------------------------------------------------------------- BIDS writing helpers (slice 2)
-R = os.environ.get("R", "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005")
+# ---------------------------------------------------------------- BIDS writing helpers
+R = os.environ.get("R", "<PATH_TO_WORK>")  # set R to your working directory
 O5 = os.path.join(R, "work", "open500")
 CH_COLS = ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "status_description", "description"]
 
@@ -62,7 +62,7 @@ def rep_dir(cid):
 
 def quota_free_tb():
     try:
-        q = "/voyager/ceph/groups/sdp190"
+        q = "<PATH_TO_QUOTA_ROOT>"
         for cand in ("/quota-group", q, R):
             try:
                 mx = int(os.getxattr(cand, "ceph.quota.max_bytes")); used = int(os.getxattr(cand, "ceph.dir.rbytes"))
@@ -196,7 +196,7 @@ def tree_stats(o):
 def fetch_json(url):
     import urllib.request
     try:
-        return json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "ieeg-nemar-convert"}), timeout=60))
+        return json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "bids-ieeg-convert"}), timeout=60))
     except Exception as e:
         return {"error": repr(e)}
 
