@@ -1,3 +1,6 @@
+1.0.7	2026-12-22
+  - Generated full static-SVG NeuralReport QC summary under derivatives/neuralreport/ and updated Version to 1.0.7.
+
 1.0.6	2026-12-20
   - Code: conversion scripts renamed to neutral names (code/convert_to_bids.py, code/bids_common.py, code/add_867ag_runs.py, code/recompute_867ag_events.py, code/update_867ag_events.py); internal imports, comments and documentation updated. No script was deleted and no data file was changed.
   - Code: absolute paths and internal campaign tags removed from code/ (PATHS.md now lists the placeholders to replace).
