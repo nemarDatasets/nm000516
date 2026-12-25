@@ -1,4 +1,5 @@
 1.0.7	2026-12-22
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Generated full static-SVG NeuralReport QC summary under derivatives/neuralreport/ and updated Version to 1.0.7.
 
 1.0.6	2026-12-20
