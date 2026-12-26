@@ -24,7 +24,7 @@ Each recording sidecar carries a `StudyApprovalScope` value. Only `primary` refe
 
 Use the recording sidecar field `SourceDatasetDOI` to select the study before grouping by participant. The primary DOI, `10.17605/osf.io/xw386`, selects exactly eight execution and imagery pairs (16 recordings, 1.7295 hours). The second DOI, `10.17605/osf.io/867ag`, identifies five execution recordings (0.5377 hours). Exclude all five from analyses of the primary cohort.
 
-Run `python3 code/primary_study.py` to check the archive metadata, approval quotation, citations, selection, channel tables and BrainVision references. Add `--verify-signals` to check the 16 signal files against the conversion digest. To export them with their own participant dictionary, citation and change log, supply a new directory outside the dataset. Export verifies the signals before writing and leaves the originals in place.
+Run `python3 code/primary_study.py` to check the archive metadata, approval quotation, citations, selection, channel tables, contact names and BrainVision references. Add `--verify-signals` to check the 16 signal files against the conversion digest. To export them with their own participant dictionary, citation and change log, supply a new directory outside the dataset. Export verifies the signals before writing and leaves the originals in place.
 
 ## Source
 
@@ -44,7 +44,17 @@ The tree contains BrainVision data and BIDS tables. It excludes the native XDF f
 
 ## Directory layout
 
-The root contains dataset_description.json, participants.tsv and participants.json. Each `sub-*/ieeg/` directory holds BrainVision triplets (`.vhdr`, `.eeg`, `.vmrk`), recording metadata, channel tables and event files. Electrode tables include source coordinates for the eight primary labels and two additional labels. For the three recordings formerly grouped with primary participants, the tables list the SEEG contacts, groups and descriptions from each recording’s own channel table. Coordinates and contact sizes are marked `n/a` because the primary electrode locations cannot be assigned to those recordings. The conversion scripts live in `code/`. ## Reading the quality report
+The root contains dataset_description.json, participants.tsv and participants.json. Each `sub-*/ieeg/` directory holds BrainVision triplets (`.vhdr`, `.eeg`, `.vmrk`), recording metadata, channel tables and event files. Electrode tables include source coordinates for the eight primary labels and two additional labels. For the three recordings formerly grouped with primary participants, the tables list the SEEG contacts, groups and descriptions from each recording’s own channel table. Coordinates and contact sizes are marked `n/a` because the primary electrode locations cannot be assigned to those recordings. The conversion scripts live in `code/`.
+
+## Matching channels to contacts
+
+Join the SEEG rows of each channels table to the electrode table in the same folder by `name`. Row order differs. Use the channels table for the order of signals in the BrainVision file. A contact listed only in the electrode table has no corresponding SEEG signal in that recording.
+
+The eight primary electrode tables contain 957 depth contacts. Of those, 859 appear in both tasks and 98 appear in neither. Each task therefore contributes 859 SEEG channel rows. The five added recordings contribute 488 more, for 2,206 in all. These counts use contact names within each folder and do not link people across projects.
+
+[Ottenhoff et al. (2023)](https://doi.org/10.3389/fnins.2023.1283491) report 956 implanted contacts in “Electrode coverage” and 42 to 125 recordable contacts per participant in “Participants”. The primary files have 54 to 127 SEEG channels per recording. The conversion classifies channels by matching stream labels to the source depth contacts. The paper does not explain the one-contact difference or specify how to reproduce its recordable range from the files. The contact names and anatomical labels match all eight electrode_locations.csv files in the primary archive. Do not use these counts to infer which contacts entered the published analysis.
+
+## Reading the quality report
 
 The [QC summary](derivatives/neuralreport/summary.json) counts all 21 recordings. Its subject count of 13 refers to project labels. The [static HTML report](derivatives/neuralreport/report.html) describes a selection of three labels and omits the interactive timelines and event browser. “No signal check” means the light report gives no verdict on decoding performance. For cue timing, use each recording’s `_events.tsv` table.
 

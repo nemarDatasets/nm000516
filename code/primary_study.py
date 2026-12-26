@@ -65,12 +65,22 @@ def check_channels(sidecar, metadata):
         counts[k] != metadata[v + "ChannelCount"] for k, v in types.items()
     ):
         raise ValueError("Unexpected primary channel inventory")
+    subject = sidecar.parents[1].name
+    electrodes = sidecar.with_name(f"{subject}_space-Other_electrodes.tsv")
+    with electrodes.open(newline="") as f:
+        names = [row["name"] for row in csv.DictReader(f, delimiter="\t")]
+    if len(names) != len(set(names)) or not all(names):
+        raise ValueError("Missing or duplicate electrode name")
+    recorded = {row["name"] for row in channels if row["type"] == "SEEG"}
+    if len(recorded) != counts["SEEG"] or not recorded.issubset(names):
+        raise ValueError("SEEG channels must match distinct electrode names")
     for index, row in enumerate(channels, 1):
         name = fields[f"Ch{index}"].split(",", 1)[0].replace(r"\1", ",")
         if name != row["name"] or float(row["sampling_frequency"]) != rate:
             raise ValueError("Channel order or rate differs from the BrainVision header")
         if row["type"] == "SEEG" and row["reference"] != metadata["iEEGReference"]:
             raise ValueError("Contact reference differs from the recording sidecar")
+    return recorded
 
 
 def check_events(sidecar, metadata):
@@ -100,6 +110,7 @@ def check_events(sidecar, metadata):
 def select_primary():
     selected = []
     other_subjects = set()
+    contacts = {}
     for sidecar in sorted(ROOT.glob("sub-*/ieeg/*_ieeg.json")):
         metadata = json.loads(sidecar.read_text())
         primary = metadata["SourceDatasetDOI"] == DOI
@@ -121,7 +132,9 @@ def select_primary():
                 suffix = ".eeg" if field == "DataFile" else ".vmrk"
                 if names != [sidecar.with_suffix(suffix).name]:
                     raise ValueError("BrainVision reference leaves the selected recording")
-            check_channels(sidecar, metadata)
+            recorded = check_channels(sidecar, metadata)
+            if contacts.setdefault(subject, recorded) != recorded:
+                raise ValueError("Primary tasks have different SEEG contact sets")
             check_events(sidecar, metadata)
             selected.append(sidecar)
         else:
@@ -203,6 +216,9 @@ def export_primary(destination, spdx_license=None):
         "## Recordings\n\nEach sub-*/ieeg/ folder contains task-execute (actual grasping) "
         "and task-imagine (imagined grasping). Use events.tsv for the 30 left and 30 right "
         "cues per recording. The marker files contain only a segment boundary. "
+        "Match SEEG channels to contacts by name within each folder. The eight electrode "
+        "tables contain 957 depth contacts, compared with 956 reported in the paper. "
+        "Of the 957, 859 occur in both tasks and 98 in neither. "
         "Electrode coordinate space and units are unspecified.\n\n"
         f"## Ethics\n\n[Ottenhoff et al. (2023)]({PAPER})\n\n> {dd['EthicsApprovals'][0]}\n")
 
