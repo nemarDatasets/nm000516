@@ -1,131 +1,131 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
-LB2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LB	good	n/a	Left-Cerebral-White-Matter
-LB3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LB	good	n/a	Left-Cerebral-White-Matter
-LB4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LB	good	n/a	ctx_lh_S_front_inf
-LB5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LB	good	n/a	ctx_lh_G_front_inf-Triangul
-LB6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LB	good	n/a	ctx_lh_G_front_inf-Triangul
-LB7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LB	good	n/a	ctx_lh_G_front_inf-Triangul
-LB8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LB	good	n/a	Unknown
-LF1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Unknown
-LF2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Unknown
-LF3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	ctx_lh_G_front_sup
-LF4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	ctx_lh_G_and_S_cingul-Ant
-LF5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
-LF9	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	ctx_lh_S_front_middle
-LF10	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
-LF11	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
-LF12	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Left-Cerebral-White-Matter
-LF13	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	ctx_lh_G_front_middle
-LF14	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	Unknown
-LF15	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LF	good	n/a	ctx_lh_G_front_inf-Opercular
-LH1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Hippocampus
-LH2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Hippocampus
-LH3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Hippocampus
-LH4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Inf-Lat-Vent
-LH5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Inf-Lat-Vent
-LH6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
-LH9	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	ctx_lh_S_temporal_sup
-LH10	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	ctx_lh_S_temporal_sup
-LH11	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	ctx_lh_S_temporal_sup
-LH12	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Left-Cerebral-White-Matter
-LH13	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	ctx_lh_G_temporal_middle
-LH14	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LH	good	n/a	Unknown
-LL1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LL	good	n/a	ctx_lh_S_circular_insula_inf
-LL2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LL	good	n/a	ctx_lh_S_circular_insula_inf
-LL3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LL	good	n/a	Left-Cerebral-White-Matter
-LL4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LL	good	n/a	ctx_lh_G_temp_sup-Lateral
-LL5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LL	good	n/a	Unknown
-LL6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LL	good	n/a	ctx_lh_G_and_S_subcentral
-LL7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LL	good	n/a	Left-Cerebral-White-Matter
-LL8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LL	good	n/a	ctx_lh_G_and_S_subcentral
-LM1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LM	good	n/a	Unknown
-LM2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LM	good	n/a	ctx_lh_G_front_inf-Opercular
-LM3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LM	good	n/a	ctx_lh_S_circular_insula_sup
-LM4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LM	good	n/a	ctx_lh_S_circular_insula_sup
-LM6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LM	good	n/a	ctx_lh_S_precentral-inf-part
-LM7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LM	good	n/a	ctx_lh_G_precentral
-LM8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LM	good	n/a	ctx_lh_G_precentral
-LN1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	Left-Cerebral-White-Matter
-LN2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	Left-Cerebral-White-Matter
-LN3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	Left-Cerebral-White-Matter
-LN6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	Left-Cerebral-White-Matter
-LN7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	ctx_lh_G_pariet_inf-Supramar
-LN8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LN	good	n/a	ctx_lh_G_pariet_inf-Supramar
-LP1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LP	good	n/a	ctx_lh_G_temp_sup-G_T_transv
-LP2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LP	good	n/a	ctx_lh_G_temp_sup-Plan_tempo
-LP3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LP	good	n/a	Left-Cerebral-White-Matter
-LP4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LP	good	n/a	Left-Cerebral-White-Matter
-LP5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LP	good	n/a	Left-Cerebral-White-Matter
-LP6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LP	good	n/a	ctx_lh_G_temp_sup-Lateral
-LP7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LP	good	n/a	ctx_lh_G_temp_sup-Lateral
-LP8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LP	good	n/a	Unknown
-LQ1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LQ	good	n/a	ctx_lh_S_circular_insula_inf
-LQ2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LQ	good	n/a	Left-Cerebral-White-Matter
-LQ3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LQ	good	n/a	ctx_lh_G_temp_sup-Lateral
-LQ4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LQ	good	n/a	ctx_lh_G_temp_sup-Lateral
-MKR1+	TRIG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR1+); content not documented by the release
-LQ5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LQ	good	n/a	Unknown
-LT1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LT	good	n/a	Left-Hippocampus
-LT2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LT	good	n/a	Left-Cerebral-White-Matter
-LT3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LT	good	n/a	Left-choroid-plexus
-LT7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LT	good	n/a	Left-Cerebral-White-Matter
-LT8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LT	good	n/a	Left-Cerebral-White-Matter
-LT9	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LT	good	n/a	Left-Cerebral-White-Matter
-LT10	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LT	good	n/a	Left-Cerebral-White-Matter
-LT11	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LT	good	n/a	Left-Cerebral-White-Matter
-LT12	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LT	good	n/a	Left-Cerebral-White-Matter
-LX1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	Unknown
-LX2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	ctx_lh_G_insular_short
-LX3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	ctx_lh_G_insular_short
-LX4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	Left-Cerebral-White-Matter
-LX5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	Left-Cerebral-White-Matter
-LX6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	ctx_lh_G_insular_short
-LX7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	ctx_lh_G_insular_short
-LX8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	ctx_lh_G_insular_short
-LX9	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	ctx_lh_S_circular_insula_sup
-LX10	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	ctx_lh_S_circular_insula_sup
-LX11	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	Left-Cerebral-White-Matter
-LX15	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	Left-Cerebral-White-Matter
-LX16	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LX	good	n/a	Left-Cerebral-White-Matter
-LY1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	Left-Cerebral-White-Matter
-LY2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	ctx_lh_G_Ins_lg_and_S_cent_ins
-LY3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	ctx_lh_G_Ins_lg_and_S_cent_ins
-LY4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	ctx_lh_G_Ins_lg_and_S_cent_ins
-LY5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	ctx_lh_G_Ins_lg_and_S_cent_ins
-LY6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	ctx_lh_G_Ins_lg_and_S_cent_ins
-EKG+	ECG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	ECG input of the Micromed amplifier (stream label EKG+)
-LY7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	ctx_lh_S_circular_insula_sup
-LY8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	Left-Cerebral-White-Matter
-LY12	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	ctx_lh_S_postcentral
-LY13	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	ctx_lh_S_postcentral
-LY14	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	Left-Cerebral-White-Matter
-LY15	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LY	good	n/a	ctx_lh_S_postcentral
-LZ1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LZ	good	n/a	ctx_lh_G_and_S_cingul-Ant
-LZ2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LZ	good	n/a	Left-Cerebral-White-Matter
-LZ3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LZ	good	n/a	Left-Cerebral-White-Matter
-LZ4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LZ	good	n/a	Left-Cerebral-White-Matter
-LZ5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LZ	good	n/a	Left-Cerebral-White-Matter
-LZ7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LZ	good	n/a	ctx_lh_S_front_middle
-LZ8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LZ	good	n/a	Left-Cerebral-White-Matter
-LZ10	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LZ	good	n/a	ctx_lh_S_front_inf
-LZ11	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LZ	good	n/a	ctx_lh_S_front_inf
-LZ12	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	LZ	good	n/a	ctx_lh_G_front_middle
-RH1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RH	good	n/a	Right-Hippocampus
-RH2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RH	good	n/a	Right-Hippocampus
-RH3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RH	good	n/a	ctx_rh_S_oc-temp_med_and_Lingual
-RH4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RH	good	n/a	ctx_rh_S_oc-temp_med_and_Lingual
-RH9	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RH	good	n/a	ctx_rh_G_temporal_middle
-RH10	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RH	good	n/a	ctx_rh_G_temporal_middle
-RL2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RL	good	n/a	Right-Cerebral-White-Matter
-RL3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RL	good	n/a	Right-Cerebral-White-Matter
-RL4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RL	good	n/a	Right-Cerebral-White-Matter
-RL5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RL	good	n/a	Right-Cerebral-White-Matter
-RL6	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RL	good	n/a	Right-Cerebral-White-Matter
-RL7	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RL	good	n/a	ctx_rh_G_temp_sup-Lateral
-RL8	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RL	good	n/a	Unknown
-RM1	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RM	good	n/a	Right-Cerebral-White-Matter
-RM2	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RM	good	n/a	ctx_rh_G_pariet_inf-Supramar
-RM3	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RM	good	n/a	Right-Cerebral-White-Matter
-RM4	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RM	good	n/a	ctx_rh_G_pariet_inf-Supramar
-RM5	SEEG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	RM	good	n/a	ctx_rh_G_pariet_inf-Supramar
-MKR2+	TRIG	uV	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR2+); content not documented by the release
+LB2	SEEG	uV	n/a	n/a	1024.0	n/a	LB	good	n/a	Left-Cerebral-White-Matter
+LB3	SEEG	uV	n/a	n/a	1024.0	n/a	LB	good	n/a	Left-Cerebral-White-Matter
+LB4	SEEG	uV	n/a	n/a	1024.0	n/a	LB	good	n/a	ctx_lh_S_front_inf
+LB5	SEEG	uV	n/a	n/a	1024.0	n/a	LB	good	n/a	ctx_lh_G_front_inf-Triangul
+LB6	SEEG	uV	n/a	n/a	1024.0	n/a	LB	good	n/a	ctx_lh_G_front_inf-Triangul
+LB7	SEEG	uV	n/a	n/a	1024.0	n/a	LB	good	n/a	ctx_lh_G_front_inf-Triangul
+LB8	SEEG	uV	n/a	n/a	1024.0	n/a	LB	good	n/a	Unknown
+LF1	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Unknown
+LF2	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Unknown
+LF3	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	ctx_lh_G_front_sup
+LF4	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	ctx_lh_G_and_S_cingul-Ant
+LF5	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
+LF9	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	ctx_lh_S_front_middle
+LF10	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
+LF11	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
+LF12	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
+LF13	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	ctx_lh_G_front_middle
+LF14	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Unknown
+LF15	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	ctx_lh_G_front_inf-Opercular
+LH1	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Hippocampus
+LH2	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Hippocampus
+LH3	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Hippocampus
+LH4	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Inf-Lat-Vent
+LH5	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Inf-Lat-Vent
+LH6	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
+LH9	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	ctx_lh_S_temporal_sup
+LH10	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	ctx_lh_S_temporal_sup
+LH11	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	ctx_lh_S_temporal_sup
+LH12	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
+LH13	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	ctx_lh_G_temporal_middle
+LH14	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Unknown
+LL1	SEEG	uV	n/a	n/a	1024.0	n/a	LL	good	n/a	ctx_lh_S_circular_insula_inf
+LL2	SEEG	uV	n/a	n/a	1024.0	n/a	LL	good	n/a	ctx_lh_S_circular_insula_inf
+LL3	SEEG	uV	n/a	n/a	1024.0	n/a	LL	good	n/a	Left-Cerebral-White-Matter
+LL4	SEEG	uV	n/a	n/a	1024.0	n/a	LL	good	n/a	ctx_lh_G_temp_sup-Lateral
+LL5	SEEG	uV	n/a	n/a	1024.0	n/a	LL	good	n/a	Unknown
+LL6	SEEG	uV	n/a	n/a	1024.0	n/a	LL	good	n/a	ctx_lh_G_and_S_subcentral
+LL7	SEEG	uV	n/a	n/a	1024.0	n/a	LL	good	n/a	Left-Cerebral-White-Matter
+LL8	SEEG	uV	n/a	n/a	1024.0	n/a	LL	good	n/a	ctx_lh_G_and_S_subcentral
+LM1	SEEG	uV	n/a	n/a	1024.0	n/a	LM	good	n/a	Unknown
+LM2	SEEG	uV	n/a	n/a	1024.0	n/a	LM	good	n/a	ctx_lh_G_front_inf-Opercular
+LM3	SEEG	uV	n/a	n/a	1024.0	n/a	LM	good	n/a	ctx_lh_S_circular_insula_sup
+LM4	SEEG	uV	n/a	n/a	1024.0	n/a	LM	good	n/a	ctx_lh_S_circular_insula_sup
+LM6	SEEG	uV	n/a	n/a	1024.0	n/a	LM	good	n/a	ctx_lh_S_precentral-inf-part
+LM7	SEEG	uV	n/a	n/a	1024.0	n/a	LM	good	n/a	ctx_lh_G_precentral
+LM8	SEEG	uV	n/a	n/a	1024.0	n/a	LM	good	n/a	ctx_lh_G_precentral
+LN1	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	Left-Cerebral-White-Matter
+LN2	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	Left-Cerebral-White-Matter
+LN3	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	Left-Cerebral-White-Matter
+LN6	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	Left-Cerebral-White-Matter
+LN7	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	ctx_lh_G_pariet_inf-Supramar
+LN8	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	ctx_lh_G_pariet_inf-Supramar
+LP1	SEEG	uV	n/a	n/a	1024.0	n/a	LP	good	n/a	ctx_lh_G_temp_sup-G_T_transv
+LP2	SEEG	uV	n/a	n/a	1024.0	n/a	LP	good	n/a	ctx_lh_G_temp_sup-Plan_tempo
+LP3	SEEG	uV	n/a	n/a	1024.0	n/a	LP	good	n/a	Left-Cerebral-White-Matter
+LP4	SEEG	uV	n/a	n/a	1024.0	n/a	LP	good	n/a	Left-Cerebral-White-Matter
+LP5	SEEG	uV	n/a	n/a	1024.0	n/a	LP	good	n/a	Left-Cerebral-White-Matter
+LP6	SEEG	uV	n/a	n/a	1024.0	n/a	LP	good	n/a	ctx_lh_G_temp_sup-Lateral
+LP7	SEEG	uV	n/a	n/a	1024.0	n/a	LP	good	n/a	ctx_lh_G_temp_sup-Lateral
+LP8	SEEG	uV	n/a	n/a	1024.0	n/a	LP	good	n/a	Unknown
+LQ1	SEEG	uV	n/a	n/a	1024.0	n/a	LQ	good	n/a	ctx_lh_S_circular_insula_inf
+LQ2	SEEG	uV	n/a	n/a	1024.0	n/a	LQ	good	n/a	Left-Cerebral-White-Matter
+LQ3	SEEG	uV	n/a	n/a	1024.0	n/a	LQ	good	n/a	ctx_lh_G_temp_sup-Lateral
+LQ4	SEEG	uV	n/a	n/a	1024.0	n/a	LQ	good	n/a	ctx_lh_G_temp_sup-Lateral
+MKR1+	TRIG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR1+); content not documented by the release
+LQ5	SEEG	uV	n/a	n/a	1024.0	n/a	LQ	good	n/a	Unknown
+LT1	SEEG	uV	n/a	n/a	1024.0	n/a	LT	good	n/a	Left-Hippocampus
+LT2	SEEG	uV	n/a	n/a	1024.0	n/a	LT	good	n/a	Left-Cerebral-White-Matter
+LT3	SEEG	uV	n/a	n/a	1024.0	n/a	LT	good	n/a	Left-choroid-plexus
+LT7	SEEG	uV	n/a	n/a	1024.0	n/a	LT	good	n/a	Left-Cerebral-White-Matter
+LT8	SEEG	uV	n/a	n/a	1024.0	n/a	LT	good	n/a	Left-Cerebral-White-Matter
+LT9	SEEG	uV	n/a	n/a	1024.0	n/a	LT	good	n/a	Left-Cerebral-White-Matter
+LT10	SEEG	uV	n/a	n/a	1024.0	n/a	LT	good	n/a	Left-Cerebral-White-Matter
+LT11	SEEG	uV	n/a	n/a	1024.0	n/a	LT	good	n/a	Left-Cerebral-White-Matter
+LT12	SEEG	uV	n/a	n/a	1024.0	n/a	LT	good	n/a	Left-Cerebral-White-Matter
+LX1	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	Unknown
+LX2	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	ctx_lh_G_insular_short
+LX3	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	ctx_lh_G_insular_short
+LX4	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	Left-Cerebral-White-Matter
+LX5	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	Left-Cerebral-White-Matter
+LX6	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	ctx_lh_G_insular_short
+LX7	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	ctx_lh_G_insular_short
+LX8	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	ctx_lh_G_insular_short
+LX9	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	ctx_lh_S_circular_insula_sup
+LX10	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	ctx_lh_S_circular_insula_sup
+LX11	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	Left-Cerebral-White-Matter
+LX15	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	Left-Cerebral-White-Matter
+LX16	SEEG	uV	n/a	n/a	1024.0	n/a	LX	good	n/a	Left-Cerebral-White-Matter
+LY1	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	Left-Cerebral-White-Matter
+LY2	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	ctx_lh_G_Ins_lg_and_S_cent_ins
+LY3	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	ctx_lh_G_Ins_lg_and_S_cent_ins
+LY4	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	ctx_lh_G_Ins_lg_and_S_cent_ins
+LY5	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	ctx_lh_G_Ins_lg_and_S_cent_ins
+LY6	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	ctx_lh_G_Ins_lg_and_S_cent_ins
+EKG+	ECG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	ECG input of the Micromed amplifier (stream label EKG+)
+LY7	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	ctx_lh_S_circular_insula_sup
+LY8	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	Left-Cerebral-White-Matter
+LY12	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	ctx_lh_S_postcentral
+LY13	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	ctx_lh_S_postcentral
+LY14	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	Left-Cerebral-White-Matter
+LY15	SEEG	uV	n/a	n/a	1024.0	n/a	LY	good	n/a	ctx_lh_S_postcentral
+LZ1	SEEG	uV	n/a	n/a	1024.0	n/a	LZ	good	n/a	ctx_lh_G_and_S_cingul-Ant
+LZ2	SEEG	uV	n/a	n/a	1024.0	n/a	LZ	good	n/a	Left-Cerebral-White-Matter
+LZ3	SEEG	uV	n/a	n/a	1024.0	n/a	LZ	good	n/a	Left-Cerebral-White-Matter
+LZ4	SEEG	uV	n/a	n/a	1024.0	n/a	LZ	good	n/a	Left-Cerebral-White-Matter
+LZ5	SEEG	uV	n/a	n/a	1024.0	n/a	LZ	good	n/a	Left-Cerebral-White-Matter
+LZ7	SEEG	uV	n/a	n/a	1024.0	n/a	LZ	good	n/a	ctx_lh_S_front_middle
+LZ8	SEEG	uV	n/a	n/a	1024.0	n/a	LZ	good	n/a	Left-Cerebral-White-Matter
+LZ10	SEEG	uV	n/a	n/a	1024.0	n/a	LZ	good	n/a	ctx_lh_S_front_inf
+LZ11	SEEG	uV	n/a	n/a	1024.0	n/a	LZ	good	n/a	ctx_lh_S_front_inf
+LZ12	SEEG	uV	n/a	n/a	1024.0	n/a	LZ	good	n/a	ctx_lh_G_front_middle
+RH1	SEEG	uV	n/a	n/a	1024.0	n/a	RH	good	n/a	Right-Hippocampus
+RH2	SEEG	uV	n/a	n/a	1024.0	n/a	RH	good	n/a	Right-Hippocampus
+RH3	SEEG	uV	n/a	n/a	1024.0	n/a	RH	good	n/a	ctx_rh_S_oc-temp_med_and_Lingual
+RH4	SEEG	uV	n/a	n/a	1024.0	n/a	RH	good	n/a	ctx_rh_S_oc-temp_med_and_Lingual
+RH9	SEEG	uV	n/a	n/a	1024.0	n/a	RH	good	n/a	ctx_rh_G_temporal_middle
+RH10	SEEG	uV	n/a	n/a	1024.0	n/a	RH	good	n/a	ctx_rh_G_temporal_middle
+RL2	SEEG	uV	n/a	n/a	1024.0	n/a	RL	good	n/a	Right-Cerebral-White-Matter
+RL3	SEEG	uV	n/a	n/a	1024.0	n/a	RL	good	n/a	Right-Cerebral-White-Matter
+RL4	SEEG	uV	n/a	n/a	1024.0	n/a	RL	good	n/a	Right-Cerebral-White-Matter
+RL5	SEEG	uV	n/a	n/a	1024.0	n/a	RL	good	n/a	Right-Cerebral-White-Matter
+RL6	SEEG	uV	n/a	n/a	1024.0	n/a	RL	good	n/a	Right-Cerebral-White-Matter
+RL7	SEEG	uV	n/a	n/a	1024.0	n/a	RL	good	n/a	ctx_rh_G_temp_sup-Lateral
+RL8	SEEG	uV	n/a	n/a	1024.0	n/a	RL	good	n/a	Unknown
+RM1	SEEG	uV	n/a	n/a	1024.0	n/a	RM	good	n/a	Right-Cerebral-White-Matter
+RM2	SEEG	uV	n/a	n/a	1024.0	n/a	RM	good	n/a	ctx_rh_G_pariet_inf-Supramar
+RM3	SEEG	uV	n/a	n/a	1024.0	n/a	RM	good	n/a	Right-Cerebral-White-Matter
+RM4	SEEG	uV	n/a	n/a	1024.0	n/a	RM	good	n/a	ctx_rh_G_pariet_inf-Supramar
+RM5	SEEG	uV	n/a	n/a	1024.0	n/a	RM	good	n/a	ctx_rh_G_pariet_inf-Supramar
+MKR2+	TRIG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR2+); content not documented by the release

@@ -1,3 +1,7 @@
+1.0.15	2026-12-26
+  - Corrected the reference column in the five Preprocessing-sEEG channel tables and the import script. The source workbook lists contacts, but their assignment here is unverified. The tables now use n/a consistently with the recording sidecars.
+  - Distinguished the OSF data license from the toolbox software license and documented the limits of the dissertation evidence for the five recordings. Refreshed NeuralReport. No signals or event timings changed.
+
 1.0.14	2026-12-26
   - Separated the five Preprocessing-sEEG recordings from the eight primary execution and imagery pairs. Retired three unsupported run assignments and updated BrainVision file references and participants.tsv. All 21 signals and event tables are unchanged.
   - Restricted the import script to separate project labels and added contact inventories from the three recordings’ own SEEG channel tables, with coordinates left unavailable. Refreshed NeuralReport for the revised layout.

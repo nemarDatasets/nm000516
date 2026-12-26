@@ -153,7 +153,10 @@ if ITEM == "a867ag":
         renamed_bv(base, f"{X}/{rd}/{ent}", rd)
         # channels: units spelled like the rest of the dataset (uV)
         h, rows = rtsv(base + "_channels.tsv"); ui = h.index("units")
+        ref_index = h.index("reference")
         for r in rows:
+            if r[ref_index] == "n/a (not stated in the release)":
+                r[ref_index] = "n/a"
             if r[ui] == "µV": r[ui] = "uV"
         buf = io.StringIO(); w = csv.writer(buf, delimiter="\t", lineterminator="\n"); w.writerow(h); w.writerows(rows)
         put_new(f"{rd}/{ent}_channels.tsv", data=buf.getvalue())
