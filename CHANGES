@@ -1,3 +1,7 @@
+1.0.18	2026-12-26
+  - Identified two of the five Preprocessing-sEEG additions in the Global motor dynamics archive. Documented the signal comparison and the study’s approval and consent statement. Updated both recording sidecars and SEEG references in the channel tables.
+  - Kept the primary export restricted to the original eight pairs. Three additional recordings still require protocol confirmation. Participant overlap remains unresolved. No signals or events changed.
+
 1.0.17	2026-12-26
   - Added versioned archive links and checksums to SourceDatasets. Marked the scope of the primary approval in each recording sidecar. The five additional execution recordings remain unconfirmed.
   - The primary study export checks task labels, BrainVision file references and the 16 converted signal hashes before writing. No signals or event timings changed.

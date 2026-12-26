@@ -36,7 +36,12 @@ def select_primary():
     for sidecar in sorted(ROOT.glob("sub-*/ieeg/*_ieeg.json")):
         metadata = json.loads(sidecar.read_text())
         primary = metadata["SourceDatasetDOI"] == DOI
-        if metadata["StudyApprovalScope"] != ("primary" if primary else "unconfirmed"):
+        scope = metadata["StudyApprovalScope"]
+        if primary:
+            if scope != "primary":
+                raise ValueError("Unexpected primary approval scope")
+        elif (metadata["SourceDatasetDOI"] != "10.17605/osf.io/867ag"
+              or scope not in {"unconfirmed", "globalMotorDynamics"}):
             raise ValueError("Approval scope disagrees with recording source")
         if primary:
             subject = sidecar.parents[1].name
@@ -97,6 +102,7 @@ def export_primary(destination, spdx_license=None):
     if dd.pop("EthicsApprovalsSourceDOI") != DOI or not dd["EthicsApprovals"]:
         raise ValueError("Approval scope must match the primary source")
     dd.pop("EthicsApprovalsScope")
+    dd.pop("AdditionalStudyApproval")
     dd.update(Version="1.0.0", SourceDatasets=[source], Authors=["Maarten C. Ottenhoff"],
               ReferencesAndLinks=[source["URL"], PAPER],
               HowToAcknowledge=f"Cite Maarten C. Ottenhoff, {dd['Name']} ({DOI}) and Ottenhoff et al. (2023), {PAPER}.",

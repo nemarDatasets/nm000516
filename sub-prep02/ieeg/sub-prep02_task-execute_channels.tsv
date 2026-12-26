@@ -1,58 +1,58 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
-LF1	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF2	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF4	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF5	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF6	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF7	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF8	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF9	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF10	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF11	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF12	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF13	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF14	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	Left-Cerebral-White-Matter
-LF15	SEEG	uV	n/a	n/a	1024.0	n/a	LF	good	n/a	ctx_lh_G_pariet_inf-Angular
-LH1	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH2	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	ctx_lh_S_temporal_inf
-LH3	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH4	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH5	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH6	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH7	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH8	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH9	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH10	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH11	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH12	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH13	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH15	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH16	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LH17	SEEG	uV	n/a	n/a	1024.0	n/a	LH	good	n/a	Left-Cerebral-White-Matter
-LK1	SEEG	uV	n/a	n/a	1024.0	n/a	LK	good	n/a	Unknown
-LK2	SEEG	uV	n/a	n/a	1024.0	n/a	LK	good	n/a	Left-Cerebral-White-Matter
-LK3	SEEG	uV	n/a	n/a	1024.0	n/a	LK	good	n/a	Left-Cerebral-White-Matter
-LK4	SEEG	uV	n/a	n/a	1024.0	n/a	LK	good	n/a	Left-Cerebral-White-Matter
-LK5	SEEG	uV	n/a	n/a	1024.0	n/a	LK	good	n/a	Left-Cerebral-White-Matter
-LK6	SEEG	uV	n/a	n/a	1024.0	n/a	LK	good	n/a	Left-Cerebral-White-Matter
-LK7	SEEG	uV	n/a	n/a	1024.0	n/a	LK	good	n/a	Unknown
-LK8	SEEG	uV	n/a	n/a	1024.0	n/a	LK	good	n/a	ctx_lh_G_occipital_middle
-LN1	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	ctx_lh_S_calcarine
-LN2	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	Left-Cerebral-White-Matter
-LN3	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	Left-Cerebral-White-Matter
-LN4	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	Left-Cerebral-White-Matter
-LN5	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	ctx_lh_S_oc_sup_and_transversal
-LN6	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	ctx_lh_S_oc_sup_and_transversal
-LN7	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	ctx_lh_G_occipital_middle
-LN8	SEEG	uV	n/a	n/a	1024.0	n/a	LN	good	n/a	Unknown
-LO1	SEEG	uV	n/a	n/a	1024.0	n/a	LO	good	n/a	Left-Cerebral-White-Matter
-LO2	SEEG	uV	n/a	n/a	1024.0	n/a	LO	good	n/a	Left-Cerebral-White-Matter
-LO3	SEEG	uV	n/a	n/a	1024.0	n/a	LO	good	n/a	Left-Cerebral-White-Matter
-LO4	SEEG	uV	n/a	n/a	1024.0	n/a	LO	good	n/a	ctx_lh_S_oc_sup_and_transversal
-LO5	SEEG	uV	n/a	n/a	1024.0	n/a	LO	good	n/a	ctx_lh_S_oc_sup_and_transversal
-LO6	SEEG	uV	n/a	n/a	1024.0	n/a	LO	good	n/a	ctx_lh_S_oc_sup_and_transversal
-LO7	SEEG	uV	n/a	n/a	1024.0	n/a	LO	good	n/a	Left-Cerebral-White-Matter
-LO8	SEEG	uV	n/a	n/a	1024.0	n/a	LO	good	n/a	Unknown
+LF1	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF2	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF4	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF5	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF6	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF7	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF8	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF9	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF10	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF11	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF12	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF13	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF14	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	Left-Cerebral-White-Matter
+LF15	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LF	good	n/a	ctx_lh_G_pariet_inf-Angular
+LH1	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH2	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	ctx_lh_S_temporal_inf
+LH3	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH4	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH5	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH6	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH7	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH8	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH9	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH10	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH11	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH12	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH13	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH15	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH16	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LH17	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LH	good	n/a	Left-Cerebral-White-Matter
+LK1	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LK	good	n/a	Unknown
+LK2	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LK	good	n/a	Left-Cerebral-White-Matter
+LK3	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LK	good	n/a	Left-Cerebral-White-Matter
+LK4	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LK	good	n/a	Left-Cerebral-White-Matter
+LK5	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LK	good	n/a	Left-Cerebral-White-Matter
+LK6	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LK	good	n/a	Left-Cerebral-White-Matter
+LK7	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LK	good	n/a	Unknown
+LK8	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LK	good	n/a	ctx_lh_G_occipital_middle
+LN1	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LN	good	n/a	ctx_lh_S_calcarine
+LN2	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LN	good	n/a	Left-Cerebral-White-Matter
+LN3	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LN	good	n/a	Left-Cerebral-White-Matter
+LN4	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LN	good	n/a	Left-Cerebral-White-Matter
+LN5	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LN	good	n/a	ctx_lh_S_oc_sup_and_transversal
+LN6	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LN	good	n/a	ctx_lh_S_oc_sup_and_transversal
+LN7	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LN	good	n/a	ctx_lh_G_occipital_middle
+LN8	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LN	good	n/a	Unknown
+LO1	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LO	good	n/a	Left-Cerebral-White-Matter
+LO2	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LO	good	n/a	Left-Cerebral-White-Matter
+LO3	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LO	good	n/a	Left-Cerebral-White-Matter
+LO4	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LO	good	n/a	ctx_lh_S_oc_sup_and_transversal
+LO5	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LO	good	n/a	ctx_lh_S_oc_sup_and_transversal
+LO6	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LO	good	n/a	ctx_lh_S_oc_sup_and_transversal
+LO7	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LO	good	n/a	Left-Cerebral-White-Matter
+LO8	SEEG	uV	n/a	n/a	1024.0	White matter contact without visible epileptic activity, selected by the epileptologist	LO	good	n/a	Unknown
 E58	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	non-SEEG input of the Micromed stream
 E59	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	non-SEEG input of the Micromed stream
 E60	MISC	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	non-SEEG input of the Micromed stream

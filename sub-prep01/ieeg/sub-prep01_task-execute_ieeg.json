@@ -3,7 +3,7 @@
   "SamplingFrequency": 1024.0,
   "PowerLineFrequency": 50,
   "SoftwareFilters": "n/a",
-  "iEEGReference": "n/a",
+  "iEEGReference": "White matter contact without visible epileptic activity, selected by the epileptologist",
   "RecordingDuration": 382.125,
   "RecordingType": "continuous",
   "Manufacturer": "Micromed",
@@ -24,5 +24,8 @@
   "RecordingSetup": "Recorded with Lab Streaming Layer (XDF); signals are the samples of the LSL stream as recorded.",
   "EffectiveSamplingFrequencyLSL": 1024.0763,
   "SourceDatasetDOI": "10.17605/osf.io/867ag",
-  "StudyApprovalScope": "unconfirmed"
+  "StudyApprovalScope": "globalMotorDynamics",
+  "CorroboratingDatasetDOI": "10.17605/osf.io/9xk57",
+  "StudyPublicationDOI": "10.1088/1741-2552/ad851c",
+  "ManufacturersModelName": "SD LTM"
 }

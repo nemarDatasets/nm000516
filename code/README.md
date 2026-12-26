@@ -12,3 +12,11 @@ The conversion scripts require NumPy, SciPy, h5py and pyxdf. See PATHS.md for lo
 ## Primary signal verification
 
 The selection checks the approval scope, task labels and BrainVision file references before export. To verify the converted signals independently, sort the 16 primary `.eeg` paths relative to the dataset root using forward slashes. For each path, append a tab, the lowercase SHA-256 hex digest of that file and a line feed. The SHA-256 digest of the concatenated UTF-8 lines must equal `PRIMARY_DIGEST` in the selector. This checks the selected signal bytes and their placement. It cannot establish identity across projects.
+
+## Recording comparison
+
+Use the version 1 archives linked in the dataset README. For Global motor dynamics, the SHA-256 of data.zip is `0e8bac843f8126e47f195f13d7015321677f3d2a1cf5afe61148ebd5cf583485`. Compare the ten Preprocessing-sEEG grasp XDF entries with the execution entries in each Ottenhoff archive using uncompressed size and ZIP CRC32. Exclude the five matches to the primary study. Two of the remaining five have candidates in Global motor dynamics.
+
+For each of those two candidates, compute SHA-256 over the uncompressed XDF bytes in both archives. Both pairs agree. Read the Micromed stream with pyxdf. Reshape the corresponding little-endian float32 BrainVision signal in multiplexed order (samples by channels) and multiply by the header resolution of 0.1 µV in float32. Both arrays match their respective XDF streams sample for sample. Compare the signal arrays directly without using participant characteristics or attempting to link people across projects.
+
+The final metadata for these two recordings uses the amplifier and reference reported in Ottenhoff et al. (2024). The draft importer leaves reference values unavailable pending this comparison.
