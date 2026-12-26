@@ -14,3 +14,5 @@ Automated signal quality and feasibility summary for `sEEG - Continuous grasping
 - **Bad Channel Fraction**: 0.0022
 
 The recording counts cover the full signal inventory. The light report uses the first three subject labels for its example timelines.
+
+The QC status summarizes loading and file checks. The HTML verdict “No signal check” means the light report does not establish signal quality for decoding.

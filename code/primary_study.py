@@ -3,6 +3,7 @@ import argparse
 import csv
 import hashlib
 import json
+from math import isclose
 import shutil
 from collections import Counter
 from pathlib import Path
@@ -46,6 +47,30 @@ def primary_metadata():
     return dd, source
 
 
+def check_events(sidecar, metadata):
+    table = sidecar.with_name(sidecar.name.removesuffix("ieeg.json") + "events.tsv")
+    with table.open(newline="") as f:
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    values = [row["value"] for row in rows]
+    if len(values) != 122 or values[0] != "experimentStarted" or values[-1] != "experimentEnded":
+        raise ValueError("Expected 60 cue pairs between experiment boundaries")
+    starts = values[1:-1:2]
+    if Counter(starts) != {"start;Links": 30, "start;Rechts": 30}:
+        raise ValueError("Expected 30 cues per hand")
+    if values[2:-1:2] != [s.replace("start;", "end;") for s in starts]:
+        raise ValueError("Cue boundary mismatch")
+    rate = metadata["SamplingFrequency"]
+    length = round(rate * metadata["RecordingDuration"])
+    previous = 0
+    for row in rows:
+        sample = int(row["sample"])
+        # Onsets are rounded to six decimal places. Adjacent markers can share a sample.
+        if (not previous <= sample < length or float(row["duration"]) != 0
+                or not isclose(float(row["onset"]), sample / rate, rel_tol=0, abs_tol=5.001e-7)):
+            raise ValueError("Invalid event position or duration")
+        previous = sample
+
+
 def select_primary():
     selected = []
     other_subjects = set()
@@ -70,6 +95,7 @@ def select_primary():
                 suffix = ".eeg" if field == "DataFile" else ".vmrk"
                 if names != [sidecar.with_suffix(suffix).name]:
                     raise ValueError("BrainVision reference leaves the selected recording")
+            check_events(sidecar, metadata)
             selected.append(sidecar)
         else:
             other_subjects.add(sidecar.parents[1].name)

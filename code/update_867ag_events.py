@@ -66,7 +66,7 @@ for stem in sorted(ADDED):
     mx = max(abs(float(r[0]) - float(r[4])) for r in new) * 1000
     ej = json.loads(json.dumps(tmpl))
     ej["onset_lsl"]["Description"] = ej["onset_lsl"]["Description"].rsplit("; for this run", 1)[0] + f"; for this run it differs from onset by up to {mx:.1f} ms."
-    ej["onset_lsl"]["Description"] = ej["onset_lsl"]["Description"].replace("(the onset given in version 1.0.0)", "(recomputed from the XDF; the onsets of this run before Oct 2026 were on this LSL axis, rounded differently)")
+    ej["onset_lsl"]["Description"] = ej["onset_lsl"]["Description"].replace(" (the onset given in version 1.0.0)", "")
     ej["value"]["Description"] = "string marker from the LSL 'GraspMarkerStream' (verbatim)"
     wjson(f"{ROOT}/{sub}/ieeg/{stem}_events.json", ej)
     print(f"{stem}: {len(new)} events on the sample axis; max |onset - onset_lsl| {mx:.1f} ms")
