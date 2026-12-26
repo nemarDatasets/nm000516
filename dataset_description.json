@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.9",
+  "Version": "1.0.10",
   "Authors": [
     "Maarten C. Ottenhoff",
     "Maxime Verwoert"
@@ -29,7 +29,11 @@
   "GeneratedBy": [
     {
       "Name": "convert_to_bids.py",
-      "Description": "XDF to BrainVision float32 conversion with sample-aligned events. The original conversion included an additional five execution recordings from Preprocessing-sEEG."
+      "Description": "XDF to BrainVision float32 conversion with sample-aligned events for the primary study."
+    },
+    {
+      "Name": "add_867ag_runs.py",
+      "Description": "Historical addition of five execution recordings from Preprocessing-sEEG. Cross-project participant assignments are unsupported."
     }
   ],
   "EthicsApprovals": [

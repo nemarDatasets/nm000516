@@ -16,11 +16,12 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 2,
-  "TaskDescription": "Executed left and right hand grasping on cue.",
+  "TaskDescription": "Executed left and right hand grasping on cue. Separate source project. Do not link to primary study participants or apply their electrode tables.",
   "ElectricalStimulation": false,
   "MicromedStreamUnits": [
     "microvolts"
   ],
   "RecordingSetup": "Recorded with Lab Streaming Layer (XDF); signals are the samples of the LSL stream as recorded.",
-  "EffectiveSamplingFrequencyLSL": 1024.0014
+  "EffectiveSamplingFrequencyLSL": 1024.0014,
+  "SourceDatasetDOI": "10.17605/osf.io/867ag"
 }

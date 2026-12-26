@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "Local BIDS subject label. See the README for limitations on grouping across deposits."
+    "Description": "Local BIDS subject label. For analysis, first select recordings by SourceDatasetDOI. A folder name does not establish identity between projects."
   },
   "age": {
     "Description": "Age at recording, unavailable here.",

@@ -4,6 +4,12 @@ This raw BIDS-iEEG conversion contains 21 continuous stereo-EEG recordings of ex
 
 **Participant grouping requires verification.** The tree has ten BIDS subject labels and no session folders. The original conversion assigned three additional recordings to existing labels as `run-2` and created two more labels. The deposits do not establish the correspondence between people across projects. Treat ten as a folder count. Do not use these groupings for paired analyses, train/test splits by person or electrode localization across projects until the depositors confirm them.
 
+## Selecting the primary study
+
+Use the recording sidecar field `SourceDatasetDOI` to select the study before grouping by participant. The primary DOI, `10.17605/osf.io/xw386`, selects exactly eight execution and imagery pairs (16 recordings, 1.7295 hours). The second DOI, `10.17605/osf.io/867ag`, identifies five execution recordings (0.5377 hours). Exclude all five from analyses of the primary cohort. In particular, the primary electrode tables do not establish contact locations for the three added runs in shared folders.
+
+Run `python3 code/primary_study.py` to check the primary selection. With the recording files available, pass a new directory outside this dataset as the argument to create a standalone analysis copy of those 16 recordings. This leaves the original files in place. The selection uses the source DOI and makes no participant matches between projects.
+
 ## Source
 
 Both projects distribute their data under CC-BY-4.0. Version 1 refers to each project's `data.zip` file version.
@@ -31,4 +37,4 @@ For the primary recordings, Ottenhoff et al. describe two Micromed SD LTM amplif
 
 > The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent.
 
-The five additional recordings are distributed under the second project's own CC-BY-4.0 licence. Their protocol coverage requires separate confirmation before release.
+The [Preprocessing-sEEG toolbox](https://github.com/neuralinterfacinglab/Preprocessing-sEEG/tree/09b93dd1eae63417b402367735598670433e8c68) links the second archive to its own study metadata. Its participant table describes task availability within that project. The five additional recordings require separate confirmation of protocol coverage and participant correspondence before release.

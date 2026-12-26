@@ -18,5 +18,6 @@
   "Manufacturer": "Micromed",
   "RecordingSetup": "Recorded with Lab Streaming Layer (XDF); signals are the samples of the LSL stream as recorded.",
   "EffectiveSamplingFrequencyLSL": 1024.0557,
-  "ManufacturersModelName": "SD LTM"
+  "ManufacturersModelName": "SD LTM",
+  "SourceDatasetDOI": "10.17605/osf.io/xw386"
 }

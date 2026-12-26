@@ -1,3 +1,7 @@
+1.0.10	2026-12-26
+  - Identified the source DOI in each recording sidecar. Added a primary-study selector that isolates the 16 recordings covered by the cited study from the five additional execution recordings.
+  - Documented the scope of the electrode tables and the limits of cross-project grouping. Preserved all 21 recordings.
+
 1.0.9	2026-12-26
   - Added the BIDS directory layout and clarified historical source-file references and conversion setup.
 
