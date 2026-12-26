@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "Raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings of executed or imagined hand grasping in epilepsy patients. Sixteen recordings (eight execution and eight imagery pairs) come from the primary study, and five additional execution recordings come from a second OSF project. Events mark left- and right-hand grasp cues. Participant correspondence across the two source projects is unverified.",
-  "methods_description": "Recordings were acquired with Micromed SD LTM amplifiers at nominal sampling rates of 1024 or 2048 Hz. They were converted from XDF to BrainVision float32 with events aligned to samples via Lab Streaming Layer timestamps. Each recording contains 30 left-hand and 30 right-hand cues in an executed or imagined grasping task.",
+  "description": "Raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings of executed or imagined hand grasping in epilepsy patients. The primary study comprises eight participants with paired execution and imagery recordings (16 recordings), supplemented by five execution recordings from a second OSF project. Recordings include cue markers for left- and right-hand grasps. Participant correspondence across the two source projects is unverified.",
+  "methods_description": "Stereo-EEG was recorded with Micromed SD LTM amplifiers at nominal sampling rates of 1024 Hz or 2048 Hz, with a white matter reference selected by the epileptologist for the primary recordings. Participants executed or imagined left- and right-hand grasps in response to cues (30 per hand per recording), streamed via Lab Streaming Layer. Native XDF files were converted to BrainVision float32 with sample-aligned event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,9 +15,6 @@
     }
   },
   "keywords": [
-    {
-      "term": "sEEG"
-    },
     {
       "term": "stereo-EEG"
     },
@@ -31,12 +28,15 @@
       "term": "motor imagery"
     },
     {
-      "term": "brain-computer interface"
+      "term": "motor execution"
     },
     {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -90,5 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "052ce570844dc83faeede3d734addd107d7da30d49d3b510c3004a19d814a1ef"
+  "source_hash": "c1baad612f408ae1c0285d64e0ce9bb3122ac37519c33d23253dc2dc753f1b8a"
 }
