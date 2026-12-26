@@ -1,3 +1,6 @@
+1.0.13	2026-12-26
+  - Regenerated NeuralReport for all 21 recordings using the updated BrainVision headers.
+
 1.0.12	2026-12-26
   - Removed source paths from the 16 primary BrainVision header comments. Stored all 21 text headers directly in Git. Channel definitions, marker files and binary signals are unchanged.
 
