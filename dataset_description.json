@@ -3,20 +3,16 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "Authors": [
     "Maarten C. Ottenhoff",
     "Maxime Verwoert"
   ],
-  "HowToAcknowledge": "Please cite both CC-BY-4.0 source deposits and their associated publications: (1) Maarten C. Ottenhoff, 'sEEG - Continuous grasping dataset', OSF (https://osf.io/xw386/, https://doi.org/10.17605/OSF.IO/XW386), associated with Ottenhoff et al. (2023), Frontiers in Neuroscience 17:1283491 (https://doi.org/10.3389/fnins.2023.1283491); and (2) Maxime Verwoert, 'Preprocessing-sEEG', OSF (https://osf.io/867ag/, https://doi.org/10.17605/OSF.IO/867AG), associated with the Maastricht University / Kempenhaeghe sEEG cohort described in Verwoert, Ottenhoff, Herff et al. (2022), Scientific Data 9:434 (https://doi.org/10.1038/s41597-022-01542-9).",
+  "HowToAcknowledge": "Cite Maarten C. Ottenhoff, sEEG - Continuous grasping dataset (10.17605/osf.io/xw386), and Maxime Verwoert, Preprocessing-sEEG (10.17605/osf.io/867ag). For the primary study cite Ottenhoff et al. (2023), https://doi.org/10.3389/fnins.2023.1283491.",
   "ReferencesAndLinks": [
-    "https://osf.io/xw386/",
-    "https://doi.org/10.17605/OSF.IO/XW386",
-    "https://osf.io/867ag/",
-    "https://doi.org/10.17605/OSF.IO/867AG",
-    "https://doi.org/10.3389/fnins.2023.1283491",
-    "https://doi.org/10.1038/s41597-022-01542-9",
-    "https://doi.org/10.1109/EMBC46164.2021.9629639"
+    "https://osf.io/xw386",
+    "https://osf.io/867ag",
+    "https://doi.org/10.3389/fnins.2023.1283491"
   ],
   "SourceDatasets": [
     {
@@ -33,10 +29,10 @@
   "GeneratedBy": [
     {
       "Name": "convert_to_bids.py",
-      "Description": "BIDS-iEEG conversion of OSF xw386 and 867ag LSL XDF recordings to BrainVision float32 (code/convert_to_bids.py and code/add_867ag_runs.py)."
+      "Description": "XDF to BrainVision float32 conversion with sample-aligned events. The original conversion included an additional five execution recordings from Preprocessing-sEEG."
     }
   ],
   "EthicsApprovals": [
-    "Institutional Review Board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451); written informed consent. Covers both OSF xw386 (Ottenhoff et al. 2023, Frontiers in Neuroscience 17:1283491, doi:10.3389/fnins.2023.1283491, PMC10701391: \"The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent.\") and the five additional grasping runs from OSF 867ag (same Maastricht University / Academic Center for Epileptology Kempenhaeghe protocol METC 2018-0451 with written informed consent, documented in Verwoert, Ottenhoff, Herff et al. 2022, Scientific Data 9:434, doi:10.1038/s41597-022-01542-9, and shared publicly under CC-BY-4.0 by Maxime Verwoert at https://doi.org/10.17605/OSF.IO/867AG)."
+    "The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent."
   ]
 }

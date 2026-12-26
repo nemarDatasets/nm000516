@@ -1,11 +1,11 @@
-participant_id	release_id	age	sex
-sub-01	p1	n/a	n/a
-sub-02	p2	n/a	n/a
-sub-03	p3	n/a	n/a
-sub-04	p4	n/a	n/a
-sub-05	p5	n/a	n/a
-sub-06	p6	n/a	n/a
-sub-07	p7	n/a	n/a
-sub-08	p8	n/a	n/a
-sub-09	867ag/sub-10	n/a	n/a
-sub-10	867ag/sub-14	n/a	n/a
+participant_id	age	sex
+sub-01	n/a	n/a
+sub-02	n/a	n/a
+sub-03	n/a	n/a
+sub-04	n/a	n/a
+sub-05	n/a	n/a
+sub-06	n/a	n/a
+sub-07	n/a	n/a
+sub-08	n/a	n/a
+sub-09	n/a	n/a
+sub-10	n/a	n/a

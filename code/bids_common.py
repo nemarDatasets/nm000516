@@ -84,7 +84,7 @@ def fresh_out(cid, need_tb=0.0):
     if os.path.exists(os.path.join(o, ".nemar", "config.json")):
         raise SystemExit(f"REFUSE: {o} already has .nemar (uploaded tree)")
     if os.path.isdir(o):
-        shutil.rmtree(o)
+        raise SystemExit("Use a fresh output directory")
     os.makedirs(o)
     print("quota free TB", round(free, 1), flush=True)
     return o

@@ -1,5 +1,5 @@
 {
   "iEEGCoordinateSystem": "Other",
   "iEEGCoordinateUnits": "n/a",
-  "iEEGCoordinateSystemDescription": "coord_x/coord_y/coord_z as given in the release electrode_locations.csv (OSF 867ag); the coordinate space and units are not stated in the release, its project page or the authors' Preprocessing-sEEG code (location labels are FreeSurfer Destrieux/aseg names), as for the OSF xw386 subjects."
+  "iEEGCoordinateSystemDescription": "Coordinates from electrode_locations.csv. The source does not define the coordinate space or units."
 }

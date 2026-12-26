@@ -1,12 +1,14 @@
 """Recompute the events of the 5 runs added from OSF 867ag on the recording's sample axis (Oct 2026, external review). Reads the release's grasp_execute_1.xdf (pyxdf 1.17.5 as in the converter, clock
 sync + dejitter defaults); sample = Micromed sample nearest to each marker time stamp, onset = sample / nominal rate,
-onset_lsl = marker time - first Micromed time. Usage: python recompute_867ag_events.py <867ag data.zip extract dir> <NEMAR tree> <out dir>"""
+onset_lsl = marker time - first Micromed time. Usage: python recompute_867ag_events.py <867ag data.zip extract dir> <NEMAR tree> <out dir> <authorized source-to-stem JSON>"""
 import csv, json, os, sys
 import numpy as np
 import pyxdf
 SRC, REPO, O = sys.argv[1], sys.argv[2], sys.argv[3]
-MAP = {"08": "sub-04_task-execute_run-2", "09": "sub-05_task-execute_run-2", "10": "sub-09_task-execute",
-       "11": "sub-03_task-execute_run-2", "14": "sub-10_task-execute"}
+with open(sys.argv[4]) as f:
+    MAP = json.load(f)
+if len(MAP) != 5 or len(set(MAP.values())) != 5:
+    raise ValueError("Expected five verified run assignments")
 os.makedirs(O, exist_ok=True)
 summary = {"pyxdf": getattr(pyxdf, "__version__", "?"), "runs": []}
 for s, stem in MAP.items():
@@ -43,7 +45,7 @@ for s, stem in MAP.items():
         for r in rows:
             fo.write(f"{r['onset']:.6f}\t0\t{r['sample']}\t{r['value']}\t{r['lsl_onset']:.6f}\n")
     drift = [r["lsl_onset"] - r["onset"] for r in rows]
-    rr = {"src": f"867ag sub-{s}", "stem": stem, "sf": sf, "eff_sf": eff, "n_samples": n, "lsl_span_s": float(ts[-1] - ts[0]),
+    rr = {"stem": stem, "sf": sf, "eff_sf": eff, "n_samples": n, "lsl_span_s": float(ts[-1] - ts[0]),
           "n_gaps": int(len(gaps)), "max_step_s": float(d.max()), "n_markers": len(rows), "marker_streams": sorted(set(r["stream"] for r in rows)),
           "n_outside": sum(r["outside"] for r in rows), "n_current_rows": len(cur), "value_mismatch": mism_val,
           "max_abs_current_onset_minus_lsl_onset_s": mism_onset,
@@ -52,5 +54,5 @@ for s, stem in MAP.items():
           "n_sample_changed": sum(1 for a, b in zip(cur, rows) if int(a["sample"]) != b["sample"]) if same_n else None}
     summary["runs"].append(rr); print(json.dumps(rr), flush=True)
 json.dump(summary, open(f"{O}/summary.json", "w"), indent=1)
-print("DONE_516")
+print("DONE")
 

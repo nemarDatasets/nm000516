@@ -3,7 +3,7 @@
   "SamplingFrequency": 1024.0,
   "PowerLineFrequency": "n/a",
   "SoftwareFilters": "n/a",
-  "iEEGReference": "n/a (not stated in the release)",
+  "iEEGReference": "White matter electrode without epileptic activity, selected visually by the epileptologist",
   "RecordingDuration": 410.875,
   "RecordingType": "continuous",
   "ECOGChannelCount": 0,
@@ -14,8 +14,9 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 59,
   "TriggerChannelCount": 2,
-  "TaskDescription": "Continuous grasping task, imagined movements (OSF xw386 release, file imagine.xdf).",
+  "TaskDescription": "Imagined left and right hand grasping on cue.",
   "Manufacturer": "Micromed",
   "RecordingSetup": "Recorded with Lab Streaming Layer (XDF); signals are the samples of the LSL stream as recorded.",
-  "EffectiveSamplingFrequencyLSL": 1024.0606
+  "EffectiveSamplingFrequencyLSL": 1024.0606,
+  "ManufacturersModelName": "SD LTM"
 }

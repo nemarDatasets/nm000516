@@ -1,131 +1,131 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
-LA1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
-LA2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Amygdala
-LA3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Amygdala
-LA4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Amygdala
-LA5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
-LA6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LA7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LA8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_circular_insula_inf
-LA9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LA10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_sup
-LA11	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_middle
-LA12	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LB1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LB2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_oc-temp_lat-fusifor
-LB3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_oc-temp_med_and_Lingual
-LB4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LB5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LB6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LB7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_oc-temp_lat
-LB8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_oc-temp_lat
-LB9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LB10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LB11	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_inf
-LB12	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_inf
-LC1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LC2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LC3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LC4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LC5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LC6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LC7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LC8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temp_sup-Lateral
-LH1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Hippocampus
-LH2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Hippocampus
-LH3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Hippocampus
-LH4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Inf-Lat-Vent
-LH5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_collat_transv_ant
-LH6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LH7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LH8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_inf
-LH9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_middle
-LH10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_middle
-LH11	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_middle
-LH12	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
-LK1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_precuneus
-LK2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_precuneus
-LK5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_parietal_sup
-LK8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK11	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK12	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK13	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK15	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK16	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LK17	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Angular
-LK18	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Angular
-LL1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_orbital_med-olfact
-LL2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LL3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_suborbital
+LA1	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Unknown
+LA2	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Amygdala
+LA3	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Amygdala
+LA4	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Amygdala
+LA5	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Unknown
+LA6	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LA7	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LA8	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_circular_insula_inf
+LA9	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LA10	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_sup
+LA11	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_middle
+LA12	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LB1	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LB2	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_oc-temp_lat-fusifor
+LB3	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_oc-temp_med_and_Lingual
+LB4	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LB5	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LB6	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LB7	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_oc-temp_lat
+LB8	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_oc-temp_lat
+LB9	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LB10	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LB11	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_inf
+LB12	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_inf
+LC1	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LC2	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LC3	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LC4	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LC5	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LC6	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LC7	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LC8	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temp_sup-Lateral
+LH1	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Hippocampus
+LH2	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Hippocampus
+LH3	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Hippocampus
+LH4	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Inf-Lat-Vent
+LH5	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_collat_transv_ant
+LH6	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LH7	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LH8	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_inf
+LH9	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_middle
+LH10	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_middle
+LH11	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_middle
+LH12	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Unknown
+LK1	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_precuneus
+LK2	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK3	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK4	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_precuneus
+LK5	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK6	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK7	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_parietal_sup
+LK8	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK9	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK10	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK11	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK12	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK13	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK15	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK16	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LK17	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Angular
+LK18	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Angular
+LL1	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_orbital_med-olfact
+LL2	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LL3	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_suborbital
 MKR1+	TRIG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR1+); content not documented by the release
-LL4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_suborbital
-LL5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_suborbital
-LL6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LL8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LL9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_front_sup
-LL10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LL11	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LL13	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_front_sup
-LL14	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_front_sup
-LL15	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
-LO1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LO2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LO3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LO4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LO5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LO6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_inf
-LO8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LO9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_inf
-LO10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_inf
-LO11	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LO12	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_inf
-LP1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Supramar
-LP2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Supramar
-LP3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Supramar
-LP4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
-LP5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temp_sup-Plan_tempo
-LP6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Supramar
-LP7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
-LP8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
+LL4	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_suborbital
+LL5	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_suborbital
+LL6	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LL8	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LL9	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_front_sup
+LL10	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LL11	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LL13	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_front_sup
+LL14	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_front_sup
+LL15	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Unknown
+LO1	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LO2	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LO3	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LO4	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LO5	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LO6	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_inf
+LO8	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LO9	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_inf
+LO10	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_inf
+LO11	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LO12	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temporal_inf
+LP1	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Supramar
+LP2	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Supramar
+LP3	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Supramar
+LP4	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Unknown
+LP5	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temp_sup-Plan_tempo
+LP6	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_pariet_inf-Supramar
+LP7	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Unknown
+LP8	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Unknown
 EKG+	ECG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	ECG input of the Micromed amplifier (stream label EKG+)
-LT1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LT2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LT3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LT4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_transverse
-LT5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_transverse
-LT6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temp_sup-Plan_tempo
-LT7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temp_sup-Plan_tempo
-LT8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LT9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
-LT10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_lh_G_temp_sup-Lateral
-RL1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
-RL2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_rectus
-RL3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
-RL4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
-RL5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_frontomargin
-RL6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
-RL7	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_frontomargin
-RL8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_frontomargin
-RL9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_frontomargin
-RL11	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_frontomargin
-RL12	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
-RT1	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Amygdala
-RT2	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Amygdala
-RT3	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Amygdala
-RT4	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
-RT5	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
-RT6	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
-RT8	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
-RT9	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
-RT10	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_S_temporal_sup
-RT12	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
-RT13	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
-RT14	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location ctx_rh_G_temporal_middle
-RT15	SEEG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	depth contact; location Unknown
+LT1	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LT2	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LT3	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LT4	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_transverse
+LT5	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_S_temporal_transverse
+LT6	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temp_sup-Plan_tempo
+LT7	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temp_sup-Plan_tempo
+LT8	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LT9	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Left-Cerebral-White-Matter
+LT10	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_lh_G_temp_sup-Lateral
+RL1	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Unknown
+RL2	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_rh_G_rectus
+RL3	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RL4	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RL5	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_frontomargin
+RL6	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Unknown
+RL7	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_frontomargin
+RL8	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_frontomargin
+RL9	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_frontomargin
+RL11	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_rh_G_and_S_frontomargin
+RL12	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Unknown
+RT1	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Amygdala
+RT2	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Amygdala
+RT3	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Amygdala
+RT4	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RT5	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RT6	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RT8	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RT9	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RT10	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_rh_S_temporal_sup
+RT12	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RT13	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Right-Cerebral-White-Matter
+RT14	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location ctx_rh_G_temporal_middle
+RT15	SEEG	uV	n/a	n/a	1024.0	White matter electrode without epileptic activity, selected visually by the epileptologist	n/a	good	n/a	depth contact; location Unknown
 MKR2+	TRIG	uV	n/a	n/a	1024.0	n/a	n/a	good	n/a	marker input of the Micromed amplifier (stream label MKR2+); content not documented by the release

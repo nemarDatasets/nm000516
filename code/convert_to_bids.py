@@ -1,6 +1,6 @@
 """BIDS-iEEG conversion of OSF xw386 'sEEG - Continuous grasping dataset' (licence CC-BY-4.0 per
 OSF API) -> BIDS-iEEG. data.zip holds p1..p8/{execute,imagine}.xdf (LSL: 'Micromed' EEG stream, float32 microvolts, nominal
-2048 Hz + 'GraspMarkerStream' string markers) and electrode_locations.csv (name, type, location, coord_x/y/z).
+1024 or 2048 Hz + 'GraspMarkerStream' string markers) and electrode_locations.csv (name, type, location, coord_x/y/z).
 Each XDF -> BrainVision float32 (samples as recorded; LSL time stamps only used to place markers), markers -> events.tsv.
 Usage: python convert_to_bids.py osf-xw386"""
 import os, sys, json, glob, datetime, csv
@@ -14,7 +14,7 @@ CID = sys.argv[1] if len(sys.argv) > 1 else "osf-xw386"
 SRC = os.path.join(O5, CID)
 B = os.path.join(SRC, "_x", "data.zip.d")
 OUT = fresh_out(CID, need_tb=0.01); REP = rep_dir(CID)
-CONV = "code/convert_to_bids.py (BIDS-iEEG conversion of OSF xw386 and 867ag LSL XDF recordings to BrainVision float32)"
+CONV = "code/convert_to_bids.py (BIDS-iEEG conversion of OSF xw386 LSL XDF recordings to BrainVision float32)"
 node = fetch_json("https://api.osf.io/v2/nodes/xw386/")
 lic = fetch_json("https://api.osf.io/v2/licenses/563c1cf88c5e4a3877f9e96a/")
 contrib = fetch_json("https://api.osf.io/v2/nodes/xw386/contributors/?embed=users")
@@ -26,12 +26,12 @@ for c in contrib.get("data", []) if isinstance(contrib, dict) else []:
         pass
 lic_name = (lic.get("data", {}).get("attributes", {}) or {}).get("name") if isinstance(lic, dict) else None
 LIC = "CC-BY-4.0"
-rep = {"cid": CID, "converter": CONV, "osf_license_name": lic_name, "licence_written": LIC, "runs": [], "xdf_info_fields": {}}
+rep = {"cid": CID, "converter": CONV, "osf_license_name": lic_name, "licence_written": LIC, "runs": []}
 assert lic_name is None or "4.0" in lic_name, lic_name
 parts = sorted([d for d in os.listdir(B) if d.startswith("p")], key=lambda s: int(s[1:]))
 prow = []
 for pdir in parts:
-    sub = f"{int(pdir[1:]):02d}"
+    sub = f"{len(prow)+1:02d}"
     loc = list(csv.DictReader(open(os.path.join(B, pdir, "electrode_locations.csv"))))
     locmap = {r["electrode_name_1"]: r for r in loc}
     D = os.path.join(OUT, f"sub-{sub}", "ieeg")
@@ -42,7 +42,6 @@ for pdir in parts:
         mk = [s for s in streams if s["info"]["type"][0] == "Markers"]
         assert len(eeg) == 1, [s["info"]["name"] for s in streams]
         s = eeg[0]; info = s["info"]
-        rep["xdf_info_fields"][f"{pdir}/{task}"] = {k: (v if k not in ("desc",) else "...") for k, v in info.items() if k not in ("desc", "footer", "clock_offsets")}
         sf = float(info["nominal_srate"][0])
         chs = info["desc"][0]["channels"][0]["channel"]
         names = [c["label"][0] for c in chs]
@@ -65,10 +64,10 @@ for pdir in parts:
                     types.append("MISC"); desc.append("channel not listed in electrode_locations.csv")
             units.append("uV" if u.lower() in ("microvolts", "uv", "µv") else "n/a")
         stem = f"sub-{sub}_task-{task}"
-        n = write_bv(os.path.join(D, stem + "_ieeg"), X, sf, names, units, f"{CONV}; Micromed LSL stream of {pdir}/{os.path.basename(fn)}")
-        channels(os.path.join(D, stem + "_channels.tsv"), names, types, units, sf, desc=desc)
+        n = write_bv(os.path.join(D, stem + "_ieeg"), X, sf, names, units, f"{CONV}; Micromed LSL stream")
+        channels(os.path.join(D, stem + "_channels.tsv"), names, types, units, sf, desc=desc, ref=["White matter electrode" if t == "SEEG" else "n/a" for t in types])
         eff = float(info.get("effective_srate") or 0)
-        ieeg_json(os.path.join(D, stem + "_ieeg.json"), task, sf, n / sf, types, "n/a (not stated in the release)",
+        ieeg_json(os.path.join(D, stem + "_ieeg.json"), task, sf, n / sf, types, "White matter electrode without epileptic activity, selected visually by the epileptologist",
                   TaskDescription={"execute": "Continuous grasping task, executed movements (OSF xw386 release, file execute.xdf).",
                                    "imagine": "Continuous grasping task, imagined movements (OSF xw386 release, file imagine.xdf)."}.get(task, task),
                   Manufacturer=info["desc"][0].get("manufacturer", ["n/a"])[0] if info.get("desc") and info["desc"][0] else "n/a",
@@ -104,36 +103,18 @@ for pdir in parts:
     wjson(os.path.join(D, f"sub-{sub}_space-Other_coordsystem.json"), {
         "iEEGCoordinateSystem": "Other", "iEEGCoordinateUnits": "n/a",
         "iEEGCoordinateSystemDescription": "coord_x/coord_y/coord_z as given in the release electrode_locations.csv; the coordinate space and units are not stated in the release (location labels are FreeSurfer Destrieux names)."})
-    prow.append([f"sub-{sub}", pdir, "n/a", "n/a"])
-wtsv(os.path.join(OUT, "participants.tsv"), ["participant_id", "release_id", "age", "sex"], prow)
-wjson(os.path.join(OUT, "participants.json"), {"release_id": {"Description": "participant folder in data.zip"}, "age": {"Description": "not given in the release", "Units": "year"},
+    prow.append([f"sub-{sub}", "n/a", "n/a"])
+wtsv(os.path.join(OUT, "participants.tsv"), ["participant_id", "age", "sex"], prow)
+wjson(os.path.join(OUT, "participants.json"), {"participant_id": {"Description": "Local BIDS subject label"}, "age": {"Description": "not given in the release", "Units": "year"},
       "sex": {"Description": "not given in the release"}})
 wjson(os.path.join(OUT, "dataset_description.json"), {
     "Name": "sEEG - Continuous grasping dataset", "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": LIC,
     "Authors": authors or ["n/a (see https://osf.io/xw386/)"],
     "HowToAcknowledge": "Cite the OSF project https://osf.io/xw386/ (sEEG - Continuous grasping dataset) and its associated publication.",
-    "ReferencesAndLinks": ["https://osf.io/xw386/"], "SourceDatasets": [{"URL": "https://osf.io/xw386/"}],
-    "GeneratedBy": [{"Name": "convert_to_bids.py", "Description": "BIDS-iEEG conversion of OSF xw386 and 867ag LSL XDF recordings to BrainVision float32 (code/convert_to_bids.py and code/add_867ag_runs.py)."}]})
-open(os.path.join(OUT, "README"), "w").write(f"""sEEG - Continuous grasping dataset (OSF xw386) - BIDS-iEEG conversion
-=================================================================
-
-Source: https://osf.io/xw386/ (licence on the OSF node: {lic_name or 'CC-BY 4.0'}; written as CC-BY-4.0).
-
-What was converted
-- {len(parts)} participants (p1..p{len(parts)} -> sub-01..sub-{len(parts):02d}), two recordings each: task-execute (execute.xdf) and
-  task-imagine (imagine.xdf). The 'Micromed' LSL stream (float32, microvolts per the stream metadata, nominal 2048 or 1024 Hz) is written
-  sample by sample as BrainVision float32. Channel types: SEEG for contacts listed in electrode_locations.csv (type 'depth'),
-  MISC for any other stream channel.
-- events.tsv: every string marker of the 'GraspMarkerStream' (verbatim), onset relative to the first Micromed sample (LSL clock).
-- electrodes.tsv (space-Other): coordinates and anatomical labels exactly as in electrode_locations.csv; the space/units are not
-  stated in the release.
-- Age/sex are not given in the release. Original XDF files and CSVs are kept in sourcedata/osf-xw386/ (hardlinked).
-
-Converter: {CONV}; report in code/conversion_report.json.
-""")
+    "ReferencesAndLinks": ["https://osf.io/xw386/"], "SourceDatasets": [{"URL": "https://osf.io/xw386", "DOI": "10.17605/osf.io/xw386", "Version": "1"}],
+    "GeneratedBy": [{"Name": "convert_to_bids.py", "Description": "BIDS-iEEG conversion of OSF xw386 LSL XDF recordings to BrainVision float32 (code/convert_to_bids.py and code/add_867ag_runs.py)."}]})
+open(os.path.join(OUT, "README.md"), "w").write("# sEEG - Continuous grasping dataset\n\nPrimary conversion draft from https://osf.io/xw386 (10.17605/osf.io/xw386), data.zip v1.\n")
 open(os.path.join(OUT, "CHANGES"), "w").write(f"1.0.0\t{datetime.date.today().isoformat()}\n  - BIDS-iEEG conversion of OSF xw386 (October 2026).\n")
-rep["sourcedata"] = sourcedata_tree(B, os.path.join(OUT, "sourcedata", "osf-xw386"))
-wjson(os.path.join(OUT, "sourcedata", "osf-xw386_node.json"), node)
 open(os.path.join(OUT, ".bidsignore"), "w").write("sourcedata/\ncode/\n")
 os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
 for f in ("convert_to_bids.py", "bids_common.py"):

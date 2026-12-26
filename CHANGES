@@ -1,3 +1,8 @@
+1.0.8	2026-12-26
+  - Corrected the scope of the ethics quotation and the reference description to the primary study. Withdrew the unsupported assertion that its approval covers the five added runs.
+  - Documented both OSF archive versions, the 21 BrainVision recordings, the exclusions and the uncertainty in cross-project grouping. The current tree contains no native XDF files.
+  - Removed source participant labels from the participant table, task descriptions and conversion materials. Documented participant_id and retired automatic participant matching.
+
 1.0.7	2026-12-22
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Generated full static-SVG NeuralReport QC summary under derivatives/neuralreport/ and updated Version to 1.0.7.
@@ -16,7 +21,7 @@
 
 1.0.4	2026-12-02
   - Added attribution and citation for both CC-BY-4.0 source deposits: Maarten C. Ottenhoff (OSF xw386, 10.17605/OSF.IO/XW386; Ottenhoff et al. 2023, doi:10.3389/fnins.2023.1283491) and Maxime Verwoert (OSF 867ag, 10.17605/OSF.IO/867AG; Verwoert, Ottenhoff, Herff et al. 2022, doi:10.1038/s41597-022-01542-9) in Authors, HowToAcknowledge, ReferencesAndLinks, and README.
-  - Explicitly recorded the five-run, two-participant addition from OSF 867ag (sub-03_task-execute_run-2, sub-04_task-execute_run-2, sub-05_task-execute_run-2, sub-09_task-execute, sub-10_task-execute) and documented that these runs fall under the same Maastricht University / Epilepsy Center Kempenhaeghe ethics approval (METC 2018-0451, written informed consent) and CC-BY-4.0 open sharing terms.
+  - Added documentation of the five execution recordings from OSF 867ag. See 1.0.8 for corrections to the participant and protocol claims.
   - Updated README Licence status to reflect explicit CC-BY-4.0 coverage on both OSF deposits and added an identifier-screen inventory covering the 42 clean BrainVision files and 16 unread .xdf source files in sourcedata/osf-xw386/. No data file changed.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 

@@ -1,12 +1,12 @@
 {
-  "release_id": {
-    "Description": "participant folder in data.zip: OSF xw386 (p1..p8) for sub-01..sub-08; values '867ag/sub-NN' = participant folder in data.zip of OSF 867ag (subjects added October 2026)"
+  "participant_id": {
+    "Description": "Local BIDS subject label. See the README for limitations on grouping across deposits."
   },
   "age": {
-    "Description": "not given in the release",
+    "Description": "Age at recording, unavailable here.",
     "Units": "year"
   },
   "sex": {
-    "Description": "not given in the release"
+    "Description": "Sex, unavailable here."
   }
 }

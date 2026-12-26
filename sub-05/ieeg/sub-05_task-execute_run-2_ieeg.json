@@ -3,7 +3,7 @@
   "SamplingFrequency": 2048.0,
   "PowerLineFrequency": 50,
   "SoftwareFilters": "n/a",
-  "iEEGReference": "n/a (not stated in the release)",
+  "iEEGReference": "n/a",
   "RecordingDuration": 376.6875,
   "RecordingType": "continuous",
   "Manufacturer": "Micromed",
@@ -16,8 +16,7 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 5,
   "TriggerChannelCount": 2,
-  "InstitutionName": "Epilepsy Center Kempenhaeghe / Maastricht University (Neural Interfacing Lab)",
-  "TaskDescription": "Continuous grasping task, executed movements: left/right hand grasping on cue (OSF 867ag release, file sub-09/grasp_execute_1.xdf; GraspMarkerStream start;/end;Links|Rechts).",
+  "TaskDescription": "Executed left and right hand grasping on cue.",
   "ElectricalStimulation": false,
   "MicromedStreamUnits": [
     "microvolts"

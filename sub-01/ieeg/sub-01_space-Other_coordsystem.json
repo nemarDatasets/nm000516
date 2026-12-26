@@ -1,5 +1,5 @@
 {
   "iEEGCoordinateSystem": "Other",
   "iEEGCoordinateUnits": "n/a",
-  "iEEGCoordinateSystemDescription": "coord_x/coord_y/coord_z as given in the release electrode_locations.csv; the coordinate space and units are not stated in the release (location labels are FreeSurfer Destrieux names)."
+  "iEEGCoordinateSystemDescription": "Coordinates from electrode_locations.csv. The source does not define the coordinate space or units."
 }
