@@ -7,7 +7,15 @@
     "Description": "0-based index of the Micromed sample whose LSL time stamp (pyxdf 1.17.5, clock-synchronised and dejittered) is nearest to the marker's LSL time stamp."
   },
   "value": {
-    "Description": "string marker from the LSL 'GraspMarkerStream' (verbatim)"
+    "Description": "string marker from the LSL 'GraspMarkerStream' (verbatim)",
+    "Levels": {
+      "experimentStarted": "Start of the experiment.",
+      "experimentEnded": "End of the experiment.",
+      "start;Links": "Onset of the left-hand cue.",
+      "start;Rechts": "Onset of the right-hand cue.",
+      "end;Links": "End of the left-hand cue.",
+      "end;Rechts": "End of the right-hand cue."
+    }
   },
   "onset_lsl": {
     "Description": "Marker LSL time stamp minus the LSL time stamp of the first Micromed sample (recomputed from the XDF; the onsets of this run before Oct 2026 were on this LSL axis, rounded differently). It runs on the LSL clock, whose sample rate differs from the nominal rate (EffectiveSamplingFrequencyLSL in _ieeg.json); for this run it differs from onset by up to 1.0 ms.",

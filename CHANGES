@@ -1,3 +1,7 @@
+1.0.11	2026-12-26
+  - Added OSF archive checksums and distinguished the second project's reuse terms from study approval and cross-project participant identity.
+  - Defined all six cue and experiment markers in the 21 event sidecars. Event samples and signals are unchanged.
+
 1.0.10	2026-12-26
   - Identified the source DOI in each recording sidecar. Added a primary-study selector that isolates the 16 recordings covered by the cited study from the five additional execution recordings.
   - Documented the scope of the electrode tables and the limits of cross-project grouping. Preserved all 21 recordings.

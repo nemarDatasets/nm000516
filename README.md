@@ -17,6 +17,13 @@ Both projects distribute their data under CC-BY-4.0. Version 1 refers to each pr
 - Maarten C. Ottenhoff, *sEEG - Continuous grasping dataset*, https://osf.io/xw386 (DOI 10.17605/osf.io/xw386). [Archive v1](https://osf.io/download/aj3ub/?version=1). All eight execution and eight imagery XDF recordings were converted.
 - Maxime Verwoert, *Preprocessing-sEEG*, https://osf.io/867ag (DOI 10.17605/osf.io/867ag). [Archive v1](https://osf.io/download/tgcsz/?version=1). Five of ten grasping recordings were added. The other five match primary recordings by uncompressed size and ZIP CRC32. The ten single-word recordings are outside the grasping task.
 
+To check the two source archives, compare the SHA-256 digest of each complete ZIP with the value reported by OSF for version 1.
+
+| Project | SHA-256 of `data.zip` |
+| --- | --- |
+| xw386 | `fb3b2306d4980aad09707433eb5ef7a957b584b288b3f399c01841f263c3dc05` |
+| 867ag | `433fa73c63043bf57bacdb22980cbd02f340581674776d0a95b5ec773e8f318b` |
+
 The tree contains BrainVision data and BIDS tables. It excludes the native XDF files, the original electrode CSV files and the archives. Electrode tables carry source coordinates and labels. Coordinate space and units are unspecified.
 
 ## Directory layout
@@ -27,7 +34,7 @@ The root contains dataset_description.json, participants.tsv and participants.js
 
 The conversion preserved nominal Micromed sampling rates of 1024 Hz (18 recordings) and 2048 Hz (3 recordings) in BrainVision float32 files. Each recording has a header, a signal file and a marker file. The 21 recordings total 2.2672 hours. Four have 125 channels, five have 127, three have 128, seven have 130 and two have 133. Counts include SEEG contacts and auxiliary ECG, trigger and miscellaneous channels.
 
-`task-execute` denotes actual grasping (13 recordings) and `task-imagine` denotes imagined grasping (8). The event tables contain the GraspMarkerStream strings. The markers start and end delimit cues. Links means left and Rechts means right. The converter paired each marker with the nearest Micromed sample by Lab Streaming Layer timestamp. The zero-based sample index divided by the nominal rate gives onset in seconds. The separate onset_lsl column retains elapsed time on the stream clock.
+`task-execute` denotes actual grasping (13 recordings) and `task-imagine` denotes imagined grasping (8). The event tables contain the GraspMarkerStream strings. Each recording has 122 markers. Between `experimentStarted` and `experimentEnded`, 30 left-hand cues (`Links`) and 30 right-hand cues (`Rechts`) each have a start and an end marker. The event sidecars define all six values. These markers describe cues, not measured hand movements. The converter paired each marker with the nearest Micromed sample by Lab Streaming Layer timestamp. The zero-based sample index divided by the nominal rate gives onset in seconds. The separate onset_lsl column retains elapsed time on the stream clock.
 
 For the primary recordings, Ottenhoff et al. describe two Micromed SD LTM amplifiers and a white matter reference selected by the epileptologist. The additional recordings have no reference assigned in this conversion. See [conversion notes](code/README.md) for the scope of the scripts.
 
@@ -37,4 +44,6 @@ For the primary recordings, Ottenhoff et al. describe two Micromed SD LTM amplif
 
 > The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent.
 
-The [Preprocessing-sEEG toolbox](https://github.com/neuralinterfacinglab/Preprocessing-sEEG/tree/09b93dd1eae63417b402367735598670433e8c68) links the second archive to its own study metadata. Its participant table describes task availability within that project. The five additional recordings require separate confirmation of protocol coverage and participant correspondence before release.
+The [Preprocessing-sEEG toolbox](https://github.com/neuralinterfacinglab/Preprocessing-sEEG/tree/09b93dd1eae63417b402367735598670433e8c68) links the second archive to its own study metadata. Its participant table describes task availability within that project. The ten people listed for grasping in that table include five who also performed the speech task. This describes overlap within the second project only.
+
+[Verwoert’s dissertation](https://doi.org/10.26481/dis.20251010mv), chapter 3, section 3.2.1, reports board approval for the re-referencing study and states “All participants joined the study voluntarily and signed written informed consent.” Sections 3.2.2 and 3.6 describe partial overlap with earlier grasping work. They do not identify which recordings overlap or cite the later 867ag archive. The CC-BY-4.0 terms cover reuse of that archive. Protocol coverage for the five added recordings and participant correspondence across the projects still require confirmation before release.
