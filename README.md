@@ -1,6 +1,6 @@
 # sEEG - Continuous grasping dataset
 
-This raw BIDS-iEEG conversion contains 21 continuous stereo-EEG recordings of executed or imagined hand grasping. The primary study involved eight participants. Five further execution recordings come from a second OSF project.
+This raw BIDS-iEEG conversion contains 21 continuous stereo-EEG recordings of executed or imagined hand grasping. The primary study involved eight participants. Five further execution recordings come from a second OSF project. The approval quoted below applies only to the primary study. Keep the combined collection private pending confirmation of coverage and participant overlap for the five additions.
 
 ## Participant labels
 
@@ -12,7 +12,7 @@ The 13 rows in `participants.tsv` count project-specific labels. The number of d
 
 Use the recording sidecar field `SourceDatasetDOI` to select the study before grouping by participant. The primary DOI, `10.17605/osf.io/xw386`, selects exactly eight execution and imagery pairs (16 recordings, 1.7295 hours). The second DOI, `10.17605/osf.io/867ag`, identifies five execution recordings (0.5377 hours). Exclude all five from analyses of the primary cohort.
 
-Run `python3 code/primary_study.py` to check the primary selection. With the recording files available, pass a new directory outside this dataset as the argument to create a standalone analysis copy of those 16 recordings. This leaves the original files in place. The selection uses the source DOI and makes no participant matches between projects.
+Run `python3 code/primary_study.py` to check the primary selection. With the recording files available, pass a new directory outside this dataset as the argument to create a standalone analysis copy of those 16 recordings. The copy has its own participant dictionary, source citation and change log. This leaves the original files in place. The selection uses the source DOI and makes no participant matches between projects.
 
 ## Source
 
@@ -38,13 +38,13 @@ The root contains dataset_description.json, participants.tsv and participants.js
 
 The conversion preserved nominal Micromed sampling rates of 1024 Hz (18 recordings) and 2048 Hz (3 recordings) in BrainVision float32 files. Each recording has a text header and marker file in Git and a binary signal file in git-annex. The primary headers use vectorized storage (one channel at a time). The five additional headers use multiplexed storage (one sample across channels at a time). Use the resolution in each header to scale the stored values. The 21 recordings total 2.2672 hours. Four have 125 channels, five have 127, three have 128, seven have 130 and two have 133. Counts include SEEG contacts and auxiliary ECG, trigger and miscellaneous channels.
 
-`task-execute` denotes actual grasping (13 recordings) and `task-imagine` denotes imagined grasping (8). The event tables contain the GraspMarkerStream strings. Each recording has 122 markers. Between `experimentStarted` and `experimentEnded`, 30 left-hand cues (`Links`) and 30 right-hand cues (`Rechts`) each have a start and an end marker. The event sidecars define all six values. These markers describe cues, not measured hand movements. The converter paired each marker with the nearest Micromed sample by Lab Streaming Layer timestamp. The zero-based sample index divided by the nominal rate gives onset in seconds. The separate onset_lsl column retains elapsed time on the stream clock.
+`task-execute` denotes actual grasping (13 recordings) and `task-imagine` denotes imagined grasping (8). The event tables contain the GraspMarkerStream strings. Each recording has 122 instantaneous markers in its events.tsv table. Use these tables for cue timing. The primary .vmrk files contain only a segment boundary and the five additional .vmrk files have no marker entries. Between `experimentStarted` and `experimentEnded`, 30 left-hand cues (`Links`) and 30 right-hand cues (`Rechts`) each have a start and an end marker. The event sidecars define all six values. These markers describe cues, not measured hand movements. The converter paired each marker with the nearest Micromed sample by Lab Streaming Layer timestamp. The zero-based sample index divided by the nominal rate gives onset in seconds. The separate onset_lsl column retains elapsed time on the stream clock.
 
 For the primary recordings, Ottenhoff et al. describe two Micromed SD LTM amplifiers and a white matter reference selected by the epileptologist. For the five additional recordings, both the channel tables and the recording sidecars use `n/a` for the reference. The [toolbox workbook](https://github.com/neuralinterfacinglab/Preprocessing-sEEG/blob/09b93dd1eae63417b402367735598670433e8c68/documents/dataset.xlsx) lists reference and ground contacts for all ten grasping participants. Assigning those contacts to these recordings would require verified participant links. See [conversion notes](code/README.md) for the scope of the scripts.
 
 ## Ethics
 
-[Ottenhoff et al. (2023)](https://doi.org/10.3389/fnins.2023.1283491) link their study to the primary OSF deposit. The EthicsApprovals entry applies only to those 16 recordings.
+[Ottenhoff et al. (2023)](https://doi.org/10.3389/fnins.2023.1283491) link their study to the primary OSF deposit. Match EthicsApprovalsSourceDOI in dataset_description.json to SourceDatasetDOI in the recording sidecars to identify the 16 recordings covered by this statement.
 
 > The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent.
 
@@ -54,4 +54,4 @@ The [toolbox README](https://github.com/neuralinterfacinglab/Preprocessing-sEEG/
 
 [Verwoert’s dissertation](https://doi.org/10.26481/dis.20251010mv), chapter 3, section 3.2.1, reports approval by the boards of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451) for the re-referencing study. It states “All participants joined the study voluntarily and signed written informed consent.”
 
-Table 3.1 and the toolbox workbook give the same task counts. Five participants performed only grasping, five only speech and five both tasks. Section 3.2.2 describes 30 cues per hand and partial overlap with earlier grasping work. These aggregate counts and task details cannot establish individual identities or protocol coverage. Section 3.6 states “The full data and code will be made public upon submission.” The chapter does not cite the later OSF archive. Confirmation that the reported approval covers the five added recordings is still required before release.
+Table 3.1 and the toolbox workbook give the same task counts. Five participants performed only grasping, five only speech and five both tasks. Section 3.2.2 describes 30 cues per hand and partial overlap with earlier grasping work. These aggregate counts and task details cannot establish individual identities or protocol coverage. Section 3.6 states “The grasp task data is partially available through [23, 24]. The full data and code will be made public upon submission.” Reference 23 is the primary study above. [Reference 24](https://doi.org/10.1088/1741-2552/ad851c) describes eight participants and directs readers to [a different OSF project](https://osf.io/9xk57). Neither citation identifies the five additions from 867ag. Confirmation that the reported approval covers the five added recordings is still required before release.

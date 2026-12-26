@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.15",
+  "Version": "1.0.16",
   "Authors": [
     "Maarten C. Ottenhoff",
     "Maxime Verwoert"
@@ -38,5 +38,7 @@
   ],
   "EthicsApprovals": [
     "The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent."
-  ]
+  ],
+  "EthicsApprovalsSourceDOI": "10.17605/osf.io/xw386",
+  "EthicsApprovalsScope": "Only the 16 primary recordings are covered by the cited statement. Protocol coverage for the five Preprocessing-sEEG recordings is unconfirmed."
 }

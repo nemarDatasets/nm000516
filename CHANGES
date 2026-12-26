@@ -1,3 +1,7 @@
+1.0.16	2026-12-26
+  - Scoped the approval statement by source DOI and traced both grasping references in the dissertation. The five additional recordings remain separate from the primary study.
+  - Documented where cue timings are stored. The primary study export now has its own participant dictionary, release metadata and change log. No signals or event tables changed.
+
 1.0.15	2026-12-26
   - Corrected the reference column in the five Preprocessing-sEEG channel tables and the import script. The source workbook lists contacts, but their assignment here is unverified. The tables now use n/a consistently with the recording sidecars.
   - Distinguished the OSF data license from the toolbox software license and documented the limits of the dissertation evidence for the five recordings. Refreshed NeuralReport. No signals or event timings changed.

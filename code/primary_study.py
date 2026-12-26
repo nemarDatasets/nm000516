@@ -1,6 +1,7 @@
 """Select the primary grasping study by source, without matching people across archives."""
 import argparse
 import csv
+import hashlib
 import json
 import shutil
 from collections import Counter
@@ -31,12 +32,17 @@ def select_primary():
     return selected, subjects
 
 
-def export_primary(destination):
+def export_primary(destination, spdx_license=None):
     selected, subjects = select_primary()
     destination = destination.resolve()
     if destination == ROOT or ROOT in destination.parents or destination.exists():
         raise ValueError("Choose a new directory outside the source dataset")
-    files = [ROOT / "LICENSE", ROOT / "participants.json"]
+    license_text = (spdx_license or ROOT / "LICENSE").read_bytes()
+    if spdx_license and hashlib.sha256(license_text).hexdigest() != (
+        "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    ):
+        raise ValueError("Expected the documented SPDX CC-BY-4.0 text")
+    files = [ROOT / ".gitattributes"]
     for p in selected:
         stem = p.name.removesuffix("ieeg.json")
         files.extend(p.with_name(stem + suffix) for suffix in (
@@ -57,11 +63,25 @@ def export_primary(destination):
         raise ValueError("Participant table does not match the selected recordings")
     dd = json.loads((ROOT / "dataset_description.json").read_text())
     source, = [s for s in dd["SourceDatasets"] if s["DOI"] == DOI]
-    dd.update(SourceDatasets=[source], Authors=["Maarten C. Ottenhoff"],
+    if dd.pop("EthicsApprovalsSourceDOI") != DOI or not dd["EthicsApprovals"]:
+        raise ValueError("Approval scope must match the primary source")
+    dd.pop("EthicsApprovalsScope")
+    dd.update(Version="1.0.0", SourceDatasets=[source], Authors=["Maarten C. Ottenhoff"],
               ReferencesAndLinks=[source["URL"], PAPER],
               HowToAcknowledge=f"Cite Maarten C. Ottenhoff, {dd['Name']} ({DOI}) and Ottenhoff et al. (2023), {PAPER}.",
               GeneratedBy=[{"Name": "convert_to_bids.py"}, {"Name": "primary_study.py"}])
+    dictionary = json.loads((ROOT / "participants.json").read_text())
+    dictionary["participant_id"]["Description"] = (
+        "BIDS participant label shared by one execution and one imagery recording."
+    )
+    if set(header) != set(dictionary):
+        raise ValueError("Participant dictionary does not match table")
     destination.mkdir(parents=True)
+    (destination / "LICENSE").write_bytes(license_text)
+    (destination / "participants.json").write_text(json.dumps(dictionary, indent=2) + "\n")
+    (destination / "CHANGES").write_text(
+        "1.0.0\t2026-12-26\n  - Initial primary study subset with eight execution and imagery pairs.\n"
+    )
     for p in files:
         output = destination / p.relative_to(ROOT)
         output.parent.mkdir(parents=True, exist_ok=True)
@@ -73,15 +93,24 @@ def export_primary(destination):
         f"# {dd['Name']}\n\nRaw BIDS-iEEG analysis subset for eight participants. "
         "Each has one executed and one imagined grasping recording.\n\n"
         f"## Source\n\nMaarten C. Ottenhoff, {source['URL']} ({DOI}), data.zip v1, CC-BY-4.0. "
-        f"Converted from XDF to BrainVision. Study methods and ethics: {PAPER}\n")
+        "All 16 XDF recordings were converted to BrainVision at their nominal rates "
+        "of 1024 or 2048 Hz. Native archives and XDF files are excluded.\n\n"
+        "## Recordings\n\nEach sub-*/ieeg/ folder contains task-execute (actual grasping) "
+        "and task-imagine (imagined grasping). Use events.tsv for the 30 left and 30 right "
+        "cues per recording. The marker files contain only a segment boundary. "
+        "Electrode coordinate space and units are unspecified.\n\n"
+        f"## Ethics\n\n[Ottenhoff et al. (2023)]({PAPER})\n\n> {dd['EthicsApprovals'][0]}\n")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", nargs="?", type=Path, help="New directory for an analysis copy")
+    parser.add_argument("--spdx-license", type=Path, help="Verified SPDX CC-BY-4.0 text for the copy")
     args = parser.parse_args()
+    if args.spdx_license and not args.output:
+        parser.error("--spdx-license requires an output directory")
     if args.output:
-        export_primary(args.output)
+        export_primary(args.output, args.spdx_license)
     else:
         recordings, people = select_primary()
         print(f"{len(recordings)} primary recordings in {len(people)} pairs")
