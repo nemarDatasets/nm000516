@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "Raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings of executed and imagined hand grasping in epilepsy patients. Sixteen recordings (eight execution and eight imagery pairs) come from the primary study, and five additional execution recordings come from a second OSF project. Recordings were converted from XDF to BrainVision format with sample-aligned cue markers, and participant correspondence across projects remains unverified.",
-  "methods_description": "Recordings were acquired with Micromed SD LTM amplifiers at nominal sampling rates of 1024 or 2048 Hz, with a white matter reference selected by the epileptologist for the primary study. Lab Streaming Layer marker streams (GraspMarkerStream) were converted from XDF to BrainVision float32 files, with each marker aligned to the nearest Micromed sample. Tasks were actual grasping (execute) and imagined grasping (imagine) cued by start and end markers.",
+  "description": "Raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings of executed or imagined hand grasping in epilepsy patients. Sixteen recordings (eight execution and eight imagery pairs) come from the primary study, and five additional execution recordings come from a second OSF project. Events mark left- and right-hand grasp cues. Participant correspondence across the two source projects is unverified.",
+  "methods_description": "Recordings were acquired with Micromed SD LTM amplifiers at nominal sampling rates of 1024 or 2048 Hz. They were converted from XDF to BrainVision float32 with events aligned to samples via Lab Streaming Layer timestamps. Each recording contains 30 left-hand and 30 right-hand cues in an executed or imagined grasping task.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,6 +15,9 @@
     }
   },
   "keywords": [
+    {
+      "term": "sEEG"
+    },
     {
       "term": "stereo-EEG"
     },
@@ -28,12 +31,12 @@
       "term": "motor imagery"
     },
     {
+      "term": "brain-computer interface"
+    },
+    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "brain decoding"
     }
   ],
   "related_identifiers": [
@@ -61,6 +64,11 @@
       "identifier": "10.17605/OSF.IO/867AG",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26481/dis.20251010mv",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -82,5 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "43bd1ac7f280dfdcbb76dc15c502a7fab98ad647545c918fa15f32780026841c"
+  "source_hash": "052ce570844dc83faeede3d734addd107d7da30d49d3b510c3004a19d814a1ef"
 }
