@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "Continuous stereo-EEG (sEEG) recordings of executed and imagined hand grasping in epilepsy patients, converted to raw BIDS-iEEG. The collection has 21 recordings: 16 from the primary study (eight participants, each with an execution and an imagery recording) and five execution recordings from the Preprocessing-sEEG project. The two projects use separate subject labels, and participant overlap between them is unconfirmed. Event tables hold left- and right-hand cue markers aligned to the Micromed samples.",
-  "methods_description": "Recordings were acquired with Micromed SD LTM amplifiers at nominal sampling rates of 1024 Hz or 2048 Hz, using a white matter reference chosen by the epileptologist. XDF files were converted to BrainVision float32. Cue markers from the GraspMarkerStream were aligned to the nearest sample by Lab Streaming Layer timestamp. Participants performed cued left- and right-hand grasping, either executed or imagined.",
+  "description": "Raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings of executed or imagined hand grasping in epilepsy patients. The primary study contributes eight participants with one execution and one imagery recording each. Five further execution recordings come from a separate Preprocessing-sEEG project, and two of them also appear in the Global motor dynamics study. Subject labels are kept separate across the projects, and cue events are provided as sample-aligned markers.",
+  "methods_description": "Recordings were acquired with Micromed SD LTM amplifiers at nominal sampling rates of 1024 or 2048 Hz, using a white matter reference chosen by the epileptologist. XDF files were converted to BrainVision float32 format. Cue markers for left and right hand grasping from the GraspMarkerStream were aligned to the nearest Micromed sample using Lab Streaming Layer timestamps.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,15 +28,15 @@
       "term": "motor imagery"
     },
     {
-      "term": "motor execution"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "epilepsy"
     },
     {
       "term": "brain-computer interface"
+    },
+    {
+      "term": "Hand Strength",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
     }
   ],
   "related_identifiers": [
@@ -100,5 +100,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b6a378a2b66a54c9c59a013c60ce9ede9bf5f4f00b6158268a3f2089efa4bae2"
+  "source_hash": "1fc708ee21519dc03149b0559f7aa6fad600e7c1697e3c12ac09adb9bcc47104"
 }
