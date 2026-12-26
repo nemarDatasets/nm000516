@@ -13,13 +13,18 @@ PAPER = "https://doi.org/10.3389/fnins.2023.1283491"
 
 def select_primary():
     selected = []
+    other_subjects = set()
     for sidecar in sorted(ROOT.glob("sub-*/ieeg/*_ieeg.json")):
         metadata = json.loads(sidecar.read_text())
         if metadata["SourceDatasetDOI"] == DOI:
             selected.append(sidecar)
+        else:
+            other_subjects.add(sidecar.parents[1].name)
     counts = Counter((p.parents[1].name, json.loads(p.read_text())["TaskName"])
                      for p in selected)
     subjects = sorted({subject for subject, task in counts})
+    if other_subjects.intersection(subjects):
+        raise ValueError("A primary subject folder contains another project")
     expected = Counter((s, task) for s in subjects for task in ("execute", "imagine"))
     if len(subjects) != 8 or counts != expected or any("_run-" in p.name for p in selected):
         raise ValueError("Expected eight primary execution and imagery pairs")

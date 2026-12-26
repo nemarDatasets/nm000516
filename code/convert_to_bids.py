@@ -70,6 +70,7 @@ for pdir in parts:
         ieeg_json(os.path.join(D, stem + "_ieeg.json"), task, sf, n / sf, types, "White matter electrode without epileptic activity, selected visually by the epileptologist",
                   TaskDescription={"execute": "Continuous grasping task, executed movements (OSF xw386 release, file execute.xdf).",
                                    "imagine": "Continuous grasping task, imagined movements (OSF xw386 release, file imagine.xdf)."}.get(task, task),
+                  SourceDatasetDOI="10.17605/osf.io/xw386",
                   Manufacturer=info["desc"][0].get("manufacturer", ["n/a"])[0] if info.get("desc") and info["desc"][0] else "n/a",
                   RecordingSetup="Recorded with Lab Streaming Layer (XDF); signals are the samples of the LSL stream as recorded.",
                   EffectiveSamplingFrequencyLSL=round(eff, 4))

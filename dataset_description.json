@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.13",
+  "Version": "1.0.14",
   "Authors": [
     "Maarten C. Ottenhoff",
     "Maxime Verwoert"
@@ -33,7 +33,7 @@
     },
     {
       "Name": "add_867ag_runs.py",
-      "Description": "Historical addition of five execution recordings from Preprocessing-sEEG. Cross-project participant assignments are unsupported."
+      "Description": "Addition of five execution recordings from Preprocessing-sEEG. The current conversion keeps their subject labels separate from the primary study."
     }
   ],
   "EthicsApprovals": [

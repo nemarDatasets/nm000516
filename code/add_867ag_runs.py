@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prepare additional grasping runs in a scratch copy only.
 Usage: add_867ag_runs.py a867ag <scratch> <draft> <original> <workdir> <authorized JSON>
-The private JSON must supply confirmed source labels and destination labels.
+Supply five verified source labels and five new project-specific destination labels.
 No automatic participant matching is performed.
 """
 import collections, csv, hashlib, io, json, os, re, shutil, sys
@@ -53,6 +53,10 @@ def bv_read(vhdr):
     assert "IEEE_FLOAT_32" in h, vhdr
     eeg = vhdr[:-5] + ".eeg"
     a = np.memmap(eeg, dtype="<f4", mode="r")
+    if "DataOrientation=VECTORIZED" in h:
+        return a.reshape(nch, -1).T, sf
+    if "DataOrientation=MULTIPLEXED" not in h:
+        die("Unsupported BrainVision orientation")
     return a.reshape(-1, nch), sf
 
 
@@ -110,35 +114,41 @@ if ITEM == "a867ag":
     run_rep = {r["file"]: r for r in json.load(open(f"{X}/code/conversion_report.json"))["runs"]}
     ph, prow = rtsv(f"{C}/participants.tsv")
     have = [r[0] for r in prow]
-    ex_lab = {}
-    for s in have:
-        p = f"{C}/{s}/ieeg/{s}_task-execute_channels.tsv"
-        if os.path.exists(p): ex_lab[s] = labels(p)
     tmpl_ev_json = open(f"{C}/sub-01/ieeg/sub-01_task-execute_events.json").read()
     with open(sys.argv[6]) as f:
         assignments = json.load(f)
     if len(assignments) != 5 or len(set(assignments.values())) != 5:
         die("Expected five independently verified assignments")
     for source, target in assignments.items():
-        if not re.fullmatch(r"[0-9]{2}", source) or not re.fullmatch(r"sub-[0-9]+", target):
+        if not re.fullmatch(r"[0-9]{2}", source) or not re.fullmatch(r"sub-prep0[1-5]", target):
             die("Invalid subject label")
+        if target in have or os.path.lexists(os.path.join(C, target)):
+            die("A project label already exists in the destination")
     if ph != ["participant_id", "age", "sex"]:
         die("Unexpected participant columns")
+    # Compare signals with matching channel layouts only to reject duplicates.
+    # Never reuse a subject label based on this test.
+    existing = []
+    for subject in have:
+        candidate = f"{C}/{subject}/ieeg/{subject}_task-execute"
+        if os.path.isfile(candidate + "_channels.tsv"):
+            existing.append(candidate)
+    for source in assignments:
+        incoming = f"{X}/sub-{source}/ieeg/sub-{source}_task-graspexecute"
+        for candidate in existing:
+            if labels(incoming + "_channels.tsv") != labels(candidate + "_channels.tsv"):
+                continue
+            result = dup_check(incoming + "_ieeg.vhdr", candidate + "_ieeg.vhdr", "execution")
+            if result["max_abs_r"] is None or result["max_abs_r"] > 0.9:
+                die("Potential duplicate or inconclusive comparison")
+        existing.append(incoming)
     hours = 0.0; newp = []
     for s, tgt in assignments.items():
         base = f"{X}/sub-{s}/ieeg/sub-{s}_task-graspexecute"
-        if tgt in have:
-            if labels(base + "_channels.tsv") != ex_lab.get(tgt):
-                die("Incompatible channel order")
-            ent = f"{tgt}_task-execute_run-2"
-            d = dup_check(base + "_ieeg.vhdr", f"{ORIG}/{tgt}/ieeg/{tgt}_task-execute_ieeg.vhdr", ent)
-            if d["max_abs_r"] is None or d["max_abs_r"] > 0.9:
-                die("Potential duplicate or inconclusive comparison")
-        else:
-            ent = f"{tgt}_task-execute"
-            newp.append([tgt, "n/a", "n/a"])
-            for suf in ("space-Other_electrodes.tsv", "space-Other_electrodes.json", "space-Other_coordsystem.json"):
-                put_new(f"{tgt}/ieeg/{tgt}_{suf}", src=f"{X}/sub-{s}/ieeg/sub-{s}_{suf}")
+        ent = f"{tgt}_task-execute"
+        newp.append([tgt, "n/a", "n/a"])
+        for suf in ("space-Other_electrodes.tsv", "space-Other_electrodes.json", "space-Other_coordsystem.json"):
+            put_new(f"{tgt}/ieeg/{tgt}_{suf}", src=f"{X}/sub-{s}/ieeg/sub-{s}_{suf}")
         rd = f"{tgt}/ieeg"
         renamed_bv(base, f"{X}/{rd}/{ent}", rd)
         # channels: units spelled like the rest of the dataset (uV)
@@ -149,6 +159,7 @@ if ITEM == "a867ag":
         put_new(f"{rd}/{ent}_channels.tsv", data=buf.getvalue())
         j = json.load(open(base + "_ieeg.json"), object_pairs_hook=collections.OrderedDict)
         j["TaskName"] = "execute"
+        j["SourceDatasetDOI"] = "10.17605/osf.io/867ag"
         j["TaskDescription"] = "Executed left and right hand grasping on cue."
         put_new(f"{rd}/{ent}_ieeg.json", data=json.dumps(j, indent=2, ensure_ascii=False) + "\n")
         sf = float(j["SamplingFrequency"])

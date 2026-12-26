@@ -2,11 +2,15 @@
 
 This raw BIDS-iEEG conversion contains 21 continuous stereo-EEG recordings of executed or imagined hand grasping. The primary study involved eight participants. Five further execution recordings come from a second OSF project.
 
-**Participant grouping requires verification.** The tree has ten BIDS subject labels and no session folders. The original conversion assigned three additional recordings to existing labels as `run-2` and created two more labels. The deposits do not establish the correspondence between people across projects. Treat ten as a folder count. Do not use these groupings for paired analyses, train/test splits by person or electrode localization across projects until the depositors confirm them.
+## Participant labels
+
+The two projects use separate subject labels. The eight numeric labels each have an execution and an imagery recording from the primary study. The five labels beginning with `sub-prep` each have one execution recording from Preprocessing-sEEG. There are no session directories.
+
+The 13 rows in `participants.tsv` count project-specific labels. The number of distinct people across the two projects is unknown. Earlier versions grouped three added recordings with primary participants without an official key. Those assignments have been withdrawn. Analyze the projects separately. Combining them could put data from the same person in both training and test sets.
 
 ## Selecting the primary study
 
-Use the recording sidecar field `SourceDatasetDOI` to select the study before grouping by participant. The primary DOI, `10.17605/osf.io/xw386`, selects exactly eight execution and imagery pairs (16 recordings, 1.7295 hours). The second DOI, `10.17605/osf.io/867ag`, identifies five execution recordings (0.5377 hours). Exclude all five from analyses of the primary cohort. In particular, the primary electrode tables do not establish contact locations for the three added runs in shared folders.
+Use the recording sidecar field `SourceDatasetDOI` to select the study before grouping by participant. The primary DOI, `10.17605/osf.io/xw386`, selects exactly eight execution and imagery pairs (16 recordings, 1.7295 hours). The second DOI, `10.17605/osf.io/867ag`, identifies five execution recordings (0.5377 hours). Exclude all five from analyses of the primary cohort.
 
 Run `python3 code/primary_study.py` to check the primary selection. With the recording files available, pass a new directory outside this dataset as the argument to create a standalone analysis copy of those 16 recordings. This leaves the original files in place. The selection uses the source DOI and makes no participant matches between projects.
 
@@ -24,11 +28,11 @@ To check the two source archives, compare the SHA-256 digest of each complete ZI
 | xw386 | `fb3b2306d4980aad09707433eb5ef7a957b584b288b3f399c01841f263c3dc05` |
 | 867ag | `433fa73c63043bf57bacdb22980cbd02f340581674776d0a95b5ec773e8f318b` |
 
-The tree contains BrainVision data and BIDS tables. It excludes the native XDF files, the original electrode CSV files and the archives. Electrode tables carry source coordinates and labels. Coordinate space and units are unspecified.
+The tree contains BrainVision data and BIDS tables. It excludes the native XDF files, the original electrode CSV files and the archives. Where coordinates are included, the source leaves their space and units unspecified.
 
 ## Directory layout
 
-The root contains dataset_description.json, participants.tsv and participants.json. Each `sub-*/ieeg/` directory holds BrainVision triplets (`.vhdr`, `.eeg`, `.vmrk`), recording metadata, channel and event tables, and electrode and coordinate files. The conversion scripts live in `code/`. The [NeuralReport summary](derivatives/neuralreport/report.html) describes recording quality.
+The root contains dataset_description.json, participants.tsv and participants.json. Each `sub-*/ieeg/` directory holds BrainVision triplets (`.vhdr`, `.eeg`, `.vmrk`), recording metadata, channel tables and event files. Electrode tables include source coordinates for the eight primary labels and two additional labels. For the three recordings formerly grouped with primary participants, the tables list the SEEG contacts, groups and descriptions from each recording’s own channel table. Coordinates and contact sizes are marked `n/a` because the primary electrode locations cannot be assigned to those recordings. The conversion scripts live in `code/`. The [NeuralReport summary](derivatives/neuralreport/report.html) describes recording quality.
 
 ## Acquisition and conversion
 
@@ -46,4 +50,4 @@ For the primary recordings, Ottenhoff et al. describe two Micromed SD LTM amplif
 
 The [Preprocessing-sEEG toolbox](https://github.com/neuralinterfacinglab/Preprocessing-sEEG/tree/09b93dd1eae63417b402367735598670433e8c68) links the second archive to its own study metadata. Its participant table describes task availability within that project. The ten people listed for grasping in that table include five who also performed the speech task. This describes overlap within the second project only.
 
-[Verwoert’s dissertation](https://doi.org/10.26481/dis.20251010mv), chapter 3, section 3.2.1, reports board approval for the re-referencing study and states “All participants joined the study voluntarily and signed written informed consent.” Sections 3.2.2 and 3.6 describe partial overlap with earlier grasping work. They do not identify which recordings overlap or cite the later 867ag archive. The CC-BY-4.0 terms cover reuse of that archive. Protocol coverage for the five added recordings and participant correspondence across the projects still require confirmation before release.
+[Verwoert’s dissertation](https://doi.org/10.26481/dis.20251010mv), chapter 3, section 3.2.1, reports board approval for the re-referencing study and states “All participants joined the study voluntarily and signed written informed consent.” Sections 3.2.2 and 3.6 describe partial overlap with earlier grasping work. They do not identify which recordings overlap or cite the later 867ag archive. The CC-BY-4.0 terms cover reuse of that archive. Section 3.6 states “The full data and code will be made public upon submission.” This describes the authors’ plans. Confirmation that the protocol covers the five added recordings is still needed before release.

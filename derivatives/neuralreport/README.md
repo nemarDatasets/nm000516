@@ -6,7 +6,7 @@ Automated signal quality and feasibility summary for `sEEG - Continuous grasping
 - **Modality**: IEEG
 - **Tier**: light
 - **NeuralReport Mode**: route_study+validate_study
-- **Subjects Analyzed**: 10
+- **Project-specific subject labels analyzed**: 13 (the number of distinct people across projects is unknown)
 - **Recordings Loaded**: 21 / 21
 - **Total Recording Duration**: 2.2672 hours
 - **Sampling Frequencies (Hz)**: 1024.0, 2048.0

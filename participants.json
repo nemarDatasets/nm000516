@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "Local BIDS subject label. For analysis, first select recordings by SourceDatasetDOI. A folder name does not establish identity between projects."
+    "Description": "Project-specific BIDS subject label. Numeric labels belong to the primary grasping study. Labels prefixed with prep belong to Preprocessing-sEEG. The number of distinct people across projects is unknown."
   },
   "age": {
     "Description": "Age at recording, unavailable here.",
