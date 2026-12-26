@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "A raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings acquired during executed and imagined hand grasping in epilepsy patients undergoing clinical monitoring. Sixteen recordings come from the primary study of eight participants, and five additional execution recordings come from a second OSF project. The data are provided as BrainVision float32 files with event tables derived from Lab Streaming Layer grasp markers, and the mapping of participants across projects is flagged as unverified.",
-  "methods_description": "Recordings were acquired with Micromed SD LTM amplifiers at nominal sampling rates of 1024 or 2048 Hz, using a white matter reference selected by the epileptologist for the primary recordings. Participants performed executed or imagined grasping with left/right cues. XDF recordings were converted to BrainVision format, and each LSL grasp marker was aligned to the nearest Micromed sample.",
+  "description": "Raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings of executed and imagined hand grasping in epilepsy patients. Sixteen recordings (eight execution and eight imagery pairs) come from the primary study, and five additional execution recordings come from a second OSF project. Recordings were converted from XDF to BrainVision format with sample-aligned cue markers, and participant correspondence across projects remains unverified.",
+  "methods_description": "Recordings were acquired with Micromed SD LTM amplifiers at nominal sampling rates of 1024 or 2048 Hz, with a white matter reference selected by the epileptologist for the primary study. Lab Streaming Layer marker streams (GraspMarkerStream) were converted from XDF to BrainVision float32 files, with each marker aligned to the nearest Micromed sample. Tasks were actual grasping (execute) and imagined grasping (imagine) cued by start and end markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,7 +16,7 @@
   },
   "keywords": [
     {
-      "term": "sEEG"
+      "term": "stereo-EEG"
     },
     {
       "term": "intracranial EEG"
@@ -28,12 +28,12 @@
       "term": "motor imagery"
     },
     {
-      "term": "brain decoding"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "brain decoding"
     }
   ],
   "related_identifiers": [
@@ -82,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "edc2f237d4ef7481481a4976628502116e60e3b8ebe47ea617b0ec6fb24f1d38"
+  "source_hash": "43bd1ac7f280dfdcbb76dc15c502a7fab98ad647545c918fa15f32780026841c"
 }
