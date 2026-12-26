@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "A stereo-EEG (sEEG) dataset of continuous grasping recorded from epilepsy patients implanted with depth electrodes. It contains 21 recordings from 10 participants performing executed and imagined grasping tasks, converted to BIDS-iEEG from LSL XDF recordings. The data combine the original OSF deposit with five additional grasping runs from the same Maastricht University / Kempenhaeghe cohort.",
-  "methods_description": "Stereotactic depth-electrode EEG was recorded with a Micromed amplifier via LabStreamingLayer at 1024 or 2048 Hz, with grasp markers from a GraspMarkerStream. Participants performed executed and imagined grasping tasks. Recordings were converted sample by sample to BrainVision float32 format, with electrode locations and anatomical labels provided.",
+  "description": "Stereo-EEG (sEEG) recordings from epilepsy patients implanted with depth electrodes, performing continuous executed and imagined grasping movements. The BIDS-iEEG conversion covers 10 participants and 21 BrainVision recordings, combining the original OSF grasping deposit with five additional grasping runs from a second OSF deposit of the same Maastricht University / Kempenhaeghe cohort. Events are provided from the grasp marker stream, along with electrode locations and anatomical labels.",
+  "methods_description": "Recordings were acquired with a Micromed amplifier and streamed via Lab Streaming Layer (XDF), then converted sample by sample to BrainVision float32 at 1024 or 2048 Hz. Grasp markers from the GraspMarkerStream were aligned to the recording sample axis. Channels were typed as SEEG, ECG, TRIG or MISC, and electrode coordinates came from the release's electrode_locations.csv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,9 +19,6 @@
       "term": "sEEG"
     },
     {
-      "term": "stereotactic EEG"
-    },
-    {
       "term": "intracranial EEG"
     },
     {
@@ -31,12 +28,13 @@
       "term": "motor imagery"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "motor execution"
     },
     {
       "term": "brain-computer interface"
+    },
+    {
+      "term": "epilepsy"
     }
   ],
   "related_identifiers": [
@@ -95,5 +93,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "cc47fd399dee19f464b526314b72d8093bd710388bcaf94a7624dcc000b330c2"
+  "source_hash": "ec4b16cef9303970a504728055fe91d21388ced1aca5129df97e3b901a19fdcf"
 }
