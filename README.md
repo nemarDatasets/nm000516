@@ -13,6 +13,10 @@ Both projects distribute their data under CC-BY-4.0. Version 1 refers to each pr
 
 The tree contains BrainVision data and BIDS tables. It excludes the native XDF files, the original electrode CSV files and the archives. Electrode tables carry source coordinates and labels. Coordinate space and units are unspecified.
 
+## Directory layout
+
+The root contains dataset_description.json, participants.tsv and participants.json. Each `sub-*/ieeg/` directory holds BrainVision triplets (`.vhdr`, `.eeg`, `.vmrk`), recording metadata, channel and event tables, and electrode and coordinate files. The conversion scripts live in `code/`. The [NeuralReport summary](derivatives/neuralreport/report.html) describes recording quality.
+
 ## Acquisition and conversion
 
 The conversion preserved nominal Micromed sampling rates of 1024 Hz (18 recordings) and 2048 Hz (3 recordings) in BrainVision float32 files. Each recording has a header, a signal file and a marker file. The 21 recordings total 2.2672 hours. Four have 125 channels, five have 127, three have 128, seven have 130 and two have 133. Counts include SEEG contacts and auxiliary ECG, trigger and miscellaneous channels.
