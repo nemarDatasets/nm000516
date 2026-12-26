@@ -1,3 +1,7 @@
+1.0.20	2026-12-26
+  - Linked the 16 primary recordings to the approval publication and added checks of the archive citation and quotation to the primary export. Summarized hours by study coverage. Three executions still need confirmation.
+  - Documented instantaneous cue markers. Refreshed NeuralReport. The draft conversion now keeps statistics outside the BIDS tree and measures additional recordings directly. Signals and event tables are unchanged.
+
 1.0.19	2026-12-26
   - Condensed historical release notes while preserving all release dates and corrections.
 

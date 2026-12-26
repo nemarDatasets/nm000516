@@ -20,5 +20,9 @@
   "onset_lsl": {
     "Description": "Marker LSL time stamp minus the LSL time stamp of the first Micromed sample (the onset given in version 1.0.0). It runs on the LSL clock, whose sample rate differs from the nominal rate (EffectiveSamplingFrequencyLSL in _ieeg.json); for this run it differs from onset by up to 19.9 ms.",
     "Units": "s"
+  },
+  "duration": {
+    "Description": "Each row marks an instant. To measure a cue interval, subtract the start marker onset from the matching end marker onset for the same hand.",
+    "Units": "s"
   }
 }

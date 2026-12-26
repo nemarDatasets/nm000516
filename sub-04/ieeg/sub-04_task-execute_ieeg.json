@@ -20,5 +20,6 @@
   "EffectiveSamplingFrequencyLSL": 1024.0557,
   "ManufacturersModelName": "SD LTM",
   "SourceDatasetDOI": "10.17605/osf.io/xw386",
-  "StudyApprovalScope": "primary"
+  "StudyApprovalScope": "primary",
+  "StudyPublicationDOI": "10.3389/fnins.2023.1283491"
 }

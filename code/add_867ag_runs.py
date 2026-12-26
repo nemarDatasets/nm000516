@@ -111,7 +111,6 @@ def labels(p):
 
 # =====================================================================================================================
 if ITEM == "a867ag":
-    run_rep = {r["file"]: r for r in json.load(open(f"{X}/code/conversion_report.json"))["runs"]}
     ph, prow = rtsv(f"{C}/participants.tsv")
     have = [r[0] for r in prow]
     tmpl_ev_json = open(f"{C}/sub-01/ieeg/sub-01_task-execute_events.json").read()
@@ -162,6 +161,9 @@ if ITEM == "a867ag":
         put_new(f"{rd}/{ent}_channels.tsv", data=buf.getvalue())
         j = json.load(open(base + "_ieeg.json"), object_pairs_hook=collections.OrderedDict)
         j["TaskName"] = "execute"
+        j["StudyApprovalScope"] = "unconfirmed"
+        for key in ("StudyPublicationDOI", "CorroboratingDatasetDOI"):
+            j.pop(key, None)
         j["SourceDatasetDOI"] = "10.17605/osf.io/867ag"
         j["TaskDescription"] = "Executed left and right hand grasping on cue."
         put_new(f"{rd}/{ent}_ieeg.json", data=json.dumps(j, indent=2, ensure_ascii=False) + "\n")
@@ -172,9 +174,12 @@ if ITEM == "a867ag":
         buf = io.StringIO(); w = csv.writer(buf, delimiter="\t", lineterminator="\n"); w.writerow(["onset", "duration", "sample", "value"]); w.writerows(ev)
         put_new(f"{rd}/{ent}_events.tsv", data=buf.getvalue())
         put_new(f"{rd}/{ent}_events.json", data=tmpl_ev_json)
-        rr = run_rep[f"sub-{s}/ieeg/sub-{s}_task-graspexecute_ieeg.vhdr"]
-        hours += rr["duration_s"] / 3600
-        REP["runs"].append(dict(dst=ent, n_channels=rr["n_channels"], sfreq=rr["sfreq"], duration_s=rr["duration_s"]))
+        signal, rate = bv_read(base + "_ieeg.vhdr")
+        if not np.isclose(rate, sf):
+            die("BrainVision and sidecar sampling rates disagree")
+        duration = signal.shape[0] / rate
+        hours += duration / 3600
+        REP["runs"].append(dict(dst=ent, n_channels=signal.shape[1], sfreq=rate, duration_s=duration))
     if newp:
         wtsv(f"{C}/participants.tsv", ph, prow + newp)
     REP["hours_added"] = hours

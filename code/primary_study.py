@@ -30,6 +30,22 @@ def verify_signals(selected):
         raise ValueError("Primary signal files differ from the verified conversion")
 
 
+def primary_metadata():
+    dd = json.loads((ROOT / "dataset_description.json").read_text())
+    source, = [s for s in dd["SourceDatasets"] if s["DOI"] == DOI]
+    if (source["URL"] != "https://osf.io/xw386" or source["Version"] != "1"
+            or source["ArchiveURL"] != "https://osf.io/download/aj3ub/?version=1"
+            or source["ArchiveSHA256"] != "fb3b2306d4980aad09707433eb5ef7a957b584b288b3f399c01841f263c3dc05"):
+        raise ValueError("Primary archive differs from the verified source")
+    statement, = dd["EthicsApprovals"]
+    if (dd["EthicsApprovalsSourceDOI"] != DOI
+            or dd["EthicsApprovalsPublicationDOI"] != PAPER.removeprefix("https://doi.org/")
+            or hashlib.sha256(statement.encode()).hexdigest() !=
+            "542fae7a5dd3b212d06d91487b2f0aa9ec9c44f6a0afc8230c195f3455377b45"):
+        raise ValueError("Check the primary study citation and approval quotation")
+    return dd, source
+
+
 def select_primary():
     selected = []
     other_subjects = set()
@@ -38,7 +54,7 @@ def select_primary():
         primary = metadata["SourceDatasetDOI"] == DOI
         scope = metadata["StudyApprovalScope"]
         if primary:
-            if scope != "primary":
+            if scope != "primary" or metadata.get("StudyPublicationDOI") != PAPER.removeprefix("https://doi.org/"):
                 raise ValueError("Unexpected primary approval scope")
         elif (metadata["SourceDatasetDOI"] != "10.17605/osf.io/867ag"
               or scope not in {"unconfirmed", "globalMotorDynamics"}):
@@ -97,10 +113,7 @@ def export_primary(destination, spdx_license=None):
     rows = [row for row in rows if row[0] in subjects]
     if sorted(row[0] for row in rows) != subjects:
         raise ValueError("Participant table does not match the selected recordings")
-    dd = json.loads((ROOT / "dataset_description.json").read_text())
-    source, = [s for s in dd["SourceDatasets"] if s["DOI"] == DOI]
-    if dd.pop("EthicsApprovalsSourceDOI") != DOI or not dd["EthicsApprovals"]:
-        raise ValueError("Approval scope must match the primary source")
+    dd, source = primary_metadata()
     dd.pop("EthicsApprovalsScope")
     dd.pop("AdditionalStudyApproval")
     dd.update(Version="1.0.0", SourceDatasets=[source], Authors=["Maarten C. Ottenhoff"],
@@ -131,6 +144,7 @@ def export_primary(destination, spdx_license=None):
         f"# {dd['Name']}\n\nRaw BIDS-iEEG analysis subset for eight participants. "
         "Each has one executed and one imagined grasping recording.\n\n"
         f"## Source\n\nMaarten C. Ottenhoff, {source['URL']} ({DOI}), data.zip v1, CC-BY-4.0. "
+        f"[Archive v1]({source['ArchiveURL']}). SHA-256 `{source['ArchiveSHA256']}`. "
         "All 16 XDF recordings were converted to BrainVision at their nominal rates "
         "of 1024 or 2048 Hz. Native archives and XDF files are excluded.\n\n"
         "## Recordings\n\nEach sub-*/ieeg/ folder contains task-execute (actual grasping) "
@@ -151,6 +165,7 @@ if __name__ == "__main__":
     if args.output:
         export_primary(args.output, args.spdx_license)
     else:
+        primary_metadata()
         recordings, people = select_primary()
         if args.verify_signals:
             verify_signals(recordings)

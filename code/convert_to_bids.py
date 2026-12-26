@@ -27,7 +27,8 @@ for c in contrib.get("data", []) if isinstance(contrib, dict) else []:
 lic_name = (lic.get("data", {}).get("attributes", {}) or {}).get("name") if isinstance(lic, dict) else None
 LIC = "CC-BY-4.0"
 rep = {"cid": CID, "converter": CONV, "osf_license_name": lic_name, "licence_written": LIC, "runs": []}
-assert lic_name is None or "4.0" in lic_name, lic_name
+if not authors or lic_name != "CC-By Attribution 4.0 International" or node["data"]["relationships"]["license"]["data"]["id"] != "563c1cf88c5e4a3877f9e96a":
+    raise ValueError("Verify OSF creators and licence before converting")
 parts = sorted([d for d in os.listdir(B) if d.startswith("p")], key=lambda s: int(s[1:]))
 prow = []
 for pdir in parts:
@@ -110,10 +111,10 @@ wjson(os.path.join(OUT, "participants.json"), {"participant_id": {"Description":
       "sex": {"Description": "not given in the release"}})
 wjson(os.path.join(OUT, "dataset_description.json"), {
     "Name": "sEEG - Continuous grasping dataset", "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": LIC,
-    "Authors": authors or ["n/a (see https://osf.io/xw386/)"],
+    "Authors": authors, "Version": "1.0.0",
     "HowToAcknowledge": "Cite the OSF project https://osf.io/xw386/ (sEEG - Continuous grasping dataset) and its associated publication.",
     "ReferencesAndLinks": ["https://osf.io/xw386/"], "SourceDatasets": [{"URL": "https://osf.io/xw386", "DOI": "10.17605/osf.io/xw386", "Version": "1"}],
-    "GeneratedBy": [{"Name": "convert_to_bids.py", "Description": "BIDS-iEEG conversion of OSF xw386 LSL XDF recordings to BrainVision float32 (code/convert_to_bids.py and code/add_867ag_runs.py)."}]})
+    "GeneratedBy": [{"Name": "convert_to_bids.py", "Description": "BIDS-iEEG conversion of OSF xw386 LSL XDF recordings to BrainVision float32."}]})
 open(os.path.join(OUT, "README.md"), "w").write("# sEEG - Continuous grasping dataset\n\nPrimary conversion draft from https://osf.io/xw386 (10.17605/osf.io/xw386), data.zip v1.\n")
 open(os.path.join(OUT, "CHANGES"), "w").write(f"1.0.0\t{datetime.date.today().isoformat()}\n  - BIDS-iEEG conversion of OSF xw386 (October 2026).\n")
 open(os.path.join(OUT, ".bidsignore"), "w").write("sourcedata/\ncode/\n")
@@ -121,5 +122,5 @@ os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
 for f in ("convert_to_bids.py", "bids_common.py"):
     shutil.copyfile(os.path.join(H, f), os.path.join(OUT, "code", f))
 rep["n_files"], rep["bytes"] = tree_stats(OUT)
-wjson(os.path.join(OUT, "code", "conversion_report.json"), rep); wjson(os.path.join(REP, "conversion_report.json"), rep)
+wjson(os.path.join(REP, "conversion_report.json"), rep)
 print(json.dumps(rep, default=str)[:4000])

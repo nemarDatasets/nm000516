@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.19",
+  "Version": "1.0.20",
   "Authors": [
     "Maarten C. Ottenhoff",
     "Maxime Verwoert"
@@ -52,5 +52,6 @@
     "StudyPublicationDOI": "10.1088/1741-2552/ad851c",
     "CorroboratingDatasetDOI": "10.17605/osf.io/9xk57",
     "Statement": "The institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 20180451) approved the experimental protocol. All experiments were in accordance with local guidelines and regulations, and under supervision of experienced health care staff. All participants participated voluntarily and provided written informed consent."
-  }
+  },
+  "EthicsApprovalsPublicationDOI": "10.3389/fnins.2023.1283491"
 }
