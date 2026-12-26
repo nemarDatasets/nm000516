@@ -11,7 +11,7 @@ The conversion scripts require NumPy, SciPy, h5py and pyxdf. See PATHS.md for lo
 
 ## Primary signal verification
 
-The selection checks the primary archive metadata, study DOI, approval scope, task labels, cue pairs, sample timing and BrainVision file references before export. It compares the SHA-256 of the UTF-8 approval quotation with the digest of the passage in the linked 2023 article. Review the article before changing this digest. To verify the converted signals independently, sort the 16 primary `.eeg` paths relative to the dataset root using forward slashes. For each path, append a tab, the lowercase SHA-256 hex digest of that file and a line feed. The SHA-256 digest of the concatenated UTF-8 lines must equal `PRIMARY_DIGEST` in the selector. This checks the selected signal bytes and their placement. It cannot establish identity across projects.
+The selection checks the primary archive metadata, study DOI, approval scope, task labels, channel order, channel types and counts, sampling rates, SEEG references, cue pairs, sample timing and BrainVision file references before export. It compares the SHA-256 of the UTF-8 approval quotation with the digest of the passage in the linked 2023 article. Review the article before changing this digest. To verify the converted signals independently, sort the 16 primary `.eeg` paths relative to the dataset root using forward slashes. For each path, append a tab, the lowercase SHA-256 hex digest of that file and a line feed. The SHA-256 digest of the concatenated UTF-8 lines must equal `PRIMARY_DIGEST` in the selector. This checks the selected signal bytes and their placement. It cannot establish identity across projects.
 
 ## Recording comparison
 

@@ -13,6 +13,6 @@ Automated signal quality and feasibility summary for `sEEG - Continuous grasping
 - **Channel Counts**: {'min': 125, 'max': 133, 'median': 128.0, 'unique': [125, 127, 128, 130, 133]}
 - **Bad Channel Fraction**: 0.0022
 
-The recording counts cover the full signal inventory. The light report uses the first three subject labels for its example timelines.
+The recording counts cover the full signal inventory. The static HTML describes three example labels and omits the interactive timelines and event browser. See the recording event tables for cue timing.
 
 The QC status summarizes loading and file checks. The HTML verdict “No signal check” means the light report does not establish signal quality for decoding.

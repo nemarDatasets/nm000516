@@ -1,3 +1,7 @@
+1.0.22	2026-12-26
+  - Corrected the static NeuralReport description. The interactive timelines and event browser are absent from the HTML export. Refreshed the light report, pointed the summary to the packaged HTML file and documented channel counts and cue intervals.
+  - Added checks of channel order, type counts, sampling rates and SEEG references before primary study export. The five additional executions remain separate. Signals and event tables are unchanged.
+
 1.0.21	2026-12-26
   - Added cue and sample timing checks before primary export. Documented the largest difference between marker clocks for each source and corrected the added event dictionaries to describe elapsed stream time without a calendar claim.
   - Refreshed NeuralReport and distinguished file checks from example timelines. The 21 signals and event tables are unchanged.

@@ -47,6 +47,32 @@ def primary_metadata():
     return dd, source
 
 
+def check_channels(sidecar, metadata):
+    """Check the contact order and reference before copying primary data."""
+    table = sidecar.with_name(sidecar.name.removesuffix("ieeg.json") + "channels.tsv")
+    with table.open(newline="") as f:
+        channels = list(csv.DictReader(f, delimiter="\t"))
+    header = sidecar.with_suffix(".vhdr").read_text(encoding="utf-8-sig")
+    fields = dict(line.split("=", 1) for line in header.splitlines()
+                  if "=" in line and not line.startswith(";"))
+    n = int(fields["NumberOfChannels"])
+    rate = 1e6 / float(fields["SamplingInterval"])
+    if n != len(channels) or rate != metadata["SamplingFrequency"]:
+        raise ValueError("Header and sidecar disagree on channel count or rate")
+    types = {"SEEG": "SEEG", "ECG": "ECG", "MISC": "Misc", "TRIG": "Trigger"}
+    counts = Counter(row["type"] for row in channels)
+    if counts.keys() - types.keys() or any(
+        counts[k] != metadata[v + "ChannelCount"] for k, v in types.items()
+    ):
+        raise ValueError("Unexpected primary channel inventory")
+    for index, row in enumerate(channels, 1):
+        name = fields[f"Ch{index}"].split(",", 1)[0].replace(r"\1", ",")
+        if name != row["name"] or float(row["sampling_frequency"]) != rate:
+            raise ValueError("Channel order or rate differs from the BrainVision header")
+        if row["type"] == "SEEG" and row["reference"] != metadata["iEEGReference"]:
+            raise ValueError("Contact reference differs from the recording sidecar")
+
+
 def check_events(sidecar, metadata):
     table = sidecar.with_name(sidecar.name.removesuffix("ieeg.json") + "events.tsv")
     with table.open(newline="") as f:
@@ -95,6 +121,7 @@ def select_primary():
                 suffix = ".eeg" if field == "DataFile" else ".vmrk"
                 if names != [sidecar.with_suffix(suffix).name]:
                     raise ValueError("BrainVision reference leaves the selected recording")
+            check_channels(sidecar, metadata)
             check_events(sidecar, metadata)
             selected.append(sidecar)
         else:
