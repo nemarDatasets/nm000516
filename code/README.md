@@ -8,3 +8,7 @@ The conversion scripts document the XDF conversion and event alignment. Use scra
 - `recompute_867ag_events.py` requires an external JSON object assigning verified input labels to recording stems. It places markers on the sample axis. `update_867ag_events.py` uses the resulting summary and event tables to update the scratch copy.
 
 The conversion scripts require NumPy, SciPy, h5py and pyxdf. See PATHS.md for local configuration.
+
+## Primary signal verification
+
+The selection checks the approval scope, task labels and BrainVision file references before export. To verify the converted signals independently, sort the 16 primary `.eeg` paths relative to the dataset root using forward slashes. For each path, append a tab, the lowercase SHA-256 hex digest of that file and a line feed. The SHA-256 digest of the concatenated UTF-8 lines must equal `PRIMARY_DIGEST` in the selector. This checks the selected signal bytes and their placement. It cannot establish identity across projects.

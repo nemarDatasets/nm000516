@@ -23,5 +23,6 @@
   ],
   "RecordingSetup": "Recorded with Lab Streaming Layer (XDF); signals are the samples of the LSL stream as recorded.",
   "EffectiveSamplingFrequencyLSL": 1024.0398,
-  "SourceDatasetDOI": "10.17605/osf.io/867ag"
+  "SourceDatasetDOI": "10.17605/osf.io/867ag",
+  "StudyApprovalScope": "unconfirmed"
 }

@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.16",
+  "Version": "1.0.17",
   "Authors": [
     "Maarten C. Ottenhoff",
     "Maxime Verwoert"
@@ -18,12 +18,16 @@
     {
       "DOI": "10.17605/osf.io/xw386",
       "URL": "https://osf.io/xw386",
-      "Version": "1"
+      "Version": "1",
+      "ArchiveURL": "https://osf.io/download/aj3ub/?version=1",
+      "ArchiveSHA256": "fb3b2306d4980aad09707433eb5ef7a957b584b288b3f399c01841f263c3dc05"
     },
     {
       "DOI": "10.17605/osf.io/867ag",
       "URL": "https://osf.io/867ag",
-      "Version": "1"
+      "Version": "1",
+      "ArchiveURL": "https://osf.io/download/tgcsz/?version=1",
+      "ArchiveSHA256": "433fa73c63043bf57bacdb22980cbd02f340581674776d0a95b5ec773e8f318b"
     }
   ],
   "GeneratedBy": [

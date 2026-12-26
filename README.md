@@ -10,9 +10,11 @@ The 13 rows in `participants.tsv` count project-specific labels. The number of d
 
 ## Selecting the primary study
 
+Each recording sidecar carries a `StudyApprovalScope` value. Only `primary` refers to the approval in dataset_description.json. The value `unconfirmed` marks recordings that require separate evidence before release. The two OSF licenses address reuse rights. They cannot establish which study protocol covered a recording.
+
 Use the recording sidecar field `SourceDatasetDOI` to select the study before grouping by participant. The primary DOI, `10.17605/osf.io/xw386`, selects exactly eight execution and imagery pairs (16 recordings, 1.7295 hours). The second DOI, `10.17605/osf.io/867ag`, identifies five execution recordings (0.5377 hours). Exclude all five from analyses of the primary cohort.
 
-Run `python3 code/primary_study.py` to check the primary selection. With the recording files available, pass a new directory outside this dataset as the argument to create a standalone analysis copy of those 16 recordings. The copy has its own participant dictionary, source citation and change log. This leaves the original files in place. The selection uses the source DOI and makes no participant matches between projects.
+Run `python3 code/primary_study.py` to check the primary selection and BrainVision file references. Add `--verify-signals` to check the 16 signal files against the conversion digest. The export performs this check automatically before creating the destination. With the recording files available, pass a new directory outside this dataset as the argument to create a standalone analysis copy of those 16 recordings. The copy has its own participant dictionary, source citation and change log. This leaves the original files in place. The selection uses the source DOI and makes no participant matches between projects.
 
 ## Source
 
@@ -21,7 +23,7 @@ Both projects distribute their data under CC-BY-4.0. Version 1 refers to each pr
 - Maarten C. Ottenhoff, *sEEG - Continuous grasping dataset*, https://osf.io/xw386 (DOI 10.17605/osf.io/xw386). [Archive v1](https://osf.io/download/aj3ub/?version=1). All eight execution and eight imagery XDF recordings were converted.
 - Maxime Verwoert, *Preprocessing-sEEG*, https://osf.io/867ag (DOI 10.17605/osf.io/867ag). [Archive v1](https://osf.io/download/tgcsz/?version=1). Five of ten grasping recordings were added. The other five match primary recordings by uncompressed size and ZIP CRC32. The ten single-word recordings are outside the grasping task.
 
-To check the two source archives, compare the SHA-256 digest of each complete ZIP with the value reported by OSF for version 1.
+The SourceDatasets entries give the versioned download links and archive hashes as ArchiveURL and ArchiveSHA256. To check the two source archives, compare the SHA-256 digest of each complete ZIP with the value reported by OSF for version 1.
 
 | Project | SHA-256 of `data.zip` |
 | --- | --- |

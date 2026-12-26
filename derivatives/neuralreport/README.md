@@ -12,3 +12,5 @@ Automated signal quality and feasibility summary for `sEEG - Continuous grasping
 - **Sampling Frequencies (Hz)**: 1024.0, 2048.0
 - **Channel Counts**: {'min': 125, 'max': 133, 'median': 128.0, 'unique': [125, 127, 128, 130, 133]}
 - **Bad Channel Fraction**: 0.0022
+
+The recording counts cover the full signal inventory. The light report uses the first three subject labels for its example timelines.

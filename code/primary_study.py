@@ -12,12 +12,43 @@ DOI = "10.17605/osf.io/xw386"
 PAPER = "https://doi.org/10.3389/fnins.2023.1283491"
 
 
+# Hash of sorted relative paths and converted signal hashes, independent of
+# subject correspondence between projects. Update only after source review.
+PRIMARY_DIGEST = "6d6f70731c034a0cc073ae94f678b1d7e8bd1956ec33e38629df6b96b255bf57"
+
+
+def verify_signals(selected):
+    manifest = hashlib.sha256()
+    for recording in sorted(p.with_suffix(".eeg") for p in selected):
+        signal = hashlib.sha256()
+        with recording.open("rb") as f:
+            for block in iter(lambda: f.read(1024 * 1024), b""):
+                signal.update(block)
+        name = recording.relative_to(ROOT).as_posix()
+        manifest.update(f"{name}\t{signal.hexdigest()}\n".encode())
+    if manifest.hexdigest() != PRIMARY_DIGEST:
+        raise ValueError("Primary signal files differ from the verified conversion")
+
+
 def select_primary():
     selected = []
     other_subjects = set()
     for sidecar in sorted(ROOT.glob("sub-*/ieeg/*_ieeg.json")):
         metadata = json.loads(sidecar.read_text())
-        if metadata["SourceDatasetDOI"] == DOI:
+        primary = metadata["SourceDatasetDOI"] == DOI
+        if metadata["StudyApprovalScope"] != ("primary" if primary else "unconfirmed"):
+            raise ValueError("Approval scope disagrees with recording source")
+        if primary:
+            subject = sidecar.parents[1].name
+            task = metadata["TaskName"]
+            if not subject[4:].isdigit() or sidecar.name != f"{subject}_task-{task}_ieeg.json":
+                raise ValueError("Unexpected primary study label or task")
+            for ext, field in ((".vhdr", "DataFile"), (".vhdr", "MarkerFile"), (".vmrk", "DataFile")):
+                lines = sidecar.with_suffix(ext).read_text(encoding="utf-8-sig").splitlines()
+                names = [line.split("=", 1)[1] for line in lines if line.startswith(field + "=")]
+                suffix = ".eeg" if field == "DataFile" else ".vmrk"
+                if names != [sidecar.with_suffix(suffix).name]:
+                    raise ValueError("BrainVision reference leaves the selected recording")
             selected.append(sidecar)
         else:
             other_subjects.add(sidecar.parents[1].name)
@@ -76,6 +107,7 @@ def export_primary(destination, spdx_license=None):
     )
     if set(header) != set(dictionary):
         raise ValueError("Participant dictionary does not match table")
+    verify_signals(selected)
     destination.mkdir(parents=True)
     (destination / "LICENSE").write_bytes(license_text)
     (destination / "participants.json").write_text(json.dumps(dictionary, indent=2) + "\n")
@@ -105,6 +137,7 @@ def export_primary(destination, spdx_license=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", nargs="?", type=Path, help="New directory for an analysis copy")
+    parser.add_argument("--verify-signals", action="store_true", help="Check primary signal hashes without exporting")
     parser.add_argument("--spdx-license", type=Path, help="Verified SPDX CC-BY-4.0 text for the copy")
     args = parser.parse_args()
     if args.spdx_license and not args.output:
@@ -113,4 +146,6 @@ if __name__ == "__main__":
         export_primary(args.output, args.spdx_license)
     else:
         recordings, people = select_primary()
+        if args.verify_signals:
+            verify_signals(recordings)
         print(f"{len(recordings)} primary recordings in {len(people)} pairs")
