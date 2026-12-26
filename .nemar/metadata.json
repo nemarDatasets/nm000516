@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "Continuous stereo-EEG (sEEG) recordings of executed and imagined hand grasping in epilepsy patients, converted to BIDS-iEEG. The dataset contains 21 recordings (about 2.27 hours): 16 recordings from eight participants of the primary study (execution and imagery) and five execution recordings from a second OSF project (Preprocessing-sEEG), kept under separate subject labels. Events mark left- and right-hand cues.",
-  "methods_description": "Recordings were acquired with Micromed SD LTM amplifiers at nominal sampling rates of 1024 or 2048 Hz and converted from XDF to BrainVision float32 files. Cue markers (Links/Rechts start and end) were aligned to Micromed samples using Lab Streaming Layer timestamps. Participants executed or imagined left- and right-hand grasping, with 30 cues per hand.",
+  "description": "Continuous stereo-EEG (sEEG) recordings from epilepsy patients performing executed or imagined hand grasping with left and right hand cues. The raw BIDS-iEEG conversion combines 16 recordings from eight participants in the primary study with five execution recordings from a second OSF project (Preprocessing-sEEG). The two projects use separate subject labels, and the dataset documents how to select the primary cohort so that the projects are analyzed separately.",
+  "methods_description": "Recordings were acquired with Micromed SD LTM amplifiers at nominal sampling rates of 1024 or 2048 Hz. They were converted from XDF to BrainVision float32 files. Each recording has 30 left-hand and 30 right-hand cues, with markers aligned to the nearest sample by Lab Streaming Layer timestamp. Executed and imagined grasping are stored as separate tasks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,27 +16,29 @@
   },
   "keywords": [
     {
-      "term": "sEEG"
+      "term": "stereo-EEG"
     },
     {
-      "term": "stereotactic EEG"
-    },
-    {
-      "term": "motor imagery"
+      "term": "intracranial EEG"
     },
     {
       "term": "grasping"
     },
     {
-      "term": "Hand Strength",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
+      "term": "motor imagery"
     },
     {
       "term": "brain-computer interface"
     },
     {
-      "term": "intracranial EEG"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Hand Strength",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
     }
   ],
   "related_identifiers": [
@@ -90,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2ccfc2eacb31e71bea50ff887e35ae365d9b0bb9fdf4d3fd11c95c5843ef6c6d"
+  "source_hash": "ff577325331dbe0a73fbf73eda0bc006dae42777692245b71cf666d38a12b804"
 }
