@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "Raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings of executed or imagined hand grasping in epilepsy patients. Sixteen recordings (eight execution and eight imagery pairs) come from the primary study, and five additional execution recordings come from a second OSF project. Recordings contain cue markers for left- and right-hand grasps, and participant correspondence across the two projects is not established.",
-  "methods_description": "Stereo-EEG was recorded with Micromed SD LTM amplifiers at nominal sampling rates of 1024 Hz or 2048 Hz. Participants executed or imagined left- and right-hand grasping in response to cues (30 per hand per recording). XDF recordings were converted to BrainVision float32 with markers aligned to the nearest sample using Lab Streaming Layer timestamps.",
+  "description": "A raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings of executed and imagined hand grasping in epilepsy patients. It combines eight participants (execution and imagery pairs) from the primary study with five additional execution recordings from a second OSF project, Preprocessing-sEEG. The two projects keep separate subject labels, and the data include cue markers for left- and right-hand grasps.",
+  "methods_description": "Recordings were acquired with Micromed SD LTM amplifiers at nominal sampling rates of 1024 or 2048 Hz, with a white matter reference chosen by the epileptologist for the primary study. Participants performed or imagined cued left- and right-hand grasping. Lab Streaming Layer XDF recordings were converted to BrainVision float32 files, and cue markers were aligned to the nearest Micromed sample.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,21 +22,18 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "grasping"
-    },
-    {
       "term": "motor imagery"
     },
     {
-      "term": "motor execution"
+      "term": "grasping"
+    },
+    {
+      "term": "brain-computer interface"
     },
     {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -90,5 +87,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "15f5dcaa3b5f5226c85fad8b40417d2eb3728e9ff1ad562fe4efe1e6eeb6f448"
+  "source_hash": "d322f168a835295cd2b495bcd388ff3d00b015f570dceb05b44f74a5c50cda88"
 }
