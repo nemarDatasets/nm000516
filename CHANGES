@@ -1,3 +1,6 @@
+1.0.12	2026-12-26
+  - Removed source paths from the 16 primary BrainVision header comments. Stored all 21 text headers directly in Git. Channel definitions, marker files and binary signals are unchanged.
+
 1.0.11	2026-12-26
   - Added OSF archive checksums and distinguished the second project's reuse terms from study approval and cross-project participant identity.
   - Defined all six cue and experiment markers in the 21 event sidecars. Event samples and signals are unchanged.
