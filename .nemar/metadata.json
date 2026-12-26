@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "Raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings of executed or imagined hand grasping in epilepsy patients. The primary study comprises eight participants with paired execution and imagery recordings (16 recordings), supplemented by five execution recordings from a second OSF project. Recordings include cue markers for left- and right-hand grasps. Participant correspondence across the two source projects is unverified.",
-  "methods_description": "Stereo-EEG was recorded with Micromed SD LTM amplifiers at nominal sampling rates of 1024 Hz or 2048 Hz, with a white matter reference selected by the epileptologist for the primary recordings. Participants executed or imagined left- and right-hand grasps in response to cues (30 per hand per recording), streamed via Lab Streaming Layer. Native XDF files were converted to BrainVision float32 with sample-aligned event markers.",
+  "description": "Raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings of executed or imagined hand grasping in epilepsy patients. Sixteen recordings (eight execution and eight imagery pairs) come from the primary study, and five additional execution recordings come from a second OSF project. Recordings contain cue markers for left- and right-hand grasps, and participant correspondence across the two projects is not established.",
+  "methods_description": "Stereo-EEG was recorded with Micromed SD LTM amplifiers at nominal sampling rates of 1024 Hz or 2048 Hz. Participants executed or imagined left- and right-hand grasping in response to cues (30 per hand per recording). XDF recordings were converted to BrainVision float32 with markers aligned to the nearest sample using Lab Streaming Layer timestamps.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -90,5 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c1baad612f408ae1c0285d64e0ce9bb3122ac37519c33d23253dc2dc753f1b8a"
+  "source_hash": "15f5dcaa3b5f5226c85fad8b40417d2eb3728e9ff1ad562fe4efe1e6eeb6f448"
 }
