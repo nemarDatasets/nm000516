@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "Raw BIDS-iEEG conversion of 21 continuous stereo-EEG recordings of executed or imagined hand grasping. The primary study includes eight participants who each performed execution and imagery tasks, supplemented by five execution recordings from the Preprocessing-sEEG project. Two of these five also appear in the Global motor dynamics study. Subject labels are kept separate between projects, and recordings are provided in BrainVision format with channel, electrode and event tables.",
-  "methods_description": "Stereo-EEG was recorded with Micromed amplifiers at nominal sampling rates of 1024 Hz or 2048 Hz. Participants executed or imagined hand grasping, and cue timing was captured as markers from a GraspMarkerStream. Source XDF recordings were converted to BrainVision float32 files with sample-aligned events. Each recording includes one ECG channel and two trigger channels.",
+  "description": "Continuous stereo-EEG (sEEG) recordings of executed and imagined hand grasping, converted to raw BIDS-iEEG. The collection has 21 recordings: 16 from a primary study of eight participants (one execution and one imagery recording each) and five execution recordings from the Preprocessing-sEEG project. The two projects use separate subject labels, and participant overlap between them is unconfirmed, so they should be analyzed separately.",
+  "methods_description": "Recordings were acquired with Micromed systems at nominal sampling rates of 1024 Hz or 2048 Hz. They were converted from XDF to BrainVision float32 format with sample-aligned events from the GraspMarkerStream. Each recording includes SEEG contacts, one ECG channel and two trigger channels. Channel and electrode tables are provided, with source coordinates for some participants.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,7 +22,7 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "hand grasping"
+      "term": "grasping"
     },
     {
       "term": "motor imagery"
@@ -48,7 +48,7 @@
     {
       "identifier": "10.3389/fnins.2023.1283491",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.17605/OSF.IO/XW386",
@@ -95,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "13069a7e22296749556ab69855222542d06bfca8d7a8ed546bf8a0859ac336da"
+  "source_hash": "d348cc0ebfa26709eab3901b30e4a03a08b02cd0498ea91241b315f0c2f72e05"
 }
