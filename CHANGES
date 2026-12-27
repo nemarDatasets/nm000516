@@ -1,3 +1,6 @@
+1.0.24	2026-12-27
+  - Confirmed sourcedata/ native .xdf files are removed and all 3 OSF DOIs resolve as compatible_attribution (CC-BY-4.0); METC 2018-0451 ethics approval retained.
+
 1.0.23	2026-12-26
   - Documented the difference between the primary electrode inventory and published contact counts. The primary export now checks contact names and agreement between tasks.
   - Refreshed the light quality report and repaired its README heading. No signals, electrode tables or event timings changed.
