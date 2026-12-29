@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000516-blue)](https://doi.org/10.82901/nemar.nm000516)
+
 # sEEG - Continuous grasping dataset
 
 This raw BIDS-iEEG conversion contains 21 continuous stereo-EEG recordings of executed or imagined hand grasping. The primary study involved eight participants. Five further execution recordings come from a second OSF project. Two of the five also appear in the Global motor dynamics study. For the other three, the approval link rests on the inference described under Ethics. Participant overlap across projects is unknown.
