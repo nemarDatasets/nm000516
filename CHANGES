@@ -1,3 +1,6 @@
+1.0.25	2026-12-29
+  - README.md and dataset_description.json: added the dissertation approval and consent statement and stated that its coverage of three added recordings is inferred. Signals and event tables unchanged.
+
 1.0.24	2026-12-27
   - Confirmed sourcedata/ native .xdf files are removed and all 3 OSF DOIs resolve as compatible_attribution (CC-BY-4.0); METC 2018-0451 ethics approval retained.
 

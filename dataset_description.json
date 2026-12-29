@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.24",
+  "Version": "1.0.25",
   "Authors": [
     "Maarten C. Ottenhoff",
     "Maxime Verwoert"
@@ -46,12 +46,17 @@
     "The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 2018-0451). All experiments were in accordance with the local guidelines and regulations and under supervision of experienced healthcare staff. All participants joined the study voluntarily and gave written informed consent."
   ],
   "EthicsApprovalsSourceDOI": "10.17605/osf.io/xw386",
-  "EthicsApprovalsScope": "EthicsApprovals applies to the 16 primary recordings only. See AdditionalStudyApproval for the two execution recordings also deposited with Global motor dynamics. Three further recordings have unconfirmed coverage.",
+  "EthicsApprovalsScope": "The first statement applies to the 16 primary recordings. Two execution recordings are also covered by AdditionalStudyApproval. For the other three, coverage by InferredStudyApproval is inferred from matching grasping-task counts and has not been confirmed by the depositor.",
   "AdditionalStudyApproval": {
     "StudyApprovalScope": "globalMotorDynamics",
     "StudyPublicationDOI": "10.1088/1741-2552/ad851c",
     "CorroboratingDatasetDOI": "10.17605/osf.io/9xk57",
     "Statement": "The institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 20180451) approved the experimental protocol. All experiments were in accordance with local guidelines and regulations, and under supervision of experienced health care staff. All participants participated voluntarily and provided written informed consent."
   },
-  "EthicsApprovalsPublicationDOI": "10.3389/fnins.2023.1283491"
+  "EthicsApprovalsPublicationDOI": "10.3389/fnins.2023.1283491",
+  "InferredStudyApproval": {
+    "StudyPublicationDOI": "10.26481/dis.20251010mv",
+    "Statement": "Verwoert dissertation (doi:10.26481/dis.20251010mv), section 3.2.1: All participants joined the study voluntarily and signed written informed consent. The study has been approved by the Institutional Review Boards of both Maastricht University (METC 2018-0451) and Epilepsy Center Kempenhaeghe.",
+    "Basis": "Matching grasping-task counts (10 participants, 10 recordings). Not confirmed by the depositor."
+  }
 }

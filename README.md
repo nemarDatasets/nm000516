@@ -1,6 +1,6 @@
 # sEEG - Continuous grasping dataset
 
-This raw BIDS-iEEG conversion contains 21 continuous stereo-EEG recordings of executed or imagined hand grasping. The primary study involved eight participants. Five further execution recordings come from a second OSF project. Two of the five also appear in the Global motor dynamics study. Keep the combined collection private until the protocol for the remaining three and participant overlap across projects are confirmed.
+This raw BIDS-iEEG conversion contains 21 continuous stereo-EEG recordings of executed or imagined hand grasping. The primary study involved eight participants. Five further execution recordings come from a second OSF project. Two of the five also appear in the Global motor dynamics study. For the other three, the approval link rests on the inference described under Ethics. Participant overlap across projects is unknown.
 
 ## Participant labels
 
@@ -14,7 +14,7 @@ The 13 rows in `participants.tsv` count project-specific labels. The number of d
 | --- | ---: | ---: | --- |
 | Continuous grasping | 16 | 1.729542 | [Ottenhoff et al. 2023](https://doi.org/10.3389/fnins.2023.1283491) |
 | Preprocessing-sEEG, also in Global motor dynamics | 2 | 0.212804 | [Ottenhoff et al. 2024](https://doi.org/10.1088/1741-2552/ad851c) |
-| Other Preprocessing-sEEG executions | 3 | 0.324861 | Awaiting confirmation from the depositor |
+| Other Preprocessing-sEEG executions | 3 | 0.324861 | Inferred from [Verwoert dissertation](https://doi.org/10.26481/dis.20251010mv), chapter 3; not confirmed by the depositor |
 
 Hours are based on sample counts and nominal rates. The 18 recording sidecars with a verified study citation carry its `StudyPublicationDOI`. Only the primary study includes both tasks for each participant.
 
@@ -82,6 +82,8 @@ The [toolbox README](https://github.com/neuralinterfacinglab/Preprocessing-sEEG/
 
 Table 3.1 and the toolbox workbook give the same task counts. Five participants performed only grasping, five only speech and five both tasks. Section 3.2.2 describes 30 cues per hand and partial overlap with earlier grasping work. These aggregate counts and task details cannot establish individual identities or protocol coverage. Section 3.6 states “The grasp task data is partially available through [23, 24]. The full data and code will be made public upon submission.” Reference 23 is the primary study above. [Reference 24](https://doi.org/10.1088/1741-2552/ad851c) describes eight participants and directs readers to [a different OSF project](https://osf.io/9xk57). The dissertation does not identify the archive for the full study.
 
+Chapter 3 reports 10 participants who performed grasping, and the archive linked by the authors' toolbox holds 10 grasping recordings. From this match we infer that its approval and consent statement covers all five additions. The depositor has not confirmed this.
+
 ### Two recordings also in Global motor dynamics
 
 Two execution XDF files in Preprocessing-sEEG match files in Maarten C. Ottenhoff’s [Global motor dynamics archive](https://osf.io/9xk57) (10.17605/osf.io/9xk57, [data.zip v1](https://osf.io/download/h8tr6/?version=1), CC-BY-4.0). The uncompressed XDF files match by SHA-256, and the scaled BrainVision samples match their Micromed streams. See the [comparison procedure](code/README.md#recording-comparison). This archive corroborates the two recordings. All five additions were converted from Preprocessing-sEEG.
@@ -90,4 +92,4 @@ Two execution XDF files in Preprocessing-sEEG match files in Maarten C. Ottenhof
 
 > The institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 20180451) approved the experimental protocol. All experiments were in accordance with local guidelines and regulations, and under supervision of experienced health care staff. All participants participated voluntarily and provided written informed consent.
 
-The file comparison establishes which recordings the second statement covers. It cannot resolve participant overlap. The three remaining execution files have no corresponding entry by size and CRC32 in either cited Ottenhoff archive. Their protocol and consent coverage still need confirmation from the depositor.
+The file comparison establishes which recordings the second statement covers. It cannot resolve participant overlap. The three remaining execution files have no corresponding entry by size and CRC32 in either cited Ottenhoff archive. Their coverage rests on the inference from the dissertation above.
