@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "Continuous stereo-EEG (sEEG) recordings of executed and imagined hand grasping, converted to raw BIDS-iEEG. The collection has 21 recordings: 16 from a primary study of eight participants (one execution and one imagery recording each) and five execution recordings from the Preprocessing-sEEG project. The two projects use separate subject labels, and participant overlap between them is unconfirmed, so they should be analyzed separately.",
-  "methods_description": "Recordings were acquired with Micromed systems at nominal sampling rates of 1024 Hz or 2048 Hz. They were converted from XDF to BrainVision float32 format with sample-aligned events from the GraspMarkerStream. Each recording includes SEEG contacts, one ECG channel and two trigger channels. Channel and electrode tables are provided, with source coordinates for some participants.",
+  "description": "This dataset provides 21 continuous stereo-EEG (sEEG) recordings of executed or imagined hand grasping in epilepsy patients, converted to BIDS-iEEG with BrainVision files. Sixteen recordings come from eight participants who each performed execution and imagery tasks, and five additional execution recordings come from a second OSF project, Preprocessing-sEEG. The two projects use separate subject labels and should be analyzed separately.",
+  "methods_description": "Stereo-EEG was recorded with Micromed amplifiers at nominal sampling rates of 1024 Hz (18 recordings) or 2048 Hz (3 recordings). Source XDF recordings were converted to BrainVision float32 with sample-aligned event markers. Each recording includes SEEG, ECG and trigger channels, with grasp cue events in the event tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,7 +31,10 @@
       "term": "motor execution"
     },
     {
-      "term": "BIDS"
+      "term": "epilepsy"
+    },
+    {
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -95,5 +98,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d348cc0ebfa26709eab3901b30e4a03a08b02cd0498ea91241b315f0c2f72e05"
+  "source_hash": "ece48e8e6b2b27a7448d89dd2cce6f3b5781c39b3a0a5aab4a2e70b2034eff2e"
 }
