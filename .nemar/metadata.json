@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG - Continuous grasping dataset",
-  "description": "This dataset provides 21 continuous stereo-EEG (sEEG) recordings of executed or imagined hand grasping in epilepsy patients, converted to BIDS-iEEG with BrainVision files. Sixteen recordings come from eight participants who each performed execution and imagery tasks, and five additional execution recordings come from a second OSF project, Preprocessing-sEEG. The two projects use separate subject labels and should be analyzed separately.",
-  "methods_description": "Stereo-EEG was recorded with Micromed amplifiers at nominal sampling rates of 1024 Hz (18 recordings) or 2048 Hz (3 recordings). Source XDF recordings were converted to BrainVision float32 with sample-aligned event markers. Each recording includes SEEG, ECG and trigger channels, with grasp cue events in the event tables.",
+  "description": "This dataset contains 21 continuous stereo-EEG (sEEG) recordings of executed or imagined hand grasping, converted to BIDS-iEEG. The primary study comprises eight participants, each with one execution and one imagery recording. Five further execution recordings come from a second OSF project (Preprocessing-sEEG). The two projects use separate subject labels and should be analyzed separately.",
+  "methods_description": "Continuous sEEG was recorded with Micromed systems at nominal sampling rates of 1024 Hz or 2048 Hz. Native XDF recordings were converted to BrainVision float32 files with sample-aligned events. Each recording includes SEEG contacts, one ECG channel and two trigger channels. Channel tables and electrode tables are provided per recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,10 +31,10 @@
       "term": "motor execution"
     },
     {
-      "term": "epilepsy"
+      "term": "brain decoding"
     },
     {
-      "term": "brain-computer interface"
+      "term": "epilepsy"
     }
   ],
   "related_identifiers": [
@@ -85,7 +85,7 @@
     "ieeg"
   ],
   "sizes": [
-    "4.56 GB (43 files)"
+    "4.56 GB (22 files)"
   ],
   "formats": [
     ".eeg",
@@ -98,5 +98,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ece48e8e6b2b27a7448d89dd2cce6f3b5781c39b3a0a5aab4a2e70b2034eff2e"
+  "source_hash": "cf8c4c59d8feeab199c9d249a0b4e4fb698df57118c2d59ee2df367c3dcf10e7"
 }
